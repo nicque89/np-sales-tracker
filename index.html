@@ -55,8 +55,53 @@ function dash(){let total=sales.reduce((a,s)=>a+s.total,0),settled=sales.filter(
 let bb={};sales.forEach(s=>s.items.forEach(i=>bb[i.brand]=(bb[i.brand]||0)+i.qty*i.price));$('brandsBreak').innerHTML=Object.entries(bb).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<div class="line"><span>${esc(k)}</span><strong>${fmt(v)}</strong></div>`).join('')||'Belum ada rekod.';
 let ev={};sales.forEach(s=>{let x=ev[s.event]||(ev[s.event]={v:0,t:0,u:0});x.v+=s.total;x.t++;x.u+=s.items.reduce((a,i)=>a+i.qty,0)});$('topEvents').innerHTML=Object.entries(ev).sort((a,b)=>b[1].v-a[1].v).slice(0,5).map(([k,x])=>`<div class="line"><span>${esc(k)}<br><small>${dates[k]?.start||'Tarikh belum ditetapkan'} – ${dates[k]?.end||'—'}</small></span><strong>${fmt(x.v)}<br><small>${x.t} tx • ${x.u} unit</small></strong></div>`).join('')||'Belum ada rekod event.';
 let cars=sales.flatMap(s=>s.items).filter(i=>!['HOT WHEELS','BLOKEES'].includes(i.brand)),ec=cars.filter(i=>i.type==='Event car'),rc=cars.filter(i=>i.type==='Regular');$('carPerf').innerHTML=`Event car: <b>${ec.reduce((a,i)=>a+i.qty,0)} unit • ${fmt(ec.reduce((a,i)=>a+i.qty*i.price,0))}</b><br>Regular car: <b>${rc.reduce((a,i)=>a+i.qty,0)} unit • ${fmt(rc.reduce((a,i)=>a+i.qty*i.price,0))}</b>`;drawSummary()}
-function history(){let q=$('search').value.toLowerCase(),type=$('htype').value,arr=[];if(type!=='Collection')sales.forEach(s=>arr.push({kind:'Sales',date:s.date,time:s.time,desc:s.items.map(i=>i.name+' ×'+i.qty).join(', '),customer:s.customer,amount:s.total,method:s.method,status:s.status}));if(type!=='Sales')cols.forEach(c=>arr.push({kind:'Collection',date:c.date,time:c.time,desc:c.type+' '+c.ref,customer:c.customer,amount:c.amount,method:c.method,status:c.status}));arr=arr.filter(x=>(x.desc+x.customer+x.kind).toLowerCase().includes(q));$('historyRows').innerHTML='<table><tr><th>Type / Date</th><th>Details</th><th>Amount</th><th>Method</th></tr>'+arr.map((x,i)=>`<tr><td>${x.kind}<br>${x.date} ${x.time}</td><td>${esc(x.desc)}<br>${esc(x.customer)} • ${x.status}</td><td>${fmt(x.amount)}</td><td>${esc(x.method)}<br><button class="danger" onclick="deleteHistory('${x.kind}',${i})">REMOVE</button></td></tr>`).join('')+'</table>'}
-window.deleteHistory=(kind,index)=>{if(!confirm('Padam rekod ini?'))return;let q=$('search').value.toLowerCase(),type=$('htype').value,arr=[];if(type!=='Collection')sales.forEach((s,i)=>arr.push({kind:'Sales',ref:i,desc:s.items.map(x=>x.name+' ×'+x.qty).join(', '),customer:s.customer||''}));if(type!=='Sales')cols.forEach((c,i)=>arr.push({kind:'Collection',ref:i,desc:c.type+' '+c.ref,customer:c.customer||''}));arr=arr.filter(x=>(x.desc+x.customer+x.kind).toLowerCase().includes(q));let target=arr[index];if(!target)return;if(kind==='Sales')sales.splice(target.ref,1);else cols.splice(target.ref,1);persist();dash();history();};
+function history(){
+ let q=$('search').value.toLowerCase(),type=$('htype').value,arr=[];
+ if(type!=='Collection')sales.forEach((s,ref)=>arr.push({kind:'Sales',ref,date:s.date,time:s.time,desc:(s.items||[]).map(i=>i.name+' ×'+i.qty).join(', '),customer:s.customer||'',amount:s.total,method:s.method,status:s.status}));
+ if(type!=='Sales')cols.forEach((c,ref)=>arr.push({kind:'Collection',ref,date:c.date,time:c.time,desc:(c.type||'')+' '+(c.ref||''),customer:c.customer||'',amount:c.amount,method:c.method,status:c.status}));
+ arr=arr.filter(x=>(x.desc+x.customer+x.kind+x.method).toLowerCase().includes(q));
+ $('historyRows').innerHTML='<table><tr><th>Type / Date</th><th>Details</th><th>Amount</th><th>Method / Action</th></tr>'+arr.map(x=>`<tr><td>${x.kind}<br>${esc(x.date)} ${esc(x.time||'')}</td><td>${esc(x.desc)}<br>${esc(x.customer)} • ${esc(x.status||'')}</td><td>${fmt(x.amount)}</td><td>${esc(x.method)}<br><button class="secondary" onclick="editHistory('${x.kind}',${x.ref})">EDIT</button> <button class="danger" onclick="deleteHistory('${x.kind}',${x.ref})">REMOVE</button></td></tr>`).join('')+'</table>';
+}
+function askEdit(label,current){let v=prompt(label+' (Cancel untuk batal)',current==null?'':String(current));return v===null?null:v.trim()}
+window.editHistory=(kind,index)=>{
+ if(kind==='Sales'){
+  const s=sales[index]?JSON.parse(JSON.stringify(sales[index])):null;if(!s)return;
+  if(!confirm('Edit rekod jualan ini?'))return;
+  let v=askEdit('Tarikh (YYYY-MM-DD)',s.date);if(v===null)return;s.date=v;
+  v=askEdit('Masa (HH:MM)',s.time||'');if(v===null)return;s.time=v;
+  v=askEdit('Event / Location',s.event||'');if(v===null)return;s.event=v;
+  v=askEdit('Buyer / Customer',s.customer||'Walk In');if(v===null)return;s.customer=v;
+  v=askEdit('Payment Method',s.method||'Cash');if(v===null)return;s.method=v;
+  v=askEdit('Settlement Status (SETTLED / FLOATING / FAILED)',s.status||'SETTLED');if(v===null)return;s.status=v.toUpperCase();
+  if(!Array.isArray(s.items))s.items=[];
+  for(let i=0;i<s.items.length;i++){
+   let it=s.items[i];
+   v=askEdit(`Item ${i+1} — Brand`,it.brand||'');if(v===null)return;it.brand=v;
+   v=askEdit(`Item ${i+1} — Item Name`,it.name||'');if(v===null)return;it.name=v;
+   v=askEdit(`Item ${i+1} — Quantity`,it.qty||1);if(v===null)return;it.qty=Math.max(1,Number(v)||1);
+   v=askEdit(`Item ${i+1} — Unit Price (RM)`,it.price||0);if(v===null)return;it.price=Math.max(0,Number(v)||0);
+   if(it.brand==='HOT WHEELS'){v=askEdit(`Item ${i+1} — Category`,it.cat||'Mainline');if(v===null)return;it.cat=v;it.bl='';it.type='';}
+   else if(it.brand==='BLOKEES'){v=askEdit(`Item ${i+1} — Type (NP / RA / JC)`,it.bl||'NP');if(v===null)return;it.bl=v.toUpperCase();it.cat='';it.type='';}
+   else {v=askEdit(`Item ${i+1} — Car Type (Regular / Event car)`,it.type||'Regular');if(v===null)return;it.type=v;it.cat='';it.bl='';}
+  }
+  s.total=s.items.reduce((a,it)=>a+(Number(it.qty)||0)*(Number(it.price)||0),0);
+  sales[index]=s;
+ }else{
+  const c=cols[index]?JSON.parse(JSON.stringify(cols[index])):null;if(!c)return;
+  if(!confirm('Edit rekod Payment Collection ini?'))return;
+  let v=askEdit('Tarikh (YYYY-MM-DD)',c.date);if(v===null)return;c.date=v;
+  v=askEdit('Masa (HH:MM)',c.time||'');if(v===null)return;c.time=v;
+  v=askEdit('Customer',c.customer||'');if(v===null)return;c.customer=v;
+  v=askEdit('Collection Type',c.type||'Other');if(v===null)return;c.type=v;
+  v=askEdit('Reference',c.ref||'');if(v===null)return;c.ref=v;
+  v=askEdit('Amount Received (RM)',c.amount||0);if(v===null)return;c.amount=Math.max(0,Number(v)||0);
+  v=askEdit('Payment Method',c.method||'Cash');if(v===null)return;c.method=v;
+  v=askEdit('Settlement Status (SETTLED / FLOATING / FAILED)',c.status||'SETTLED');if(v===null)return;c.status=v.toUpperCase();
+  cols[index]=c;
+ }
+ persist();dash();history();alert('Rekod berjaya dikemaskini.');
+};
+window.deleteHistory=(kind,index)=>{if(!confirm('Padam rekod ini?'))return;if(kind==='Sales')sales.splice(index,1);else cols.splice(index,1);persist();dash();history();};
 $('search').oninput=history;$('htype').onchange=history;
 $('csv').onclick=()=>{let rows=[['Type','Date','Time','Details','Customer','Amount','Method','Status']];sales.forEach(s=>rows.push(['Sales',s.date,s.time,s.items.map(i=>i.name+' x'+i.qty).join(';'),s.customer,s.total,s.method,s.status]));cols.forEach(c=>rows.push(['Collection',c.date,c.time,c.type+' '+c.ref,c.customer,c.amount,c.method,c.status]));let blob=new Blob([rows.map(r=>r.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(',')).join('\n')],{type:'text/csv'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='np-sales-history.csv';a.click()};
 $('backup').onclick=()=>{let d={version:4,brands,events,methods,customers,sales,collections:cols,active,dates};let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(d,null,2)],{type:'application/json'}));a.download='np-sales-backup.json';a.click()};

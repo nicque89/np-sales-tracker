@@ -13,7 +13,15 @@
 <section id="collect" class="page"><h2>Payment Collection</h2><div class="card"><label>Customer</label><select id="ccustomer"></select><label>Collection Type</label><select id="ctype"><option>PO / Preorder</option><option>Previous Sales</option><option>Outstanding Balance</option><option>Deposit</option><option>Other</option></select><label>Reference</label><input id="ref" placeholder="PO / Sale reference"><div class="two"><div><label>Original Amount (RM)</label><input id="original" type="number" value="200"></div><div><label>Previous Payments (RM)</label><input id="previous" type="number" value="0"></div></div><div class="line"><span>Balance Before Current Payment</span><strong id="before">RM200.00</strong></div><label>Amount Received Now (RM)</label><input id="amount" type="number" placeholder="0.00"><div class="line"><span>Balance After Payment</span><strong id="after">RM200.00</strong></div><label>Payment Method</label><div id="colPay" class="paygrid"></div><label>Settlement Status</label><select id="colStatus"><option>SETTLED</option><option>FLOATING</option><option>FAILED</option></select><label>Date & Time Received</label><div class="two"><input id="cdate" type="date"><input id="ctime" type="time"></div><button class="primary" id="paid" style="width:100%;margin-top:14px">PAYMENT RECEIVED!</button></div>
 <div class="card"><h3>Collection Summary</h3><div id="summary"></div><p class="muted">Format dijaga: label, colon, satu ruang, kemudian nilai RM.</p></div></section>
 <section id="history" class="page"><h2>History</h2><div class="card"><div class="two"><input id="search" placeholder="Cari item / customer / ref"><select id="htype"><option>Semua</option><option>Sales</option><option>Collection</option></select></div><div id="historyRows" style="overflow:auto;margin-top:12px"></div><button class="secondary" id="csv">Export CSV</button></div></section>
-<section id="settings" class="page"><h2>Settings</h2><div class="card"><h3>Brand Management</h3><div id="brandList"></div><div class="two"><input id="newBrand" placeholder="Brand baru"><button class="secondary" id="addBrand">＋ ADD NEW</button></div></div><div class="card"><h3>Event Management</h3><div id="eventList"></div><div class="two"><input id="newEvent" placeholder="Event baru"><button class="secondary" id="addEvent">＋ ADD NEW</button></div><label>Active Event</label><select id="activeEvent"></select><div class="two"><div><label>Start Date</label><input id="start" type="date"></div><div><label>End Date</label><input id="end" type="date"></div></div><button class="secondary" id="saveDates">Save Event Date Range</button></div><div class="card"><h3>Payment Methods</h3><div id="methodList"></div><div class="two"><input id="newMethod" placeholder="Payment method baru"><button class="secondary" id="addMethod">＋ ADD NEW</button></div></div><div class="card"><h3>Regular Customers</h3><div id="customerList"></div><div class="two"><input id="newCustomer" placeholder="Nama customer"><button class="secondary" id="addCustomer">＋ ADD NEW</button></div></div><div class="card"><h3>Backup / Restore</h3><button class="secondary" id="backup">Download JSON Backup</button><input type="file" id="restore" accept=".json"></div></section>
+<section id="settings" class="page"><h2>Settings</h2><div class="card"><h3>Brand Management</h3><div id="brandList"></div><div class="two"><input id="newBrand" placeholder="Brand baru"><button class="secondary" id="addBrand">＋ ADD NEW</button></div></div><div class="card"><h3>Event Management</h3><div id="eventList"></div><div class="two"><input id="newEvent" placeholder="Event baru"><button class="secondary" id="addEvent">＋ ADD NEW</button></div><label>Active Event</label><select id="activeEvent"></select><div class="two"><div><label>Start Date</label><input id="start" type="date"></div><div><label>End Date</label><input id="end" type="date"></div></div><button class="secondary" id="saveDates">Save Event Date Range</button></div><div class="card"><h3>Payment Methods</h3><div id="methodList"></div><div class="two"><input id="newMethod" placeholder="Payment method baru"><button class="secondary" id="addMethod">＋ ADD NEW</button></div></div><div class="card"><h3>Regular Customers</h3><div id="customerList"></div><div class="two"><input id="newCustomer" placeholder="Nama customer"><button class="secondary" id="addCustomer">＋ ADD NEW</button></div></div><div class="card"><h3>Backup / Restore</h3>
+<button class="secondary" id="backup">Download JSON Backup</button>
+<label>Full Backup Restore (replace all data)</label><input type="file" id="restore" accept=".json">
+<hr style="border:0;border-top:1px solid var(--line);margin:16px 0">
+<h3>Import Old Sales Data Only</h3>
+<p class="muted">Import rekod jualan lama sahaja. Brand, Event, Payment Methods, Customers, Active Event dan Payment Collection tidak akan diubah.</p>
+<label>Choose DATA ONLY JSON</label><input type="file" id="oldSalesImport" accept=".json">
+<button class="secondary" id="importOldSales" style="width:100%;margin-top:10px">IMPORT OLD SALES DATA ONLY</button>
+</div></section>
 <script>
 const $=x=>document.getElementById(x),fmt=n=>'RM'+(+n||0).toFixed(2),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let brands=['HOT WHEELS','POP RACE','MINI GT','KAIDO HOUSE','TRENDS HOBBY','BLOKEES'],events=['TTFL 88','HOBBYCON 2026','SURIA SABAH'],methods=['Cash','DuitNow QR','TNG E-Wallet','Atome','Ryt PayLater','Boost PayLater','Grab PayLater','SPayLater'],customers=['Ahmad','Jason','Lisa'],sales=[],cols=[],active=events[0],dates={},rows=[],buyerType='Walk In',sp='DuitNow QR',cp='DuitNow QR';
@@ -52,6 +60,61 @@ window.deleteHistory=(kind,index)=>{if(!confirm('Padam rekod ini?'))return;let q
 $('search').oninput=history;$('htype').onchange=history;
 $('csv').onclick=()=>{let rows=[['Type','Date','Time','Details','Customer','Amount','Method','Status']];sales.forEach(s=>rows.push(['Sales',s.date,s.time,s.items.map(i=>i.name+' x'+i.qty).join(';'),s.customer,s.total,s.method,s.status]));cols.forEach(c=>rows.push(['Collection',c.date,c.time,c.type+' '+c.ref,c.customer,c.amount,c.method,c.status]));let blob=new Blob([rows.map(r=>r.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(',')).join('\n')],{type:'text/csv'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='np-sales-history.csv';a.click()};
 $('backup').onclick=()=>{let d={version:4,brands,events,methods,customers,sales,collections:cols,active,dates};let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(d,null,2)],{type:'application/json'}));a.download='np-sales-backup.json';a.click()};
+
+$('importOldSales').onclick=()=>{
+ const file=$('oldSalesImport').files[0];
+ if(!file){alert('Pilih fail DATA ONLY JSON dahulu.');return;}
+ const reader=new FileReader();
+ reader.onload=()=>{
+  try{
+   const data=JSON.parse(reader.result);
+   if(data.format!=='NP_SALES_TRACKER_DATA_ONLY'||!Array.isArray(data.sales)){
+    alert('Format tidak dikenali. Sila pilih fail NP SALES DATA ONLY JSON.');return;
+   }
+   const incoming=data.sales;
+   if(!incoming.length){alert('Tiada rekod jualan dalam fail ini.');return;}
+   const prepared=incoming.map((x,i)=>{
+    const item=String(x.item||'').trim();
+    const amount=Number(x.amount);
+    const date=String(x.date||'');
+    const method=String(x.payment_method||'').trim();
+    if(!item||!Number.isFinite(amount)||amount<0||!/^\d{4}-\d{2}-\d{2}$/.test(date)||!method)
+      throw new Error('Ada rekod yang tidak lengkap atau format tarikh tidak sah.');
+    const key=[date,amount.toFixed(2),method.toLowerCase(),item.toLowerCase()].join('|');
+    return {key, sale:{
+      id:'legacy-data-'+key,
+      date,
+      time:'',
+      event:'Legacy / To Update',
+      customer:'Walk In',
+      method,
+      status:'SETTLED',
+      total:amount,
+      items:[{brand:'',name:item,qty:1,price:amount,cat:'',bl:'',type:''}]
+    }};
+   });
+   const existing=new Set(sales.map(s=>s.legacyImportKey).filter(Boolean));
+   const added=[];
+   prepared.forEach(x=>{
+    if(!existing.has(x.key) && !sales.some(s=>s.id===x.sale.id)){
+      x.sale.legacyImportKey=x.key;
+      added.push(x.sale);
+      existing.add(x.key);
+    }
+   });
+   if(!added.length){alert('Rekod ini sudah pernah diimport. Tiada rekod berganda ditambah.');return;}
+   if(!confirm('Import '+added.length+' rekod jualan lama? Tetapan V4 dan Payment Collection tidak akan diubah.'))return;
+   sales.push(...added);
+   persist();
+   dash();
+   history();
+   $('oldSalesImport').value='';
+   alert(added.length+' rekod berjaya diimport. Semak History untuk kemas kini maklumat lain secara manual.');
+  }catch(err){alert(err.message==='Unexpected end of JSON input'?'Fail JSON tidak lengkap.':(err.message||'JSON tidak sah'));}
+ };
+ reader.readAsText(file);
+};
+
 $('restore').onchange=e=>{let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=()=>{try{let d=JSON.parse(r.result);brands=d.brands||brands;events=d.events||events;methods=d.methods||methods;customers=d.customers||customers;sales=d.sales||[];cols=d.collections||[];active=d.active||events[0];dates=d.dates||{};persist();renderLists();dash();alert('Backup restored')}catch{alert('JSON tidak sah')}};r.readAsText(f)};
 renderLists();dash();drawSummary();
 </script><script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));}</script></body></html>

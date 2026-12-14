@@ -1,4 +1,4 @@
-const CACHE_NAME = 'np-sales-tracker-v4-edit2-keyin-edit';
+const CACHE_NAME = 'np-sales-tracker-v4-1';
 const APP_FILES = ['./', './index.html', './manifest.webmanifest', './np-logo.png', './header-logo.png', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './favicon-32.png'];
 self.addEventListener('install', event => {
   self.skipWaiting();

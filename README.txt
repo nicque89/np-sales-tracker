@@ -1,10 +1,7 @@
-NP SALES TRACKER V4 — BRAND LOGIC CORRECTION
+NP SALES TRACKER V4 — WHITE HEADER UPDATE
 
-Behavior by brand:
-- HOT WHEELS: Category only (Mainline, Premium, Silver Series, Team Transport, Twin Pack, RLC). No Car Type field.
-- BLOKEES: Type only (NP / RA / JC). No Hot Wheels Category and no Car Type field.
-- Other brands: Car Type (Regular / Event car).
+Update: app header background changed to clean white. Horizontal brand logo remains compact.
+Brand rules retained: HOT WHEELS = category only; BLOKEES = NP / RA / JC only; other brands = Regular / Event car.
 
-Brand selection automatically shows the correct controls for that brand.
-
-Upload all files to the repository root, replacing files with matching names. This package includes the complete current app assets and header-logo. Keep your JSON backup and do not clear Safari website data.
+Upload all files to repository root and replace files with matching names. Commit to main.
+Keep your JSON backup. Do not clear Safari website data.

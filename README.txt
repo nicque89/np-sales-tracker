@@ -1,18 +1,9 @@
-NP SALES TRACKER — PWA package
+NP SALES TRACKER V4 — INSTALL PACKAGE
 
-This package is ready to publish as a free static website (HTTPS required for installation/offline service worker).
+Upload every file in this folder to the ROOT of GitHub repository nicque89/np-sales-tracker, replacing index.html, sw.js, manifest.webmanifest and np-logo.png. Keep all icon PNG files.
 
-Quick free deployment with GitHub Pages:
-1. Sign in or create a free GitHub account.
-2. Create a new public repository, e.g. np-sales-tracker.
-3. Upload ALL files in this folder to the repository root (index.html, manifest.webmanifest, sw.js, icon-192.png, icon-512.png).
-4. In repository Settings > Pages, choose Deploy from a branch, select main and /(root), then Save.
-5. Wait for the Pages URL (https://USERNAME.github.io/np-sales-tracker/).
+DATA SAFETY: V4 reads the existing localStorage key np_sales_tracker_v1 and performs a one-time migration into np_sales_tracker_v4. It does NOT delete the original V1 key. Make a JSON backup in the current app before updating as an extra precaution.
 
-Install on iPhone:
-1. Open that HTTPS Pages URL in Safari.
-2. Tap Share (square with arrow up).
-3. Choose Add to Home Screen.
-4. Enable Open as Web App if shown, then tap Add.
+After GitHub Pages publishes: open the site in Safari. If the old app is cached, close the installed app, open the site in Safari, refresh, then relaunch the Home Screen app. iOS may require removing the old Home Screen shortcut and adding it again to refresh the icon.
 
-Data is stored locally in the browser on that device. Use Settings & Backup regularly to download a JSON backup. This package does not sync data across devices.
+This package is the V4 upgrade build generated from the public repository baseline and the approved V4 demo requirements. Verify app flows and backup before relying on it for live sales.

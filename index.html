@@ -24,6 +24,7 @@
 </div></section>
 <script>
 const $=x=>document.getElementById(x),fmt=n=>'RM'+(+n||0).toFixed(2),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let editSalesIndex=null;
 let brands=['HOT WHEELS','POP RACE','MINI GT','KAIDO HOUSE','TRENDS HOBBY','BLOKEES'],events=['TTFL 88','HOBBYCON 2026','SURIA SABAH'],methods=['Cash','DuitNow QR','TNG E-Wallet','Atome','Ryt PayLater','Boost PayLater','Grab PayLater','SPayLater'],customers=['Ahmad','Jason','Lisa'],sales=[],cols=[],active=events[0],dates={},rows=[],buyerType='Walk In',sp='DuitNow QR',cp='DuitNow QR';
 const DBKEY='np_sales_tracker_v4';
 function persist(){localStorage.setItem(DBKEY,JSON.stringify({brands,events,methods,customers,sales,collections:cols,active,dates}));}
@@ -47,7 +48,9 @@ $('activeEvent').onchange=()=>{active=$('activeEvent').value;$('saleEvent').valu
 [['addBrand','newBrand',brands],['addEvent','newEvent',events],['addMethod','newMethod',methods],['addCustomer','newCustomer',customers]].forEach(([btn,inp,a])=>$(btn).onclick=()=>{let v=$(inp).value.trim();if(v&&!a.includes(v)){a.push(v);$(inp).value='';persist();renderLists()}});
 $('saveDates').onclick=()=>{dates[active]={start:$('start').value,end:$('end').value};persist();alert('Tarikh event disimpan.')};
 payUI('salePay',sp,v=>sp=v);payUI('colPay',cp,v=>cp=v);
-$('sold').onclick=()=>{if(!rows.length||rows.some(r=>!r.name.trim()||r.price<=0)){alert('Lengkapkan nama item dan harga.');return}let t=timeNow();if($('back').checked)t={date:$('sdate').value||t.date,time:$('stime').value||t.time};let status=$('saleStatus').value;if(floating.includes(sp)&&status==='SETTLED')status='FLOATING';let customer=buyerType==='Regular'?($('newBuyer').value.trim()||$('buyer').value):'Walk In';if(buyerType==='Regular'&&$('newBuyer').value.trim()&&!customers.includes(customer))customers.push(customer);sales.push({id:Date.now(),date:t.date,time:t.time,event:$('saleEvent').value,customer,method:sp,status,items:JSON.parse(JSON.stringify(rows)),total:rows.reduce((a,r)=>a+r.qty*r.price,0)});persist();rows=[];addRow();$('back').checked=false;$('backFields').hidden=true;renderLists();alert('Sale direkodkan dalam demo.');go('dash')};
+function resetSaleEditor(){editSalesIndex=null;$('sold').textContent='ITEM(s) SOLD!';$('cancelSaleEdit')?.remove();rows=[];addRow();$('back').checked=false;$('backFields').hidden=true;$('newBuyer').value='';buyerType='Walk In';document.querySelectorAll('[data-b]').forEach(b=>b.classList.toggle('sel',b.dataset.b==='Walk In'));$('regular').hidden=true;sp='DuitNow QR';payUI('salePay',sp,v=>sp=v);$('saleStatus').value='SETTLED';}
+$('sold').onclick=()=>{if(!rows.length||rows.some(r=>!r.name.trim()||r.price<=0)){alert('Lengkapkan nama item dan harga.');return}let t=timeNow();if($('back').checked)t={date:$('sdate').value||t.date,time:$('stime').value||t.time};let status=$('saleStatus').value;if(floating.includes(sp)&&status==='SETTLED')status='FLOATING';let customer=buyerType==='Regular'?($('newBuyer').value.trim()||$('buyer').value):'Walk In';if(buyerType==='Regular'&&$('newBuyer').value.trim()&&!customers.includes(customer))customers.push(customer);const record={id:editSalesIndex===null?Date.now():sales[editSalesIndex].id,date:t.date,time:t.time,event:$('saleEvent').value,customer,method:sp,status,items:JSON.parse(JSON.stringify(rows)),total:rows.reduce((a,r)=>a+r.qty*r.price,0)};if(editSalesIndex===null){sales.push(record);alert('Sale direkodkan.')}else{sales[editSalesIndex]=record;alert('Rekod jualan berjaya dikemaskini.')}persist();resetSaleEditor();renderLists();go('history')};
+const cancelEditBtn=document.createElement('button');cancelEditBtn.id='cancelSaleEdit';cancelEditBtn.className='secondary';cancelEditBtn.textContent='CANCEL EDIT';cancelEditBtn.style.cssText='width:100%;margin-top:8px';cancelEditBtn.hidden=true;$('sold').after(cancelEditBtn);cancelEditBtn.onclick=()=>{resetSaleEditor();go('history')};
 function calcBalance(){let b=Math.max(0,(+$('original').value||0)-(+ $('previous').value||0));$('before').textContent=fmt(b);$('after').textContent=fmt(Math.max(0,b-(+$('amount').value||0)))}['original','previous','amount'].forEach(id=>$(id).oninput=calcBalance);calcBalance();
 $('paid').onclick=()=>{let amount=+$('amount').value||0;if(amount<=0){alert('Masukkan jumlah bayaran.');return}let t=timeNow();cols.push({id:Date.now(),date:$('cdate').value||t.date,time:$('ctime').value||t.time,customer:$('ccustomer').value,type:$('ctype').value,ref:$('ref').value,amount,method:cp,status:$('colStatus').value});persist();alert('Payment collection direkodkan.');drawSummary();go('dash')};
 function drawSummary(){let map=[['PO / Preorder','PreOrder Received'],['Previous Sales','Previous Sales'],['Outstanding Balance','Outstanding Balance'],['Deposit','Deposit Received'],['Other','Other Collection']];$('summary').innerHTML=map.map(([k,l])=>`<div class="line"><span>${l}:</span><strong>${fmt(cols.filter(c=>c.type===k&&c.status!=='FAILED').reduce((a,c)=>a+c.amount,0))}</strong></div>`).join('')}
@@ -66,40 +69,24 @@ function askEdit(label,current){let v=prompt(label+' (Cancel untuk batal)',curre
 window.editHistory=(kind,index)=>{
  if(kind==='Sales'){
   const s=sales[index]?JSON.parse(JSON.stringify(sales[index])):null;if(!s)return;
-  if(!confirm('Edit rekod jualan ini?'))return;
-  let v=askEdit('Tarikh (YYYY-MM-DD)',s.date);if(v===null)return;s.date=v;
-  v=askEdit('Masa (HH:MM)',s.time||'');if(v===null)return;s.time=v;
-  v=askEdit('Event / Location',s.event||'');if(v===null)return;s.event=v;
-  v=askEdit('Buyer / Customer',s.customer||'Walk In');if(v===null)return;s.customer=v;
-  v=askEdit('Payment Method',s.method||'Cash');if(v===null)return;s.method=v;
-  v=askEdit('Settlement Status (SETTLED / FLOATING / FAILED)',s.status||'SETTLED');if(v===null)return;s.status=v.toUpperCase();
-  if(!Array.isArray(s.items))s.items=[];
-  for(let i=0;i<s.items.length;i++){
-   let it=s.items[i];
-   v=askEdit(`Item ${i+1} — Brand`,it.brand||'');if(v===null)return;it.brand=v;
-   v=askEdit(`Item ${i+1} — Item Name`,it.name||'');if(v===null)return;it.name=v;
-   v=askEdit(`Item ${i+1} — Quantity`,it.qty||1);if(v===null)return;it.qty=Math.max(1,Number(v)||1);
-   v=askEdit(`Item ${i+1} — Unit Price (RM)`,it.price||0);if(v===null)return;it.price=Math.max(0,Number(v)||0);
-   if(it.brand==='HOT WHEELS'){v=askEdit(`Item ${i+1} — Category`,it.cat||'Mainline');if(v===null)return;it.cat=v;it.bl='';it.type='';}
-   else if(it.brand==='BLOKEES'){v=askEdit(`Item ${i+1} — Type (NP / RA / JC)`,it.bl||'NP');if(v===null)return;it.bl=v.toUpperCase();it.cat='';it.type='';}
-   else {v=askEdit(`Item ${i+1} — Car Type (Regular / Event car)`,it.type||'Regular');if(v===null)return;it.type=v;it.cat='';it.bl='';}
-  }
-  s.total=s.items.reduce((a,it)=>a+(Number(it.qty)||0)*(Number(it.price)||0),0);
-  sales[index]=s;
- }else{
-  const c=cols[index]?JSON.parse(JSON.stringify(cols[index])):null;if(!c)return;
-  if(!confirm('Edit rekod Payment Collection ini?'))return;
-  let v=askEdit('Tarikh (YYYY-MM-DD)',c.date);if(v===null)return;c.date=v;
-  v=askEdit('Masa (HH:MM)',c.time||'');if(v===null)return;c.time=v;
-  v=askEdit('Customer',c.customer||'');if(v===null)return;c.customer=v;
-  v=askEdit('Collection Type',c.type||'Other');if(v===null)return;c.type=v;
-  v=askEdit('Reference',c.ref||'');if(v===null)return;c.ref=v;
-  v=askEdit('Amount Received (RM)',c.amount||0);if(v===null)return;c.amount=Math.max(0,Number(v)||0);
-  v=askEdit('Payment Method',c.method||'Cash');if(v===null)return;c.method=v;
-  v=askEdit('Settlement Status (SETTLED / FLOATING / FAILED)',c.status||'SETTLED');if(v===null)return;c.status=v.toUpperCase();
-  cols[index]=c;
+  editSalesIndex=index;rows=JSON.parse(JSON.stringify(s.items||[]));if(!rows.length)rows=[{brand:brands[0],name:'',qty:1,price:0,cat:'Mainline',bl:'NP',type:'Regular'}];
+  renderLists();drawItems();$('saleEvent').value=events.includes(s.event)?s.event:active;
+  $('back').checked=true;$('backFields').hidden=false;$('sdate').value=s.date||'';$('stime').value=s.time||'';
+  buyerType=(s.customer&&s.customer!=='Walk In')?'Regular':'Walk In';document.querySelectorAll('[data-b]').forEach(b=>b.classList.toggle('sel',b.dataset.b===buyerType));$('regular').hidden=buyerType!=='Regular';$('newBuyer').value=buyerType==='Regular'?s.customer:'';if(customers.includes(s.customer))$('buyer').value=s.customer;
+  sp=s.method||'Cash';payUI('salePay',sp,v=>sp=v);$('saleStatus').value=s.status||'SETTLED';
+  $('sold').textContent='SAVE CHANGES';$('cancelSaleEdit').hidden=false;go('sale');window.scrollTo({top:0,behavior:'smooth'});return;
  }
- persist();dash();history();alert('Rekod berjaya dikemaskini.');
+ const c=cols[index]?JSON.parse(JSON.stringify(cols[index])):null;if(!c)return;
+ if(!confirm('Edit rekod Payment Collection ini?'))return;
+ let v=askEdit('Tarikh (YYYY-MM-DD)',c.date);if(v===null)return;c.date=v;
+ v=askEdit('Masa (HH:MM)',c.time||'');if(v===null)return;c.time=v;
+ v=askEdit('Customer',c.customer||'');if(v===null)return;c.customer=v;
+ v=askEdit('Collection Type',c.type||'Other');if(v===null)return;c.type=v;
+ v=askEdit('Reference',c.ref||'');if(v===null)return;c.ref=v;
+ v=askEdit('Amount Received (RM)',c.amount||0);if(v===null)return;c.amount=Math.max(0,Number(v)||0);
+ v=askEdit('Payment Method',c.method||'Cash');if(v===null)return;c.method=v;
+ v=askEdit('Settlement Status (SETTLED / FLOATING / FAILED)',c.status||'SETTLED');if(v===null)return;c.status=v.toUpperCase();
+ cols[index]=c;persist();dash();history();alert('Rekod Payment Collection berjaya dikemaskini.');
 };
 window.deleteHistory=(kind,index)=>{if(!confirm('Padam rekod ini?'))return;if(kind==='Sales')sales.splice(index,1);else cols.splice(index,1);persist();dash();history();};
 $('search').oninput=history;$('htype').onchange=history;

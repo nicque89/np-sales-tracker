@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="NP SALES"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png"><title>NP SALES TRACKER</title>
+<style>
+:root{--bg:#f3f5f8;--card:#fff;--ink:#172033;--muted:#657086;--line:#e4e8ef;--blue:#2457d6;--green:#16845b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font:15px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink)}
+header{background:#101827;color:white;padding:20px 16px 16px}header h1{font-size:21px;margin:0 0 4px;letter-spacing:.4px}header p{margin:0;color:#b9c3d3;font-size:12px}
+main{max-width:850px;margin:auto;padding:14px}.tabs{display:flex;gap:7px;overflow:auto;margin-bottom:13px}.tabs button{white-space:nowrap}
+button,.btn{border:0;border-radius:10px;padding:11px 13px;background:var(--blue);color:white;font-weight:650;font-size:14px;cursor:pointer}
+button.secondary{background:#e8edf6;color:#24324b}button.danger{background:#fff0f0;color:#a52b2b}.tab.active{background:#101827;color:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}
+h2{font-size:17px;margin:0 0 12px}.muted{color:var(--muted);font-size:12px}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.stat{background:#f7f9fc;border-radius:11px;padding:12px}.stat small{display:block;color:var(--muted);margin-bottom:5px}.stat strong{font-size:20px}
+label{display:block;font-size:12px;font-weight:700;color:#4d5870;margin:10px 0 5px}
+input,select{width:100%;border:1px solid #d8deea;border-radius:9px;padding:11px;background:#fff;color:var(--ink);font:inherit}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:9px}.row{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.sale{border-top:1px solid var(--line);padding:11px 0}.sale:first-child{border-top:0}.sale strong{font-size:15px}.sale .amount{font-weight:750}
+.actions{display:flex;gap:6px}.actions button{padding:7px 9px;font-size:12px}
+.hidden{display:none!important}.full{width:100%;margin-top:12px}.pill{font-size:11px;background:#edf2ff;color:#2449a7;border-radius:20px;padding:4px 8px}
+table{width:100%;border-collapse:collapse;font-size:13px}td{padding:8px 4px;border-bottom:1px solid var(--line)}td:last-child{text-align:right;font-weight:700}
+@media(min-width:600px){.stats{grid-template-columns:repeat(4,1fr)}}
+@media print{header,.tabs,.no-print{display:none!important}body{background:#fff}.card{border:0}}
+</style></head>
+<body>
+<header><h1>NP SALES TRACKER</h1><p>N.P TOYS & HOBBY · SIMPLE SALES LOGBOOK</p></header>
+<main>
+<div class="tabs no-print">
+<button class="tab active" data-tab="dashboard">Dashboard</button><button class="tab secondary" data-tab="add">+ Rekod Jualan</button><button class="tab secondary" data-tab="history">Sejarah</button><button class="tab secondary" data-tab="settings">Tetapan & Backup</button>
+</div>
+<section id="dashboard">
+<div class="card"><div class="row"><h2>Ringkasan Jualan</h2><span class="pill" id="dashPeriod">Semua rekod</span></div>
+<div class="stats"><div class="stat"><small>Jumlah jualan</small><strong id="total">RM0.00</strong></div><div class="stat"><small>Transaksi</small><strong id="count">0</strong></div><div class="stat"><small>Cash</small><strong id="cash">RM0.00</strong></div><div class="stat"><small>Non-cash</small><strong id="noncash">RM0.00</strong></div></div></div>
+<div class="card"><h2>Jumlah ikut pembayaran</h2><div id="paymentSummary" class="muted">Belum ada rekod.</div></div>
+<div class="card"><h2>Jualan ikut event / lokasi</h2><div id="eventSummary" class="muted">Belum ada rekod.</div></div>
+<div class="card no-print"><h2>Semak tempoh</h2><div class="grid2"><div><label>Dari tarikh</label><input type="date" id="dashFrom"></div><div><label>Hingga tarikh</label><input type="date" id="dashTo"></div></div><button class="full" id="applyDash">Kira tempoh ini</button><button class="full secondary" id="resetDash">Papar semua rekod</button></div>
+<div class="card no-print"><button class="full" id="printReport">Cetak / Simpan PDF</button><button class="full secondary" id="exportCsv">Export Excel / CSV</button></div>
+</section>
+<section id="add" class="hidden"><div class="card"><h2 id="formTitle">Rekod jualan baru</h2><form id="saleForm">
+<input type="hidden" id="editId"><label>Nama item</label><input id="item" required placeholder="Contoh: Hot Wheels Mainline">
+<label>Jumlah (RM)</label><input id="amount" type="number" min="0.01" step="0.01" required placeholder="0.00">
+<div class="grid2"><div><label>Kaedah pembayaran</label><select id="method"></select></div><div><label>Event / lokasi</label><input id="event" placeholder="Contoh: HobbyCon 2026"></div></div>
+<div class="grid2"><div><label>Tarikh</label><input id="date" type="date" required></div><div><label>Masa</label><input id="time" type="time" required></div></div>
+<button class="full" type="submit">Simpan rekod</button><button class="full secondary hidden" type="button" id="cancelEdit">Batal edit</button>
+</form><p class="muted">Tarikh dan masa diisi automatik. Boleh ubah untuk key-in jualan lepas.</p></div></section>
+<section id="history" class="hidden"><div class="card"><h2>Sejarah jualan</h2>
+<label>Cari item / event / jumlah</label><input id="search" placeholder="Taip untuk cari...">
+<div class="grid2"><div><label>Dari tarikh</label><input type="date" id="from"></div><div><label>Hingga tarikh</label><input type="date" id="to"></div></div>
+<div class="grid2"><div><label>Kaedah pembayaran</label><select id="filterMethod"><option value="">Semua</option></select></div><div><label>Event / lokasi</label><select id="filterEvent"><option value="">Semua</option></select></div></div>
+<div class="row" style="margin-top:12px"><span class="muted" id="historyCount">0 rekod</span><strong id="historyTotal">RM0.00</strong></div><div id="salesList"></div></div></section>
+<section id="settings" class="hidden"><div class="card"><h2>Kaedah pembayaran</h2><div id="methodsList"></div><label>Tambah kaedah baru</label><div class="row"><input id="newMethod" placeholder="Contoh: DuitNow Transfer"><button id="addMethod">Tambah</button></div></div>
+<div class="card"><h2>Backup & restore</h2><p class="muted">Simpan fail backup supaya rekod boleh dipindahkan atau dipulihkan. Data disimpan dalam browser/peranti ini.</p><button class="full" id="backup">Download backup JSON</button><label>Pulihkan daripada backup JSON</label><input type="file" id="restoreFile" accept=".json,application/json"></div>
+<div class="card"><h2>Nota penggunaan</h2><p class="muted">Versi ini menyimpan rekod pada browser/peranti yang digunakan. Jangan clear browser data tanpa membuat backup. Untuk guna di beberapa peranti, perlu eksport dan import backup.</p></div></section>
+</main>
+<script>
+const $=id=>document.getElementById(id);const KEY='np_sales_tracker_v1';
+let db=JSON.parse(localStorage.getItem(KEY)||'{"sales":[],"methods":["CASH","DUITNOW QR","TNG E-WALLET","ATOME","GRAB PAYLATER","SPAYLATER","BANK TRANSFER","OTHER"]}');
+let dashRange=null;
+function save(){localStorage.setItem(KEY,JSON.stringify(db));render()}
+function money(n){return 'RM'+Number(n||0).toFixed(2)}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function switchTab(t){document.querySelectorAll('section').forEach(s=>s.classList.toggle('hidden',s.id!==t));document.querySelectorAll('.tab').forEach(b=>{b.classList.toggle('active',b.dataset.tab===t);b.classList.toggle('secondary',b.dataset.tab!==t)})}
+document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>switchTab(b.dataset.tab));
+function setOptions(){ $('method').innerHTML=db.methods.map(m=>`<option>${esc(m)}</option>`).join('');$('filterMethod').innerHTML='<option value="">Semua</option>'+db.methods.map(m=>`<option>${esc(m)}</option>`).join('');$('methodsList').innerHTML=db.methods.map((m,i)=>`<div class="row sale"><span>${esc(m)}</span><button class="danger" data-remove="${i}">Padam</button></div>`).join('')||'<p class="muted">Tiada kaedah pembayaran.</p>';document.querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>{if(confirm('Padam kaedah ini daripada pilihan? Rekod lama kekal.')){db.methods.splice(+b.dataset.remove,1);save()}})}
+function filtered(){let q=$('search').value.toLowerCase(),f=$('from').value,t=$('to').value,m=$('filterMethod').value,e=$('filterEvent').value;return [...db.sales].filter(s=>(!q||[s.item,s.event,s.amount].join(' ').toLowerCase().includes(q))&&(!f||s.date>=f)&&(!t||s.date<=t)&&(!m||s.method===m)&&(!e||s.event===e)).sort((a,b)=>(b.date+b.time).localeCompare(a.date+a.time))}
+function render(){setOptions();let all=db.sales;let d=all.filter(s=>!dashRange||((!dashRange.f||s.date>=dashRange.f)&&(!dashRange.t||s.date<=dashRange.t)));let sum=a=>a.reduce((n,s)=>n+Number(s.amount),0);$('total').textContent=money(sum(d));$('count').textContent=d.length;$('cash').textContent=money(sum(d.filter(s=>s.method==='CASH')));$('noncash').textContent=money(sum(d.filter(s=>s.method!=='CASH')));$('dashPeriod').textContent=dashRange?`${dashRange.f||'awal'} → ${dashRange.t||'terkini'}`:'Semua rekod';
+$('paymentSummary').innerHTML=db.methods.map(m=>`<div class="row sale"><span>${esc(m)}</span><b>${money(sum(d.filter(s=>s.method===m)))}</b></div>`).join('')||'Belum ada rekod.';
+let ev=[...new Set(d.map(s=>s.event).filter(Boolean))];$('eventSummary').innerHTML=ev.map(e=>`<div class="row sale"><span>${esc(e)}</span><b>${money(sum(d.filter(s=>s.event===e)))}</b></div>`).join('')||'Belum ada rekod.';
+let events=[...new Set(all.map(s=>s.event).filter(Boolean))];$('filterEvent').innerHTML='<option value="">Semua</option>'+events.map(e=>`<option>${esc(e)}</option>`).join('');
+let rows=filtered();$('historyCount').textContent=rows.length+' rekod';$('historyTotal').textContent=money(sum(rows));$('salesList').innerHTML=rows.map(s=>`<div class="sale"><div class="row"><strong>${esc(s.item)}</strong><span class="amount">${money(s.amount)}</span></div><div class="row muted"><span>${esc(s.method)} · ${esc(s.event||'Tiada event')}</span><span>${esc(s.date)} ${esc(s.time)}</span></div><div class="actions" style="margin-top:7px"><button class="secondary" data-edit="${s.id}">Edit</button><button class="danger" data-del="${s.id}">Padam</button></div></div>`).join('')||'<p class="muted">Belum ada rekod yang sepadan.</p>';
+document.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>edit(b.dataset.edit));document.querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>{if(confirm('Padam rekod jualan ini?')){db.sales=db.sales.filter(s=>String(s.id)!==b.dataset.del);save()}})}
+function resetForm(){ $('saleForm').reset();$('editId').value='';$('formTitle').textContent='Rekod jualan baru';$('cancelEdit').classList.add('hidden');let n=new Date();$('date').value=n.toLocaleDateString('en-CA');$('time').value=n.toTimeString().slice(0,5)}
+function edit(id){let s=db.sales.find(x=>String(x.id)===String(id));if(!s)return;switchTab('add');$('formTitle').textContent='Edit rekod jualan';$('editId').value=s.id;$('item').value=s.item;$('amount').value=s.amount;$('method').value=s.method;$('event').value=s.event;$('date').value=s.date;$('time').value=s.time;$('cancelEdit').classList.remove('hidden')}
+$('saleForm').onsubmit=e=>{e.preventDefault();let id=$('editId').value;let s={id:id||Date.now(),item:$('item').value.trim(),amount:Number($('amount').value),method:$('method').value,event:$('event').value.trim(),date:$('date').value,time:$('time').value};if(id)db.sales=db.sales.map(x=>String(x.id)===id?s:x);else db.sales.push(s);save();resetForm();switchTab('history')};
+$('cancelEdit').onclick=()=>{resetForm();switchTab('history')};
+['search','from','to','filterMethod','filterEvent'].forEach(id=>$(id).addEventListener('input',render));
+$('addMethod').onclick=()=>{let v=$('newMethod').value.trim().toUpperCase();if(v&&!db.methods.includes(v)){db.methods.push(v);$('newMethod').value='';save()}};
+$('applyDash').onclick=()=>{dashRange={f:$('dashFrom').value,t:$('dashTo').value};render()};$('resetDash').onclick=()=>{dashRange=null;$('dashFrom').value='';$('dashTo').value='';render()};
+$('printReport').onclick=()=>window.print();
+$('exportCsv').onclick=()=>{let rows=[['Date','Time','Item','Amount RM','Payment','Event'],...db.sales.map(s=>[s.date,s.time,s.item,s.amount,s.method,s.event])];let csv=rows.map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\r\n');download(new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'}),'np-sales.csv')};
+$('backup').onclick=()=>download(new Blob([JSON.stringify(db,null,2)],{type:'application/json'}),'np-sales-backup.json');
+$('restoreFile').onchange=async e=>{let f=e.target.files[0];if(!f)return;try{let x=JSON.parse(await f.text());if(!Array.isArray(x.sales)||!Array.isArray(x.methods))throw 0;if(confirm('Pulihkan backup? Data semasa akan diganti.')){db=x;save();alert('Backup berjaya dipulihkan.')}}catch{alert('Fail backup tidak sah.')}e.target.value=''};
+function download(blob,name){let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();URL.revokeObjectURL(a.href)}
+resetForm();render();
+</script><script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));}</script></body></html>

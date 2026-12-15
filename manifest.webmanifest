@@ -1,13 +1,23 @@
 {
-  "name": "NP SALES TRACKER V5.2.2",
-  "short_name": "NP SALES V5.2.2",
+  "name": "NP SALES TRACKER V5.2.3",
+  "short_name": "NP SALES V5.2.3",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#071a36",
   "theme_color": "#071a36",
   "icons": [
-    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
-    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
   ]
 }

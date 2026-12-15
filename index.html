@@ -109,8 +109,62 @@ nav#nav{display:none!important}
 .pay.pay-logo-only .pay-logo img{width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain}
 .pay.pay-logo-only.sel{border:2px solid var(--blue);background:#edf5ff;box-shadow:0 0 0 3px rgba(20,120,248,.10)}
 @media(max-width:420px){.home-menu{gap:9px}.home-menu-item{min-height:105px}.pay.pay-logo-only{min-height:82px}.pay.pay-logo-only .pay-logo{height:58px}}
+
+/* V5.2.6 colorful modern homepage + persistent light/dark theme */
+:root{color-scheme:light;--bg:#f3f6fc;--ink:#17263d;--muted:#68778d;--line:#dce5f2;--surface:#ffffff;--surface2:#f3f6fc;--input-bg:#fff;--shadow:0 10px 28px rgba(28,58,105,.08)}
+body{background:var(--bg);color:var(--ink);transition:background .2s,color .2s}
+header{background:var(--surface);border-color:var(--line);box-shadow:0 3px 14px rgba(18,40,75,.04)}
+.card,.item,.home-menu-item{background:var(--surface);color:var(--ink);border-color:var(--line);box-shadow:var(--shadow)}
+.metric,.mutedbox,.pricebox{background:var(--surface2);color:var(--ink)}
+input,select,textarea{background:var(--input-bg);color:var(--ink);border-color:var(--line)}
+.home-welcome{padding:28px 12px 20px}
+.home-welcome h1{font-size:clamp(23px,5vw,30px);letter-spacing:1.8px;background:linear-gradient(100deg,#1268dc,#7b45df,#e04469);-webkit-background-clip:text;background-clip:text;color:transparent}
+.home-welcome p{letter-spacing:3px}
+.home-menu{gap:14px;padding:8px 0 24px}
+.home-menu-item{position:relative;overflow:hidden;min-height:136px;border:1px solid rgba(120,150,200,.22);border-radius:21px;gap:12px;font-size:14px;box-shadow:0 9px 25px rgba(26,57,102,.09);transition:transform .18s,box-shadow .18s}
+.home-menu-item:before{content:"";position:absolute;inset:0 0 auto;height:5px;background:var(--menu-accent,#2878ed)}
+.home-menu-item:nth-child(1){--menu-accent:linear-gradient(90deg,#2878ed,#37b4f5)}
+.home-menu-item:nth-child(2){--menu-accent:linear-gradient(90deg,#16a879,#53d6a3)}
+.home-menu-item:nth-child(3){--menu-accent:linear-gradient(90deg,#8b55df,#c27bf1)}
+.home-menu-item:nth-child(4){--menu-accent:linear-gradient(90deg,#ed8a28,#ffc45b)}
+.home-menu-item:nth-child(5){--menu-accent:linear-gradient(90deg,#e34c70,#ff8b9c)}
+.home-menu-item:nth-child(6){--menu-accent:linear-gradient(90deg,#168fba,#51c7db)}
+.home-menu-item:nth-child(7){--menu-accent:linear-gradient(90deg,#52627b,#91a0b5)}
+.home-menu-item .nav-icon{width:68px;height:68px;flex-basis:68px;border:1px solid transparent;background:var(--menu-icon-bg,#eaf2ff);color:var(--menu-icon,#2878ed);box-shadow:inset 0 0 0 1px rgba(255,255,255,.6)}
+.home-menu-item:nth-child(1) .nav-icon{--menu-icon:#2878ed;--menu-icon-bg:#e7f1ff}
+.home-menu-item:nth-child(2) .nav-icon{--menu-icon:#16a879;--menu-icon-bg:#e2f8ef}
+.home-menu-item:nth-child(3) .nav-icon{--menu-icon:#8b55df;--menu-icon-bg:#f1eaff}
+.home-menu-item:nth-child(4) .nav-icon{--menu-icon:#ed8a28;--menu-icon-bg:#fff1df}
+.home-menu-item:nth-child(5) .nav-icon{--menu-icon:#e34c70;--menu-icon-bg:#ffe9ef}
+.home-menu-item:nth-child(6) .nav-icon{--menu-icon:#168fba;--menu-icon-bg:#e3f7fb}
+.home-menu-item:nth-child(7) .nav-icon{--menu-icon:#52627b;--menu-icon-bg:#edf0f5}
+.home-menu-item .nav-icon svg{width:32px;height:32px;stroke-width:2}
+.home-menu-item:active{transform:translateY(1px) scale(.985);box-shadow:0 4px 12px rgba(26,57,102,.12)}
+.back-home{background:linear-gradient(100deg,#e7f0ff,#f0eaff);color:#2459a7;border:1px solid #d9e5fa}
+.theme-toggle{display:flex;align-items:center;justify-content:center;gap:7px;margin:7px auto 1px;padding:7px 13px;border:1px solid var(--line);border-radius:999px;background:var(--surface2);color:var(--ink);font-size:10px;font-weight:900;letter-spacing:.6px;cursor:pointer}
+.theme-toggle span:first-child{font-size:15px;line-height:1}
+body.dark-mode{color-scheme:dark;--bg:#0b1220;--ink:#e7edf8;--muted:#9baac0;--line:#26354c;--surface:#131f31;--surface2:#1a2940;--input-bg:#101b2b;--shadow:0 10px 28px rgba(0,0,0,.22);background:var(--bg);color:var(--ink)}
+body.dark-mode header,body.dark-mode nav{background:var(--surface);border-color:var(--line)}
+body.dark-mode .app-title,body.dark-mode .home-welcome h1{color:#e7edf8}
+body.dark-mode .home-welcome h1{background:linear-gradient(100deg,#68aaff,#c39aff,#ff8ca6);-webkit-background-clip:text;background-clip:text;color:transparent}
+body.dark-mode .card,body.dark-mode .item,body.dark-mode .home-menu-item{background:var(--surface);color:var(--ink);border-color:var(--line)}
+body.dark-mode .metric,body.dark-mode .mutedbox,body.dark-mode .pricebox{background:var(--surface2);color:var(--ink)}
+body.dark-mode input,body.dark-mode select,body.dark-mode textarea{background:var(--input-bg);color:var(--ink);border-color:var(--line)}
+body.dark-mode .pay{background:var(--surface);border-color:var(--line);color:#80b8ff}
+body.dark-mode .pay.pay-logo-only{background:var(--surface)}
+body.dark-mode .pay.pay-logo-only .pay-logo{background:#fff}
+body.dark-mode .tabs button,body.dark-mode nav button,body.dark-mode .chip{background:#263750;color:#dce8f8}
+body.dark-mode .tabs button.on,body.dark-mode nav .on{background:#2878ed;color:#fff}
+body.dark-mode .back-home{background:linear-gradient(100deg,#1c3558,#30254b);color:#b8d4ff;border-color:#344c70}
+body.dark-mode .secondary{background:#243b5d;color:#c9ddff}
+body.dark-mode .danger{background:#482632;color:#ffb9c4}
+body.dark-mode td,body.dark-mode th,body.dark-mode .line{border-color:var(--line)}
+body.dark-mode .bar{background:#2a3b53}
+body.dark-mode .home-menu-item .nav-icon{box-shadow:none}
+@media(max-width:560px){.home-menu{gap:10px}.home-menu-item{min-height:124px;border-radius:18px;font-size:13px}.home-menu-item .nav-icon{width:62px;height:62px;flex-basis:62px}.theme-toggle{margin-top:6px}}
+
 </style></head><body>
-<header><img class="header-logo" src="header-logo.png" alt="N.P TOYS & HOBBY"><div class="app-title">NP SALES TRACKER V5.2.6</div></header>
+<header><img class="header-logo" src="header-logo.png" alt="N.P TOYS & HOBBY"><div class="app-title">NP SALES TRACKER V5.2.6</div><button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch theme"><span id="themeIcon">🌙</span><span id="themeLabel">DARK MODE</span></button></header>
 <nav id="nav">
 <button class="on" data-page="dash"><span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="5" rx="2"/><rect x="13" y="10" width="8" height="11" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/></svg></span><span>Dashboard</span></button>
 <button data-page="sale"><span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v5h5M9 12h6M9 16h3"/><path d="m14 18 5-5 2 2-5 5-3 1z"/></svg></span><span>Key In Sale</span></button>
@@ -160,6 +214,11 @@ function persist(){localStorage.setItem(DBKEY,JSON.stringify({version:5,schemaVe
 function go(id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('on',p.id===id));document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.page===id));if(id==='dash')dashboard();if(id==='history')renderHistory();if(id==='settings')renderSettings();if(id==='analytics')renderAnalytics();if(id==='ttfl')renderTTFL();window.scrollTo(0,0)};window.go=go;document.querySelectorAll('#nav button').forEach(b=>b.onclick=()=>go(b.dataset.page));
 const homeMenu=$('homeMenu');document.querySelectorAll('#nav button').forEach(b=>{const item=document.createElement('button');item.type='button';item.className='home-menu-item';item.innerHTML=b.innerHTML;item.onclick=()=>go(b.dataset.page);homeMenu.appendChild(item)});
 document.querySelectorAll('main .page:not(#home)').forEach(page=>{const back=document.createElement('button');back.type='button';back.className='back-home';back.innerHTML='<span aria-hidden="true">⌂</span> BACK TO HOMEPAGE';back.onclick=()=>go('home');page.insertBefore(back,page.firstChild)});
+// Theme preference is stored separately; sales/settings database is never modified.
+const THEME_KEY='np_sales_tracker_theme_v1';
+function applyTheme(mode){const dark=mode==='dark';document.body.classList.toggle('dark-mode',dark);const icon=$('themeIcon'),label=$('themeLabel'),btn=$('themeToggle');if(icon)icon.textContent=dark?'☀️':'🌙';if(label)label.textContent=dark?'LIGHT MODE':'DARK MODE';if(btn)btn.setAttribute('aria-label',dark?'Switch to light mode':'Switch to dark mode');}
+let savedTheme='light';try{savedTheme=localStorage.getItem(THEME_KEY)||'light'}catch(e){}applyTheme(savedTheme);
+$('themeToggle').onclick=()=>{const next=document.body.classList.contains('dark-mode')?'light':'dark';applyTheme(next);try{localStorage.setItem(THEME_KEY,next)}catch(e){}};
 
 function totalItem(i){return (Number(i.price)||0)*(i.priceType==='TOTAL PRICE'?1:(Number(i.qty)||1))}function totalSale(s){return Number.isFinite(+s.total)?+s.total:(s.items||[]).reduce((a,i)=>a+totalItem(i),0)}function payLogo(m){
  const files={'DuitNow QR':'payment-duitnow.png','TNG E-Wallet':'payment-tng.png','Atome':'payment-atome.png','Boost PayLater':'payment-boost.png','Grab PayLater':'payment-grab-paylater.png','SPayLater':'payment-spaylater.png','Ryt PayLater':'payment-ryt.png'};

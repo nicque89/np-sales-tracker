@@ -34,3 +34,11 @@ Important:
 
 V5.1.1 HOTFIX:
 Fixed ADD NEW handlers for Brand, Venue, Payment Method, Regular Customer and Remark. They now resolve the current settings arrays after localStorage load/restore, then persist and rerender the visible list. Existing DB key np_sales_tracker_v4 is unchanged.
+
+
+V5.2.1 PATCH
+- Fix dynamic Hot Wheels MAINLINE controls for all item rows.
+- Normalize Hot Wheels category/subcategory values when editing existing History records.
+- Normalize Blokees vendor/product type selections before validation.
+- Refresh horizontal N.P TOYS & HOBBY header logo and V5.2.1 home-screen icons.
+- Existing localStorage database key remains np_sales_tracker_v4.

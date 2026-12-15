@@ -1,6 +1,6 @@
 {
-  "name": "NP TOYS & HOBBY SALES TRACKER V5.1",
-  "short_name": "NP SALES V5.1",
+  "name": "NP SALES TRACKER V5.2",
+  "short_name": "NP SALES V5.2",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

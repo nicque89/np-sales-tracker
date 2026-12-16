@@ -1,4 +1,4 @@
-<!doctype html><html lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="app-version" content="5.5.8"><meta name="theme-color" content="#071a36"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="NP SALES V5.5.6"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" href="favicon-32.png"><title>NP SALES TRACKER V5.5.8</title>
+<!doctype html><html lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="app-version" content="5.5.9"><meta name="theme-color" content="#071a36"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="NP SALES V5.5.9"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" href="favicon-32.png"><title>NP SALES TRACKER V5.5.9</title>
 <style>
 :root{--navy:#071a36;--blue:#1478f8;--red:#e5394b;--bg:#f2f5fa;--line:#dce4ef;--ink:#17263d;--muted:#68778d;--green:#13834a}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px -apple-system,BlinkMacSystemFont,Arial,sans-serif}header{background:#fff;border-bottom:1px solid var(--line);padding:8px 12px;text-align:center;position:sticky;top:0;z-index:5}.header-logo{width:min(62vw,170px);height:55px;object-fit:contain;display:block;margin:auto}.app-title{font-weight:900;font-size:12px;letter-spacing:.8px;color:var(--navy)}nav{display:flex;gap:6px;overflow:auto;background:white;padding:8px;position:sticky;top:78px;z-index:4;border-bottom:1px solid var(--line)}nav button,.btn,.chip{border:0;border-radius:9px;padding:10px 12px;background:#edf2f9;color:#30445f;font-weight:800;white-space:nowrap;cursor:pointer}nav button{font-size:12px}nav .on,.primary{background:var(--blue);color:#fff}.page{display:none;max-width:980px;margin:auto;padding:12px}.page.on{display:block}.card,.item{background:white;border:1px solid var(--line);border-radius:13px;padding:14px;margin-bottom:12px}.item{margin:8px 0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.metric{background:#f5f8fc;padding:12px;border-radius:10px;min-width:0}.metric b{display:block;font-size:19px;margin-top:5px;overflow-wrap:anywhere}h2{font-size:19px;margin:5px 0 13px}h3{font-size:15px;margin:0 0 10px}label{display:block;font-size:12px;font-weight:800;margin:10px 0 5px}input,select,textarea{width:100%;padding:10px;border:1px solid #cbd6e4;border-radius:9px;background:white;color:var(--ink);font:inherit;min-width:0}input[type=checkbox],input[type=radio]{width:auto}button:disabled{opacity:.45;cursor:not-allowed}.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}.line{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid #edf1f6;align-items:center}.line strong{white-space:nowrap;font-variant-numeric:tabular-nums}.muted,small{font-size:12px;color:var(--muted)}.chips,.paygrid,.radios{display:flex;gap:6px;flex-wrap:wrap}.chip{font-size:11px;padding:7px 9px}.chip.sel,.pay.sel{outline:2px solid var(--blue);background:#eaf4ff}.pay{border:1px solid var(--line);background:#fff;border-radius:9px;padding:9px 8px;font-size:11px;font-weight:800;display:flex;align-items:center;gap:7px;cursor:pointer}.pay-logo{display:inline-flex;min-width:38px;height:30px;padding:0 5px;align-items:center;justify-content:center;border-radius:7px;background:#edf2f9;color:#17365f;font-size:9px;font-weight:900;flex:0 0 38px}.pay-logo img{max-width:100%;max-height:100%;object-fit:contain}.primary,.secondary,.danger{border:0;border-radius:9px;padding:11px 13px;font-weight:900;cursor:pointer}.secondary{background:#eaf1fb;color:#164c91}.danger{background:#fff0f1;color:#b42336}.primary{background:var(--blue);color:white}.full{width:100%}.total{text-align:right;font-size:21px;font-weight:900;padding:12px 0}.mutedbox{background:#f5f8fc;border-radius:10px;padding:11px}.hidden{display:none!important}.tabs{display:flex;gap:6px;overflow:auto;margin-bottom:10px}.tabs button{border:0;border-radius:8px;padding:9px 11px;background:#e8eef7;font-weight:800;white-space:nowrap}.tabs button.on{background:var(--navy);color:white}.pill{display:inline-block;border-radius:20px;background:#eaf1fb;padding:4px 8px;font-size:10px;font-weight:800}.success{color:var(--green)}.warn{color:#a35c00}.setting-row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--line)}.setting-row span{overflow-wrap:anywhere}.setting-actions{display:flex;gap:4px}.setting-actions button{padding:7px;font-size:10px}.setting-row{min-width:0}.setting-row>span{min-width:0;flex:1}.setting-actions{flex-shrink:0}.summary-item{border:1px solid var(--line);border-radius:10px;padding:10px;margin:8px 0}.bar{height:8px;background:#e8eef7;border-radius:8px;overflow:hidden}.bar i{display:block;height:100%;background:var(--blue)}table{width:100%;border-collapse:collapse;font-size:12px}td,th{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top}.scroll{overflow:auto}.brandmark{width:100%;max-height:84px;object-fit:contain}.pricebox{background:#f5f8fc;padding:9px;border-radius:9px}.pricebox .smalllabel{font-size:10px;font-weight:900;letter-spacing:.4px}.pricechoice{display:flex;gap:5px;margin-top:5px}.pricechoice button{flex:1;padding:7px 5px;border:1px solid #cbd6e4;background:white;border-radius:7px;font-size:10px;font-weight:900}.pricechoice button.on{background:#eaf4ff;border-color:var(--blue);color:#1459a8}@media(max-width:560px){html,body{width:100%;max-width:100%;overflow-x:hidden}nav{top:75px;max-width:100vw}.page{width:100%;max-width:100%;min-width:0;padding:9px;overflow-x:hidden}.card{padding:11px;min-width:0}.grid,.grid3,.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:7px}.two>*{min-width:0}.setting-row{flex-wrap:wrap;min-width:0}.setting-row>span{flex:1 1 100%;min-width:0}.setting-actions{margin-left:auto}.header-logo{height:48px;width:min(92vw,390px)}input,select,textarea{min-width:0;max-width:100%}.paygrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.pay{min-width:0;white-space:normal}.brandmark{max-width:100%}}@media(max-width:380px){.two{grid-template-columns:1fr}.setting-actions{width:100%}.setting-actions button{flex:1}}
 input#ttflVenue{text-transform:uppercase} .setting-row{overflow-wrap:anywhere} @media(max-width:560px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}#eventSettings .setting-row{align-items:flex-start}#eventSettings .setting-row>span{flex-basis:100%}#eventSettings .setting-actions{margin-left:auto}} @media(max-width:360px){.two{grid-template-columns:1fr}} 
@@ -427,7 +427,7 @@ body.dark-mode #overallFlowCard .metric:nth-child(3){background:#ddf5e9}body.dar
 #salePayments .pay.pay-logo-only.sel,#collectionPayments .pay.pay-logo-only.sel,#invoicePaymentMethods .pay.pay-logo-only.sel{border:3px solid #1478f8!important;background:#edf5ff!important;box-shadow:0 0 0 3px rgba(20,120,248,.12)!important}
 @media(max-width:560px){#salePayments.paygrid,#collectionPayments.paygrid,#invoicePaymentMethods.paygrid{grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:6px!important}.collection-booking-options{grid-template-columns:1fr!important}.invoice-date-row{gap:9px!important}}
 </style></head><body>
-<header><img class="header-logo" src="header-logo.png" alt="N.P TOYS & HOBBY"><div class="app-title">NP SALES TRACKER V5.5.8</div></header>
+<header><img class="header-logo" src="header-logo.png" alt="N.P TOYS & HOBBY"><div class="app-title">NP SALES TRACKER V5.5.9</div></header>
 <div id="saleSuccessOverlay" class="sale-success-overlay hidden" role="status" aria-live="assertive" aria-label="Sales report successfully recorded"><div class="success-note"><div class="note-lines"></div><div class="note-done">DONE</div><div class="success-pen" aria-hidden="true">✎</div><div class="success-tick">✓</div></div><div class="success-message">Sales Report Successfully Recorded</div></div>
 <nav id="nav">
 <button class="on" data-page="dash"><span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="5" rx="2"/><rect x="13" y="10" width="8" height="11" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/></svg></span><span>Dashboard</span></button><button data-page="invoice"><span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h9l4 4v16H6z"/><path d="M15 2v5h5M9 12h7M9 16h7"/></svg></span><span>Invoice</span></button>
@@ -731,7 +731,7 @@ document.querySelectorAll('[data-invoice-tab]').forEach(b=>b.addEventListener('c
 document.querySelectorAll('[data-invoice-filter]').forEach(b=>b.addEventListener('click',()=>{invoiceFilter=b.dataset.invoiceFilter;document.querySelectorAll('[data-invoice-filter]').forEach(x=>x.classList.toggle('on',x===b));renderInvoiceRows()}));
 $('invoiceSearchToggle').onclick=()=>{invoiceSearchOpen=!invoiceSearchOpen;$('invoiceSearch').classList.toggle('hidden',!invoiceSearchOpen);if(invoiceSearchOpen)$('invoiceSearch').focus()};$('invoiceSearch').oninput=renderInvoiceRows;
 $('newInvoice').onclick=()=>openInvoiceEditor();$('closeInvoiceEditor').onclick=()=>{invoiceClearForm();$('invoiceEditor').classList.add('hidden');invoiceShowTab('add')};$('invoiceClearAll').onclick=()=>{if(confirm('CLEAR ALL fields in this invoice form?'))invoiceClearForm()};$('invDuePreset').onchange=invoiceDueCalculate;$('invDate').onchange=invoiceDueCalculate;$('invPaid').oninput=invoiceTotals;$('invDeposit').onchange=()=>{if($('invDeposit').checked)$('invBooking').checked=false};$('invBooking').onchange=()=>{if($('invBooking').checked)$('invDeposit').checked=false};$('invoiceClientAdd').onclick=()=>{invoiceReturnToEditor=true;invoiceShowTab('clients');$('invoiceClientSearch').value='';renderInvoiceClients();};$('addInvoiceLine').onclick=()=>{invoiceLineDraft.push({name:'',qty:1,price:0,comboPrice:false,discountOn:false,discountType:'percent',discountValue:0});renderInvoiceDraft()};
-$('saveInvoice').onclick=()=>{const client=$('invClient').value.trim(),{total,paid,balance,status}=invoiceTotals();if(!client||!$('invDate').value||!invoiceLineDraft.length||invoiceLineDraft.some(x=>!String(x.name||'').trim()||!(Number(x.qty)>0)||!(Number(x.price)>=0))||total<=0){alert('Lengkapkan CLIENT NAME, ITEM DESCRIPTION, QUANTITY dan PRICE.');return}if(!customers.some(c=>c.toLowerCase()===client.toLowerCase())){customers.push(client);persist();fillCustomers()}const prefix=status==='FULLY PAID'?'NP-PR-':'NP-INV-',existing=invoiceEditingId?invoices.find(x=>String(x.id)===String(invoiceEditingId)):null,number=existing?.invoiceNo||prefix+String(Math.max(0,...invoices.filter(x=>String(x.invoiceNo||'').startsWith(prefix)).map(x=>Number(String(x.invoiceNo).split('-').pop())||0))+1).padStart(5,'0');const record={id:invoiceEditingId||Date.now(),invoiceNo:number,client,date:$('invDate').value,due:$('invDue').value,items:invoiceLineDraft.map(x=>({...x,finalPrice:invoiceLineAmount(x)})),total,paid,balance,deposit:$('invDeposit').checked,booking:$('invBooking').checked,remark:$('invRemark').value};if(invoiceEditingId)invoices=invoices.map(x=>String(x.id)===String(invoiceEditingId)?record:x);else invoices.push(record);persist();invoiceClearForm();$('invoiceEditor').classList.add('hidden');invoiceShowTab('invoices');renderInvoiceRows();alert('Invoice berjaya disimpan.')};
+$('saveInvoice').onclick=()=>{const client=$('invClient').value.trim(),{total,paid,balance,status}=invoiceTotals();if(!client||!$('invDate').value||!invoiceLineDraft.length||invoiceLineDraft.some(x=>!String(x.name||'').trim()||!(Number(x.qty)>0)||!(Number(x.price)>=0))||total<=0){alert('Lengkapkan CLIENT NAME, ITEM DESCRIPTION, QUANTITY dan PRICE.');return}if(!customers.some(c=>c.toLowerCase()===client.toLowerCase())){customers.push(client);persist();fillCustomers()}const prefix=status==='FULLY PAID'?'NP-PR-':'NP-INV-',existing=invoiceEditingId?invoices.find(x=>String(x.id)===String(invoiceEditingId)):null,number=existing?.invoiceNo||prefix+String(Math.max(0,...invoices.filter(x=>String(x.invoiceNo||'').startsWith(prefix)).map(x=>Number(String(x.invoiceNo).split('-').pop())||0))+1).padStart(5,'0');const record={id:invoiceEditingId||Date.now(),invoiceNo:number,client,date:$('invDate').value,due:$('invDue').value,items:invoiceLineDraft.map(x=>({...x,finalPrice:invoiceLineAmount(x)})),total,paid,balance,paidAt:status==='FULLY PAID'?(existing?.paidAt||Date.now()):null,archivedAt:status==='FULLY PAID'?(existing?.archivedAt||null):null,deposit:$('invDeposit').checked,booking:$('invBooking').checked,remark:$('invRemark').value};if(invoiceEditingId)invoices=invoices.map(x=>String(x.id)===String(invoiceEditingId)?record:x);else invoices.push(record);persist();invoiceClearForm();$('invoiceEditor').classList.add('hidden');invoiceShowTab('invoices');renderInvoiceRows();alert('Invoice berjaya disimpan.')};
 $('invoiceAddClient').onclick=()=>{const v=$('invoiceNewClient').value.trim();if(!v){alert('Masukkan nama customer.');return}if(customers.some(c=>c.toLowerCase()===v.toLowerCase())){alert('Customer sudah wujud.');return}customers.push(v);$('invoiceNewClient').value='';persist();fillCustomers();renderInvoiceClients()};
 ['invoiceNewItemType','invoiceNewItemCode','invoiceNewItemBrand','invoiceNewItem','invoiceNewItemPrice','invoiceNewItemEtaMode','invoiceNewItemEtaDate'].forEach(id=>$(id)?.addEventListener('input',invoiceItemPreview));$('invoiceNewItemPrice').addEventListener('blur',()=>{if($('invoiceNewItemPrice').value!=='')$('invoiceNewItemPrice').value=Number($('invoiceNewItemPrice').value).toFixed(2)});document.querySelectorAll('#invoiceItems .remark-checks input').forEach(x=>x.addEventListener('change',invoiceItemPreview));$('invoiceNewItemEtaMode').onchange=()=>{const m=$('invoiceNewItemEtaMode').value;$('invoiceNewItemEtaDate').classList.toggle('hidden',m!=='date');$('invoiceEtaMonthFields').classList.toggle('hidden',m!=='MONTH RANGE');$('invoiceEtaSingleField').classList.toggle('hidden',m!=='MONTH YEAR');invoiceItemPreview()};['invoiceEtaFrom','invoiceEtaTo','invoiceEtaSingle','invoiceEtaDelay'].forEach(id=>$(id)?.addEventListener('input',invoiceItemPreview));$('invoiceEtaFrom').onchange=invoiceItemPreview;$('invoiceEtaTo').onchange=invoiceItemPreview;$('invoiceEtaSingle').onchange=invoiceItemPreview;
 $('invoiceAddItem').onclick=()=>{const name=$('invoiceNewItem').value.trim(),price=Math.round((Number($('invoiceNewItemPrice').value)||0)*100)/100;if(!name||!Number.isFinite(price)||price<0){alert('Masukkan nama item dan harga yang sah.');return}const mode=$('invoiceNewItemEtaMode').value,eta=invoiceEta(),item={id:Date.now(),type:$('invoiceNewItemType').value,code:$('invoiceNewItemCode').value.trim(),brand:$('invoiceNewItemBrand').value,name,price,eta,etaMode:mode,etaDate:$('invoiceNewItemEtaDate').value,etaFrom:$('invoiceEtaFrom').value,etaTo:$('invoiceEtaTo').value,etaSingle:$('invoiceEtaSingle').value,etaDelay:$('invoiceEtaDelay').checked,remarks:[...document.querySelectorAll('#invoiceItems .remark-checks input:checked')].map(x=>x.value)};const edit=$('invoiceAddItem').dataset.editIndex;const itemPreviewText=`[${item.type}] ${item.code?item.code+': ':''}${item.brand?item.brand+' ':''}${item.name}\n${item.remarks.join(' · ')}\nPRICE: RM${item.price.toFixed(2)}\nETA: ${item.eta}`;if(!confirm('CONFIRM ITEM DETAILS\n\n'+itemPreviewText+'\n\nOK = SAVE, Cancel = EDIT'))return;if(edit!==undefined){invoiceItems[Number(edit)]=item;delete $('invoiceAddItem').dataset.editIndex;$('invoiceAddItem').textContent='＋ ADD ITEM'}else invoiceItems.push(item);persist();['invoiceNewItemCode','invoiceNewItem','invoiceNewItemPrice','invoiceNewItemEtaDate'].forEach(id=>$(id).value='');$('invoiceNewItemType').value='READY STOCK';$('invoiceNewItemBrand').value='';$('invoiceNewItemEtaMode').value='date';$('invoiceNewItemEtaDate').classList.remove('hidden');document.querySelectorAll('#invoiceItems .remark-checks input').forEach(x=>x.checked=false);invoiceItemPreview();renderInvoiceItems();alert('Item berjaya disimpan.')};
@@ -942,7 +942,7 @@ window.__npV558State={
  async function canvasPage(record,items,page,total){const W=1200,pad=76,scale=1,canvas=document.createElement('canvas'),ctx=canvas.getContext('2d');canvas.width=W;canvas.height=1600;ctx.fillStyle='#f0f4fa';ctx.fillRect(0,0,W,1600);ctx.fillStyle='#fff';roundRect(ctx,35,35,W-70,1530,28,'#fff');let y=95;const logo=document.querySelector('.header-logo');if(logo?.complete&&logo.naturalWidth){const ratio=Math.min(1.8,760/logo.naturalWidth);ctx.drawImage(logo, pad,y,logo.naturalWidth*ratio,logo.naturalHeight*ratio);y+=Math.max(110,logo.naturalHeight*ratio+25)}else{ctx.fillStyle='#173f78';ctx.font='bold 54px Arial';ctx.fillText('N.P TOYS & HOBBY',pad,y+55);y+=90}ctx.fillStyle='#17263d';ctx.textAlign='right';ctx.font='bold 42px Arial';ctx.fillText(record.documentType||'INVOICE',W-pad,y+20);ctx.textAlign='left';y+=55;ctx.strokeStyle='#173f78';ctx.lineWidth=4;ctx.beginPath();ctx.moveTo(pad,y);ctx.lineTo(W-pad,y);ctx.stroke();y+=55;ctx.fillStyle='#68778d';ctx.font='24px Arial';ctx.fillText('DOCUMENT NO.',pad,y);ctx.textAlign='right';ctx.fillText('DATE',W-pad,y);y+=38;ctx.fillStyle='#17263d';ctx.font='bold 30px Arial';ctx.textAlign='left';ctx.fillText(record.invoiceNo||record.receiptNo||'',pad,y);ctx.textAlign='right';ctx.fillText(record.date||'',W-pad,y);ctx.textAlign='left';y+=65;roundRect(ctx,pad,y,W-2*pad,125,18,'#f0f4fa');ctx.fillStyle='#68778d';ctx.font='22px Arial';ctx.fillText('CLIENT',pad+25,y+35);ctx.fillStyle='#17263d';ctx.font='bold 36px Arial';ctx.fillText(String(record.client||''),pad+25,y+82);y+=170;ctx.fillStyle='#17263d';ctx.font='bold 30px Arial';ctx.fillText('ITEM DETAILS',pad,y);y+=32;ctx.fillStyle='#edf3fb';ctx.fillRect(pad,y,W-2*pad,52);ctx.fillStyle='#17263d';ctx.font='bold 21px Arial';ctx.fillText('ITEM',pad+12,y+34);ctx.textAlign='right';ctx.fillText('QTY',W-480,y+34);ctx.fillText('PRICE',W-280,y+34);ctx.fillText('AMOUNT',W-pad-12,y+34);ctx.textAlign='left';y+=65;ctx.font='22px Arial';for(const it of items){const qty=Math.max(1,Number(it.qty)||1),amt=Number(it.price)||0;let name=String(it.name||''),words=name.split(/\s+/),line='';const maxW=550;for(const word of words){const test=line?line+' '+word:word;if(ctx.measureText(test).width>maxW&&line){ctx.fillText(line,pad+12,y);y+=28;line=word}else line=test}if(line)ctx.fillText(line,pad+12,y);ctx.textAlign='right';ctx.fillText(String(qty),W-480,y);ctx.fillText(money(it.comboPrice?amt:amt/qty),W-280,y);ctx.font='bold 22px Arial';ctx.fillText(money(amt),W-pad-12,y);ctx.textAlign='left';ctx.font='22px Arial';y+=48;ctx.strokeStyle='#e5eaf1';ctx.beginPath();ctx.moveTo(pad,y-15);ctx.lineTo(W-pad,y-15);ctx.stroke()}if(page===total){y+=28;const rows=[['SUBTOTAL',record.subtotal??record.total],['DISCOUNT',-Number(record.discount||0)],['TOTAL',record.total],['AMOUNT RECEIVED',record.paid]];ctx.font='26px Arial';for(const [k,v] of rows){if(k==='DISCOUNT'&&!v)continue;ctx.fillStyle='#17263d';ctx.fillText(k,pad+260,y);ctx.textAlign='right';ctx.font='bold 27px Arial';ctx.fillText((v<0?'-':'')+money(Math.abs(v)),W-pad-10,y);ctx.textAlign='left';ctx.font='26px Arial';y+=52}const bal=Math.max(0,Number(record.total||0)-Number(record.paid||0)),status=Number(record.paid||0)>=Number(record.total||0)&&Number(record.total||0)>0?'FULLY PAID':Number(record.paid||0)<=0?'UNPAID':'PARTIALLY PAID';roundRect(ctx,pad,y+10,W-2*pad,100,18,status==='FULLY PAID'?'#dcfce7':status==='UNPAID'?'#ffe1e4':'#fff0c7');ctx.fillStyle=status==='FULLY PAID'?'#17643a':status==='UNPAID'?'#a51f2c':'#895700';ctx.textAlign='center';ctx.font='bold 34px Arial';ctx.fillText(status+(status==='FULLY PAID'?'':' · BALANCE '+money(bal)),W/2,y+72);ctx.textAlign='left';y+=150;ctx.fillStyle='#17263d';ctx.font='24px Arial';ctx.fillText('PAYMENT METHOD: '+paymentMethodDocumentLabel(record.method),pad,y);if(record.remark){y+=42;ctx.fillText('REMARK: '+record.remark,pad,y)}}else{ctx.textAlign='center';ctx.fillStyle='#68778d';ctx.font='bold 26px Arial';ctx.fillText('CONTINUED ON PAGE '+(page+1),W/2,1450)}ctx.textAlign='center';ctx.fillStyle='#17263d';ctx.font='bold 28px Arial';ctx.fillText('THANK YOU FOR YOUR SUPPORT!',W/2,1490);ctx.font='22px Arial';ctx.fillText('N.P TOYS & HOBBY · Penting Ada Hasil Bah!',W/2,1525);return canvas;}
  function roundRect(ctx,x,y,w,h,r,color){ctx.fillStyle=color;ctx.beginPath();ctx.roundRect(x,y,w,h,r);ctx.fill();}
  async function exportJpegs(record){const chunks=makeDocPages(record);for(let i=0;i<chunks.length;i++){const c=await canvasPage(record,chunks[i],i+1,chunks.length);const blob=await new Promise(resolve=>c.toBlob(resolve,'image/jpeg',.95));if(!blob)throw new Error('JPEG generation failed');const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=`${record.invoiceNo||'NP_INVOICE'}${chunks.length>1?'_PAGE_'+(i+1):''}.jpg`;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);}}
- function makeInvoiceRecord(){const client=$('invClient').value.trim(),sub=invoiceLineDraft.reduce((a,x)=>a+(Number(x.finalPrice??x.price)||0),0),on=$('invTotalDiscOn')?.checked,typ=$('invTotalDiscType')?.value,val=Number($('invTotalDiscValue')?.value)||0,disc=on?(typ==='amount'?val:sub*val/100):0,total=Math.max(0,Math.round((sub-disc)*100)/100),paid=Math.max(0,Number($('invAmountReceived')?.value)||0);if(!client||(customers||[]).every(x=>String(x).toLowerCase()!==client.toLowerCase()))throw Error('Pilih pelanggan daripada SAVED CLIENTS atau tambah pelanggan baharu.');if(!$('invDate').value||!invoiceLineDraft.length||invoiceLineDraft.some(x=>!String(x.name||'').trim()))throw Error('Lengkapkan tarikh dan semua item.');if(paid>total)throw Error('Amount received melebihi total selepas diskaun.');const status=paid>=total&&total>0?'FULLY PAID':paid<=0?'UNPAID':'PARTIALLY PAID';return {id:invoiceEditingId||Date.now(),invoiceNo:invoiceEditingId?(invoices.find(x=>String(x.id)===String(invoiceEditingId))?.invoiceNo):((c.paid>=c.total&&c.total>0?'NP-PR-':'NP-INV-')+String(Math.max(0,...(invoices||[]).filter(x=>String(x.invoiceNo||'').startsWith(c.paid>=c.total&&c.total>0?'NP-PR-':'NP-INV-')).map(x=>Number(String(x.invoiceNo).split('-').pop())||0))+1).padStart(5,'0')),client,date:$('invDate').value,due:$('invDue').value,items:invoiceLineDraft.map(x=>({...x,price:Number(x.finalPrice??x.price)||0,originalPrice:Number(x.price)||0})),subtotal:sub,total,discount:Math.round(disc*100)/100,paid,method:selectedMethod,remark:$('invRemark')?.value||'',documentType:status==='FULLY PAID'?'PAYMENT RECEIPT':'INVOICE',receiptNo:status==='FULLY PAID'?'NP-PR-'+String(Math.max(0,...(invoices||[]).filter(x=>String(x.receiptNo||x.invoiceNo||'').startsWith('NP-PR-')).map(x=>Number(String(x.receiptNo||x.invoiceNo).split('-').pop())||0))+1).padStart(5,'0'):''};}
+ function makeInvoiceRecord(){const client=$('invClient').value.trim(),sub=invoiceLineDraft.reduce((a,x)=>a+(Number(x.finalPrice??x.price)||0),0),on=$('invTotalDiscOn')?.checked,typ=$('invTotalDiscType')?.value,val=Number($('invTotalDiscValue')?.value)||0,disc=on?(typ==='amount'?val:sub*val/100):0,total=Math.max(0,Math.round((sub-disc)*100)/100),paid=Math.max(0,Number($('invAmountReceived')?.value)||0);if(!client||(customers||[]).every(x=>String(x).toLowerCase()!==client.toLowerCase()))throw Error('Pilih pelanggan daripada SAVED CLIENTS atau tambah pelanggan baharu.');if(!$('invDate').value||!invoiceLineDraft.length||invoiceLineDraft.some(x=>!String(x.name||'').trim()))throw Error('Lengkapkan tarikh dan semua item.');if(paid>total)throw Error('Amount received melebihi total selepas diskaun.');const status=paid>=total&&total>0?'FULLY PAID':paid<=0?'UNPAID':'PARTIALLY PAID';return {id:invoiceEditingId||Date.now(),invoiceNo:invoiceEditingId?(invoices.find(x=>String(x.id)===String(invoiceEditingId))?.invoiceNo):((paid>=total&&total>0?'NP-PR-':'NP-INV-')+String(Math.max(0,...(invoices||[]).filter(x=>String(x.invoiceNo||'').startsWith(paid>=total&&total>0?'NP-PR-':'NP-INV-')).map(x=>Number(String(x.invoiceNo).split('-').pop())||0))+1).padStart(5,'0')),client,date:$('invDate').value,due:$('invDue').value,items:invoiceLineDraft.map(x=>({...x,price:Number(x.finalPrice??x.price)||0,originalPrice:Number(x.price)||0})),subtotal:sub,total,discount:Math.round(disc*100)/100,paid,paidAt:status==='FULLY PAID'?(invoices.find(x=>String(x.id)===String(invoiceEditingId))?.paidAt||Date.now()):null,archivedAt:null,method:selectedMethod,remark:$('invRemark')?.value||'',documentType:status==='FULLY PAID'?'PAYMENT RECEIPT':'INVOICE',receiptNo:status==='FULLY PAID'?'NP-PR-'+String(Math.max(0,...(invoices||[]).filter(x=>String(x.receiptNo||x.invoiceNo||'').startsWith('NP-PR-')).map(x=>Number(String(x.receiptNo||x.invoiceNo).split('-').pop())||0))+1).padStart(5,'0'):''};}
  // Preview button generates a professional branded layout and wires working export controls.
  if($('invoicePreviewBtn'))$('invoicePreviewBtn').onclick=()=>{try{const r=makeInvoiceRecord();const pages=makeDocPages(r);$('invoicePreviewContent').innerHTML=pages.map((p,i)=>docHtml(r,p,i+1,pages.length)).join('');$('invoicePreviewPanel').classList.remove('hidden');let actions=$('invoiceExportActionsV547');if(!actions){actions=document.createElement('div');actions.id='invoiceExportActionsV547';actions.className='two';actions.innerHTML='<button type="button" class="secondary" id="invoicePdfV547">SAVE AS PDF</button><button type="button" class="primary" id="invoiceJpegV547">SAVE AS IMAGE (JPEG)</button>';$('invoicePreviewContent').after(actions)}$('invoicePdfV547').onclick=()=>exportPdf(r);$('invoiceJpegV547').onclick=()=>exportJpegs(r).catch(e=>alert('JPEG export gagal: '+e.message));$('invoiceSavePreview').onclick=()=>{if(invoiceEditingId)invoices=invoices.map(x=>String(x.id)===String(invoiceEditingId)?r:x);else invoices.push(r);persist();$('invoiceEditor').classList.add('hidden');$('invoicePreviewPanel').classList.add('hidden');invoiceShowTab('invoices');renderInvoiceRows();alert('Invoice berjaya disimpan.')};$('invoiceBackEdit').onclick=()=>$('invoicePreviewPanel').classList.add('hidden');$('invoicePreviewPanel').scrollIntoView({behavior:'smooth',block:'start'});}catch(e){alert(e.message)}};
  // Consistent branded preview styling and circular payment logos.
@@ -1228,17 +1228,15 @@ window.fillCustomers=function(){
    const btn=e.target.closest('[data-invoice-tab="add"]'); if(!btn)return;
    e.preventDefault(); e.stopImmediatePropagation();
    try{
-     st.setInvoiceTab('add');
-     document.querySelectorAll('[data-invoice-tab]').forEach(b=>b.classList.toggle('on',b===btn));
-     ['invoiceListPanel','invoiceClients','invoiceItems'].forEach(id=>$(id)?.classList.add('hidden'));
-     $('newInvoice')?.classList.add('hidden');
-     st.invoiceClearForm();
-     $('invoiceEditor')?.classList.remove('hidden');
+     const api=window.__npV558State;
+     if(!api || typeof api.invoiceShowTab!=='function') throw new Error('Invoice navigation API belum tersedia.');
+     api.invoiceShowTab('add'); // this opens the editor and clears the draft through the original workflow
      if($('invClient'))$('invClient').value='';
      if($('invDuePreset'))$('invDuePreset').value='';
      if($('invDue'))$('invDue').value='';
      if($('invPaid'))$('invPaid').value='0';
      $('invoicePreviewPanel')?.classList.add('hidden');
+     $('invoiceEditor')?.classList.remove('hidden');
      $('invoiceEditor')?.scrollIntoView({behavior:'smooth',block:'start'});
    }catch(err){console.error('ADD INVOICE open failed',err);alert('Borang invoice tidak dapat dibuka. Sila reload aplikasi dan cuba lagi.');}
  },true);
@@ -1348,9 +1346,9 @@ window.fillCustomers=function(){
    const sub=(Array.isArray(st.getInvoiceLineDraft())?st.getInvoiceLineDraft():[]).reduce((a,x)=>a+(Number(x.finalPrice??x.price)||0),0);
    const on=$('invTotalDiscOn')?.checked,typ=$('invTotalDiscType')?.value||'percent',val=Number($('invTotalDiscValue')?.value)||0;
    const disc=on?(typ==='amount'?val:sub*val/100):0,total=Math.max(0,Math.round((sub-disc)*100)/100),paid=Math.max(0,Number($('invAmountReceived')?.value)||0),bal=Math.max(0,Math.round((total-paid)*100)/100);
-   const st=total>0&&paid>=total?'PAID':paid<=0?'UNPAID':'PARTIALLY PAID';
-   status.className='invoice-status-box '+(st==='PAID'?'paid':st==='UNPAID'?'unpaid':'partial');
-   status.textContent=st==='PAID'?'PAID · '+money(0):st==='UNPAID'?'UNPAID · '+money(bal):'PARTIALLY PAID · BALANCE '+money(bal);
+   const paymentState=total>0&&paid>=total?'PAID':paid<=0?'UNPAID':'PARTIALLY PAID';
+   status.className='invoice-status-box '+(paymentState==='PAID'?'paid':paymentState==='UNPAID'?'unpaid':'partial');
+   status.textContent=paymentState==='PAID'?'PAID · '+money(0):paymentState==='UNPAID'?'UNPAID · '+money(bal):'PARTIALLY PAID · BALANCE '+money(bal);
  }
  ['invTotalDiscOn','invTotalDiscType','invTotalDiscValue','invAmountReceived','invPaid'].forEach(id=>{const el=$(id);if(el){el.addEventListener('input',syncInvoiceBalanceStatus);el.addEventListener('change',syncInvoiceBalanceStatus)}});
  $('invLineItems')?.addEventListener('input',()=>setTimeout(syncInvoiceBalanceStatus,0));
@@ -1389,4 +1387,163 @@ window.fillCustomers=function(){
 })();
 
 </script>
+<script id="v559-complete-final-fixes">
+(()=>{
+ 'use strict';
+ const $=id=>document.getElementById(id);
+ const round2=n=>Math.round((Number(n)||0)*100)/100;
+ const money=n=>'RM'+round2(n).toFixed(2);
+ const api=()=>window.__npV558State||null;
+
+ // ADD INVOICE: reliable direct route to the original blank-editor workflow.
+ document.addEventListener('click',e=>{
+   const btn=e.target.closest('[data-invoice-tab="add"]'); if(!btn)return;
+   e.preventDefault(); e.stopImmediatePropagation();
+   try{
+     const a=api(); if(!a)throw new Error('Invoice state unavailable');
+     a.invoiceShowTab('add');
+     if($('invClient'))$('invClient').value='';
+     if($('invDuePreset'))$('invDuePreset').value='';
+     if($('invDue'))$('invDue').value='';
+     if($('invPaid'))$('invPaid').value='0';
+     $('invoicePreviewPanel')?.classList.add('hidden');
+     $('invoiceEditor')?.classList.remove('hidden');
+     $('invoiceEditor')?.scrollIntoView({behavior:'smooth',block:'start'});
+   }catch(err){console.error('V5.5.9 ADD INVOICE:',err);alert('ADD INVOICE gagal dibuka: '+(err?.message||'Ralat tidak diketahui'));}
+ },true);
+
+ // Canonical invoice totals: item checkbox must control the item discount before invoice discount.
+ function calcInvoice(){
+   const a=api(); if(!a||!$('invLineItems'))return null;
+   const items=a.getInvoiceLineDraft()||[];
+   const subtotal=round2(items.reduce((sum,it)=>{
+     const qty=it.comboPrice?1:Math.max(1,Number(it.qty)||1);
+     const base=round2((Number(it.price)||0)*qty);
+     const active=!!it.discountOn;
+     const val=Math.max(0,Number(it.discountValue)||0);
+     const cut=active?(it.discountType==='amount'?val:base*val/100):0;
+     const final=round2(Math.max(0,base-cut));
+     it.baseTotal=base; it.finalPrice=final;
+     return sum+final;
+   },0));
+   const totalOn=!!$('invTotalDiscOn')?.checked;
+   const totalType=$('invTotalDiscType')?.value||'percent';
+   const totalValue=Math.max(0,Number($('invTotalDiscValue')?.value)||0);
+   const invoiceDiscount=totalOn?(totalType==='amount'?totalValue:subtotal*totalValue/100):0;
+   const total=round2(Math.max(0,subtotal-invoiceDiscount));
+   const paid=round2(Math.max(0,Number($('invPaid')?.value ?? $('invAmountReceived')?.value)||0));
+   const balance=round2(Math.max(0,total-paid));
+   const state=total>0&&paid>=total?'PAID':paid<=0?'UNPAID':'PARTIALLY PAID';
+   if($('invGrand'))$('invGrand').textContent=money(total);
+   if($('invPaidDisplay'))$('invPaidDisplay').textContent=money(paid);
+   if($('invBalanceDue'))$('invBalanceDue').textContent=money(balance);
+   const status=$('invBalanceStatus')||$('invPaymentStatus');
+   if(status){status.className='invoice-status-box '+(state==='PAID'?'paid':state==='UNPAID'?'unpaid':'partial');status.textContent=state==='PAID'?'PAID · '+money(0):state==='UNPAID'?'UNPAID · '+money(balance):'PARTIALLY PAID · BALANCE '+money(balance)}
+   if($('invSpecialWrap'))$('invSpecialWrap').classList.toggle('hidden',!(total>0&&paid<total));
+   if(paid>=total){if($('invDeposit'))$('invDeposit').checked=false;if($('invBooking'))$('invBooking').checked=false;}
+   return {subtotal,invoiceDiscount,total,paid,balance,state};
+ }
+ window.npV559CalcInvoice=calcInvoice;
+ const invoiceHost=$('invLineItems');
+ if(invoiceHost){['input','change'].forEach(ev=>invoiceHost.addEventListener(ev,()=>setTimeout(calcInvoice,0)));}
+ ['invTotalDiscOn','invTotalDiscType','invTotalDiscValue','invPaid','invAmountReceived'].forEach(id=>{const el=$(id);if(el)['input','change'].forEach(ev=>el.addEventListener(ev,calcInvoice))});
+ if(typeof window.renderInvoiceDraft==='function'){
+   const original=window.renderInvoiceDraft;
+   window.renderInvoiceDraft=function(){const r=original.apply(this,arguments);calcInvoice();return r};
+ }
+
+ // Payment Collection: checkbox is authoritative, and every total/receipt uses discounted item totals.
+ function collectionLineTotal(it){
+   const raw=round2((Number(it.price)||0)*Math.max(1,Number(it.qty)||1));
+   const val=Math.max(0,Number(it.discountValue)||0);
+   const cut=it.discountOn?(it.discountType==='amount'?val:raw*val/100):0;
+   return round2(Math.max(0,raw-cut));
+ }
+ if(typeof window.collectionCalc==='function'){
+   window.collectionCalc=function(){
+     const items=Array.isArray(collectionLineItems)?collectionLineItems:[];
+     const total=round2(items.reduce((s,it)=>s+collectionLineTotal(it),0));
+     items.forEach((it,i)=>{const el=document.querySelector(`[data-ci-total="${i}"]`);if(el)el.textContent='ITEM TOTAL: '+money(collectionLineTotal(it))});
+     const paid=round2(Math.max(0,Number($('amount')?.value)||0));
+     const balance=round2(Math.max(0,total-paid));
+     if($('collectionTotal'))$('collectionTotal').textContent=money(total);
+     if($('collectionPaid'))$('collectionPaid').textContent=money(paid);
+     if($('collectionBalance'))$('collectionBalance').textContent=money(balance);
+     const status=total>0&&paid>=total?'FULLY PAID':paid<=0?'UNPAID':'BALANCE TO SETTLE';
+     if($('collectionAutoStatus'))$('collectionAutoStatus').textContent=status;
+     const booking=$('collectionBookingChoice');if(booking){const show=total>0&&paid<total;booking.classList.toggle('hidden',!show);if(!show){if($('collectionMarkDeposit'))$('collectionMarkDeposit').checked=false;if($('collectionMarkBooking'))$('collectionMarkBooking').checked=false}}
+     const box=$('collectionBalanceBox');if(box){box.style.display=status==='FULLY PAID'?'none':'block';box.style.background=status==='UNPAID'?'#ffe0e2':'#fff0c7';box.style.color=status==='UNPAID'?'#8b0000':'#875600'}
+     return {total,paid,balance,status};
+   };
+ }
+
+ // Final visual corrections: date fields, item cards, collection card, payment icons, dark mode.
+ const css=document.createElement('style');css.id='v559-final-layout';css.textContent=`
+ /* Invoice date and due date: compact, vertical, aligned */
+ .invoice-date-row{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:8px!important;align-items:stretch!important}
+ .invoice-date-row>div{width:100%!important;min-width:0!important}
+ #invDate,#invDuePreset,.invoice-date-row input,.invoice-date-row select{width:100%!important;height:48px!important;min-height:48px!important;box-sizing:border-box!important;padding:8px 12px!important}
+ .invoice-due-generated{padding:10px!important;margin-top:8px!important}
+ .invoice-due-generated input{height:46px!important;min-height:46px!important;width:100%!important}
+ /* Invoice line cards compact except multiline description */
+ .invoice-line-v556,.invoice-line-v546{padding:11px!important;margin:8px 0!important;gap:7px!important}
+ .invoice-line-v556 textarea[data-inv-name],.invoice-line-v546 textarea[data-inv-name]{min-height:92px!important;height:auto!important;line-height:1.35!important;resize:vertical!important}
+ .invoice-line-v556 .two,.invoice-line-v546 .two{gap:7px!important;margin-top:5px!important}
+ .invoice-line-v556 input:not([type=checkbox]),.invoice-line-v556 select,.invoice-line-v546 input:not([type=checkbox]),.invoice-line-v546 select{height:44px!important;min-height:44px!important}
+ .invoice-line-v556 .invoice-combo-toggle,.invoice-line-v556 .invoice-line-discount{margin:5px 0!important;padding:3px 0!important}
+ /* Saved item cards */
+ #invoiceItemRows .invoice-item-card{padding:10px!important;margin:7px 0!important;border-radius:12px!important}
+ #invoiceItemRows .invoice-item-card .item-title{font-size:14px!important;line-height:1.3!important}
+ #invoiceItemRows .invoice-item-card .item-price{font-size:15px!important;margin:2px 0!important}
+ #invoiceItemRows .invoice-item-card .invoice-actions{margin-top:5px!important;gap:6px!important}
+ /* Payment Collection item card: two equal columns, no phantom third column */
+ .collection-item-card-v556{padding:10px!important;margin:8px 0!important;border-radius:12px!important;display:block!important;min-width:0!important}
+ .collection-item-card-v556 .collection-autocomplete-v556{width:100%!important;min-width:0!important}
+ .collection-item-card-v556 .collection-autocomplete-v556 textarea{width:100%!important;min-height:86px!important;height:auto!important;box-sizing:border-box!important;resize:vertical!important}
+ #collectionItems .collection-item-row-v556{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:8px!important;align-items:start!important;width:100%!important}
+ #collectionItems .collection-item-row-v556>div{width:100%!important;min-width:0!important}
+ #collectionItems .collection-item-row-v556 input{width:100%!important;height:46px!important;min-height:46px!important;box-sizing:border-box!important}
+ .collection-discount-toggle{display:flex!important;align-items:center!important;gap:9px!important;margin:8px 0!important;padding:9px 10px!important;border-radius:10px!important;background:#eef3fb!important}
+ .collection-discount-fields{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:8px!important;margin:7px 0!important}
+ .collection-discount-fields.hidden{display:none!important}
+ .collection-discount-fields select,.collection-discount-fields input{width:100%!important;min-width:0!important;height:44px!important;box-sizing:border-box!important}
+ .collection-item-line-total{margin-top:8px!important;padding-top:8px!important;font-weight:900!important;text-align:right!important}
+ /* Payment Collection methods: exactly 5 + 4, circular and uniform */
+ #collectionPayments.paygrid,#collectionPayments{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:8px!important;align-items:center!important;width:100%!important}
+ #collectionPayments .pay,#collectionPayments .pay.pay-logo-only{grid-column:auto!important;position:relative!important;display:flex!important;align-items:center!important;justify-content:center!important;width:100%!important;min-width:0!important;min-height:0!important;height:auto!important;aspect-ratio:1/1!important;padding:5px!important;margin:0!important;border-radius:50%!important;box-sizing:border-box!important;background:#fff!important;border:1.5px solid #dce4ef!important;overflow:hidden!important}
+ #collectionPayments .pay:nth-child(n+6){grid-column:auto!important}
+ #collectionPayments .pay .pay-logo{display:flex!important;width:78%!important;height:78%!important;max-width:78%!important;min-width:0!important;flex:0 1 78%!important;padding:0!important;border:0!important;border-radius:50%!important;background:transparent!important}
+ #collectionPayments .pay .pay-logo img{display:block!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:contain!important}
+ #collectionPayments .pay .pay-method-label{display:none!important}
+ #collectionPayments .pay.sel{border:3px solid #1478f8!important;background:#e8f1ff!important;box-shadow:0 0 0 3px #1478f81a!important}
+ #collectionPayments .pay:after{display:none!important;content:none!important}
+ /* Avoid light text on light cards when dark mode is active */
+ body.dark-mode #invoiceEditor input,body.dark-mode #invoiceEditor select,body.dark-mode #invoiceEditor textarea,
+ body.dark-mode #collectionItems input,body.dark-mode #collectionItems select,body.dark-mode #collectionItems textarea{background:#172333!important;color:#f3f6fb!important;border-color:#465873!important}
+ body.dark-mode #invoiceEditor label,body.dark-mode #invoiceEditor .line,body.dark-mode #invoiceEditor strong,body.dark-mode #invoiceEditor b,
+ body.dark-mode #collectionItems label,body.dark-mode #collectionItems b,body.dark-mode #collectionItems strong{color:#eef3fb!important}
+ body.dark-mode #invoiceEditor{background:#1b2736!important;color:#eef3fb!important;border-color:#33445b!important}
+ body.dark-mode #invoiceEditor .invoice-total-panel{background:#243247!important;color:#eef3fb!important;border-color:#40516a!important}
+ body.dark-mode #invoiceEditor .invoice-total-panel .line{border-color:#40516a!important}
+ body.dark-mode .invoice-due-generated{background:#263449!important;color:#f3f6fb!important}
+ body.dark-mode .invoice-due-generated label{color:#eaf1fb!important}
+ body.dark-mode .invoice-due-generated input{background:#172333!important;color:#f3f6fb!important}
+ body.dark-mode .collection-discount-toggle{background:#263449!important;color:#f3f6fb!important}
+ body.dark-mode .collection-total-panel{background:#243247!important;color:#eef3fb!important;border-color:#40516a!important}
+ body.dark-mode .collection-item-card-v556{background:#1b2736!important;color:#eef3fb!important;border-color:#40516a!important}
+ body.dark-mode #collectionPayments .pay{background:#fff!important}
+ @media(max-width:420px){#collectionPayments{gap:6px!important}.collection-item-card-v556{padding:9px!important}#collectionItems .collection-item-row-v556{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}}
+ `;document.head.appendChild(css);
+
+ // Archive fully paid invoices only after seven days from the actual saved paidAt timestamp.
+ function updateInvoiceArchive(){
+   const a=api();if(!a)return;const list=a.getInvoices()||[];let changed=false,now=Date.now();
+   list.forEach(r=>{const total=round2(r.total),paid=round2(r.paid);if(total>0&&paid>=total){if(!r.paidAt){r.paidAt=now;changed=true}if(!r.archivedAt&&now-Number(r.paidAt)>=7*86400000){r.archivedAt=now;changed=true}}else if(r.paidAt||r.archivedAt){r.paidAt=null;r.archivedAt=null;changed=true}});
+   if(changed)a.persist();
+ }
+ setTimeout(()=>{try{updateInvoiceArchive();calcInvoice();if($('collectionItems'))collectionCalc()}catch(e){console.error('V5.5.9 startup sync',e)}},0);
+ window.addEventListener('focus',updateInvoiceArchive);
+})();
+</script>
+
 </body></html>

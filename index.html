@@ -837,13 +837,7 @@ const _fillCustomersV543=fillCustomers;
 fillCustomers=function(){_fillCustomersV543();if($('ccustomer'))$('ccustomer').insertAdjacentHTML('afterbegin','<option value="">Select customer</option>');if($('ccustomer'))$('ccustomer').value='';if($('saleCustomer'))$('saleCustomer').insertAdjacentHTML('afterbegin','<option value="">Select customer</option>')};
 const _renderCollectionV543=renderCollection;
 renderCollection=function(){_renderCollectionV543();if($('ccustomer'))$('ccustomer').value='';if($('ctype'))$('ctype').selectedIndex=0;$('collectionSpecialBooking')?.checked&&( $('collectionSpecialBooking').checked=false );collectionCalc()};
-// Preview exports: PDF through browser print dialog; image via SVG/canvas snapshot.
-if($('invoicePreviewPanel')){
- const actions=document.createElement('div');actions.className='two';actions.innerHTML='<button type="button" class="secondary" id="invoiceSavePdf">SAVE AS PDF</button><button type="button" class="secondary" id="invoiceSaveImage">SAVE AS IMAGE</button>';$('invoicePreviewContent').after(actions);
- $('invoiceSavePdf').onclick=()=>{const w=window.open('','_blank');if(!w)return alert('Allow pop-ups to save PDF.');w.document.write('<html><head><title>NP Invoice</title><style>body{padding:20px}@page{size:A4;margin:12mm}</style></head><body>'+($('invoicePreviewContent').innerHTML)+'</body></html>');w.document.close();w.focus();setTimeout(()=>w.print(),400)};
- $('invoiceSaveImage').onclick=()=>{const r=window.NP_ACTIVE_INVOICE_RECORD;if(r&&window.NP_EXPORT_INVOICE_JPEGS)window.NP_EXPORT_INVOICE_JPEGS(r);else alert('Sila preview invoice dahulu.')};
-}
-
+// V5.7.2: legacy duplicate invoice export controls removed; V5.7.1 export row is authoritative.
 // V5.6.0: expose the app's IIFE-owned state safely to later release layers.
 try {
  const stateKeys=['customers','sales','cols','invoices','invoiceItems','invoiceLineDraft','invoiceEditingId','methods','invoiceSearchOpen'];
@@ -1691,7 +1685,7 @@ const css=document.createElement('style');css.id='v560-invoice-item-ui';css.text
   activeBlobUrl=URL.createObjectURL(blob);
   const safe=String(filename||'NP_INVOICE.jpg').replace(/[<>"&]/g,'');
   $('npExportTitle').textContent='IMAGE READY · '+safe;
-  $('npExportBody').innerHTML='<img alt="'+safe+'" src="'+activeBlobUrl+'"><p style="text-align:center;font-weight:700;margin:12px 0">JPEG berjaya dijana. Pilih SHARE atau DOWNLOAD.</p>';
+  $('npExportBody').innerHTML='<img alt="'+safe+'" src="'+activeBlobUrl+'"><p style="text-align:center;font-weight:700;margin:12px 0">DOWNLOAD IMAGE menyimpan melalui Safari ke Files > Downloads (lokasi ikut tetapan Safari). Untuk simpan ke Photos, pilih SHARE IMAGE > Save Image.</p>';
   $('npExportActions').innerHTML='<button type="button" class="primary" id="npShareImage">SHARE IMAGE</button><button type="button" class="secondary" id="npDownloadImage">DOWNLOAD IMAGE</button>';
   $('npShareImage').onclick=async()=>{
    try{
@@ -1728,4 +1722,55 @@ const css=document.createElement('style');css.id='v560-invoice-item-ui';css.text
  },true);
 })();
 </script>
+
+<style id="v572-invoice-export-contrast">
+/* V5.7.2: invoice paper must remain readable regardless of application theme. */
+#invoicePreviewContent .np-print-page,
+#invoicePreviewContent .np-print-page * {
+  color:#17263d !important;
+}
+#invoicePreviewContent .np-print-page { background:#ffffff !important; }
+#invoicePreviewContent .np-doc-head,
+#invoicePreviewContent .np-doc-meta,
+#invoicePreviewContent .np-doc-client,
+#invoicePreviewContent .np-doc-table,
+#invoicePreviewContent .np-doc-totals,
+#invoicePreviewContent .np-print-page footer { color:#17263d !important; }
+#invoicePreviewContent .np-doc-meta small,
+#invoicePreviewContent .np-doc-client small,
+#invoicePreviewContent .np-doc-client span,
+#invoicePreviewContent .np-doc-table td small,
+#invoicePreviewContent .np-combo-note,
+#invoicePreviewContent .np-doc-remark,
+#invoicePreviewContent .np-print-page footer small,
+#invoicePreviewContent .np-print-page footer span { color:#64748b !important; }
+#invoicePreviewContent .np-doc-discount,
+#invoicePreviewContent .np-doc-totals .np-doc-discount,
+#invoicePreviewContent .np-doc-table .np-doc-discount { color:#b42336 !important; }
+#invoicePreviewContent .np-doc-status.partial { background:#fff0c7 !important; color:#895700 !important; }
+#invoicePreviewContent .np-doc-status.paid { background:#dcfce7 !important; color:#17643a !important; }
+#invoicePreviewContent .np-doc-status.unpaid { background:#ffe1e4 !important; color:#a51f2c !important; }
+#invoicePreviewContent .np-doc-client { background:#f0f4fa !important; }
+#invoicePreviewContent .np-doc-table th { background:#edf3fb !important; color:#17263d !important; }
+#invoicePreviewContent .np-doc-table td { background:#fff !important; color:#17263d !important; }
+#invoiceExportActionsV547 { display:grid !important; grid-template-columns:1fr 1fr !important; gap:8px !important; margin-top:10px !important; }
+#invoiceExportActionsV547 button { min-width:0 !important; white-space:normal !important; }
+#npExportOverlay .np-export-shell { background:#fff !important; color:#17263d !important; }
+#npExportOverlay .np-export-top { background:#fff !important; color:#17263d !important; }
+#npExportOverlay #npExportTitle { color:#17263d !important; opacity:1 !important; font-weight:800 !important; }
+#npExportOverlay #npExportBody { background:#eaf1fb !important; color:#334155 !important; }
+#npExportOverlay #npExportBody p { color:#334155 !important; opacity:1 !important; }
+#npExportOverlay .np-export-actions { background:#fff !important; }
+#npExportOverlay .np-export-actions button { opacity:1 !important; }
+@media (prefers-color-scheme: dark) {
+  #invoicePreviewContent .np-print-page,
+  #invoicePreviewContent .np-print-page * { color:#17263d !important; }
+  #npExportOverlay .np-export-shell,
+  #npExportOverlay .np-export-top,
+  #npExportOverlay .np-export-actions { background:#fff !important; color:#17263d !important; }
+  #npExportOverlay #npExportTitle,
+  #npExportOverlay #npExportBody p { color:#17263d !important; }
+}
+</style>
+
 </body></html>

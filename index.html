@@ -1,4 +1,4 @@
-<!doctype html><html lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="app-version" content="5.6.1"><meta name="theme-color" content="#071a36"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="NP SALES V5.6.1"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" href="favicon-32.png"><title>NP SALES TRACKER V5.6.1</title>
+<!doctype html><html lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="app-version" content="5.6.2"><meta name="theme-color" content="#071a36"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="NP SALES V5.6.2"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" href="favicon-32.png"><title>NP SALES TRACKER V5.6.2</title>
 <style>
 :root{--navy:#071a36;--blue:#1478f8;--red:#e5394b;--bg:#f2f5fa;--line:#dce4ef;--ink:#17263d;--muted:#68778d;--green:#13834a}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px -apple-system,BlinkMacSystemFont,Arial,sans-serif}header{background:#fff;border-bottom:1px solid var(--line);padding:8px 12px;text-align:center;position:sticky;top:0;z-index:5}.header-logo{width:min(62vw,170px);height:55px;object-fit:contain;display:block;margin:auto}.app-title{font-weight:900;font-size:12px;letter-spacing:.8px;color:var(--navy)}nav{display:flex;gap:6px;overflow:auto;background:white;padding:8px;position:sticky;top:78px;z-index:4;border-bottom:1px solid var(--line)}nav button,.btn,.chip{border:0;border-radius:9px;padding:10px 12px;background:#edf2f9;color:#30445f;font-weight:800;white-space:nowrap;cursor:pointer}nav button{font-size:12px}nav .on,.primary{background:var(--blue);color:#fff}.page{display:none;max-width:980px;margin:auto;padding:12px}.page.on{display:block}.card,.item{background:white;border:1px solid var(--line);border-radius:13px;padding:14px;margin-bottom:12px}.item{margin:8px 0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.metric{background:#f5f8fc;padding:12px;border-radius:10px;min-width:0}.metric b{display:block;font-size:19px;margin-top:5px;overflow-wrap:anywhere}h2{font-size:19px;margin:5px 0 13px}h3{font-size:15px;margin:0 0 10px}label{display:block;font-size:12px;font-weight:800;margin:10px 0 5px}input,select,textarea{width:100%;padding:10px;border:1px solid #cbd6e4;border-radius:9px;background:white;color:var(--ink);font:inherit;min-width:0}input[type=checkbox],input[type=radio]{width:auto}button:disabled{opacity:.45;cursor:not-allowed}.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}.line{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid #edf1f6;align-items:center}.line strong{white-space:nowrap;font-variant-numeric:tabular-nums}.muted,small{font-size:12px;color:var(--muted)}.chips,.paygrid,.radios{display:flex;gap:6px;flex-wrap:wrap}.chip{font-size:11px;padding:7px 9px}.chip.sel,.pay.sel{outline:2px solid var(--blue);background:#eaf4ff}.pay{border:1px solid var(--line);background:#fff;border-radius:9px;padding:9px 8px;font-size:11px;font-weight:800;display:flex;align-items:center;gap:7px;cursor:pointer}.pay-logo{display:inline-flex;min-width:38px;height:30px;padding:0 5px;align-items:center;justify-content:center;border-radius:7px;background:#edf2f9;color:#17365f;font-size:9px;font-weight:900;flex:0 0 38px}.pay-logo img{max-width:100%;max-height:100%;object-fit:contain}.primary,.secondary,.danger{border:0;border-radius:9px;padding:11px 13px;font-weight:900;cursor:pointer}.secondary{background:#eaf1fb;color:#164c91}.danger{background:#fff0f1;color:#b42336}.primary{background:var(--blue);color:white}.full{width:100%}.total{text-align:right;font-size:21px;font-weight:900;padding:12px 0}.mutedbox{background:#f5f8fc;border-radius:10px;padding:11px}.hidden{display:none!important}.tabs{display:flex;gap:6px;overflow:auto;margin-bottom:10px}.tabs button{border:0;border-radius:8px;padding:9px 11px;background:#e8eef7;font-weight:800;white-space:nowrap}.tabs button.on{background:var(--navy);color:white}.pill{display:inline-block;border-radius:20px;background:#eaf1fb;padding:4px 8px;font-size:10px;font-weight:800}.success{color:var(--green)}.warn{color:#a35c00}.setting-row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--line)}.setting-row span{overflow-wrap:anywhere}.setting-actions{display:flex;gap:4px}.setting-actions button{padding:7px;font-size:10px}.setting-row{min-width:0}.setting-row>span{min-width:0;flex:1}.setting-actions{flex-shrink:0}.summary-item{border:1px solid var(--line);border-radius:10px;padding:10px;margin:8px 0}.bar{height:8px;background:#e8eef7;border-radius:8px;overflow:hidden}.bar i{display:block;height:100%;background:var(--blue)}table{width:100%;border-collapse:collapse;font-size:12px}td,th{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top}.scroll{overflow:auto}.brandmark{width:100%;max-height:84px;object-fit:contain}.pricebox{background:#f5f8fc;padding:9px;border-radius:9px}.pricebox .smalllabel{font-size:10px;font-weight:900;letter-spacing:.4px}.pricechoice{display:flex;gap:5px;margin-top:5px}.pricechoice button{flex:1;padding:7px 5px;border:1px solid #cbd6e4;background:white;border-radius:7px;font-size:10px;font-weight:900}.pricechoice button.on{background:#eaf4ff;border-color:var(--blue);color:#1459a8}@media(max-width:560px){html,body{width:100%;max-width:100%;overflow-x:hidden}nav{top:75px;max-width:100vw}.page{width:100%;max-width:100%;min-width:0;padding:9px;overflow-x:hidden}.card{padding:11px;min-width:0}.grid,.grid3,.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:7px}.two>*{min-width:0}.setting-row{flex-wrap:wrap;min-width:0}.setting-row>span{flex:1 1 100%;min-width:0}.setting-actions{margin-left:auto}.header-logo{height:48px;width:min(92vw,390px)}input,select,textarea{min-width:0;max-width:100%}.paygrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.pay{min-width:0;white-space:normal}.brandmark{max-width:100%}}@media(max-width:380px){.two{grid-template-columns:1fr}.setting-actions{width:100%}.setting-actions button{flex:1}}
 input#ttflVenue{text-transform:uppercase} .setting-row{overflow-wrap:anywhere} @media(max-width:560px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}#eventSettings .setting-row{align-items:flex-start}#eventSettings .setting-row>span{flex-basis:100%}#eventSettings .setting-actions{margin-left:auto}} @media(max-width:360px){.two{grid-template-columns:1fr}} 
@@ -447,7 +447,7 @@ body.dark-mode #overallFlowCard .metric:nth-child(3){background:#ddf5e9}body.dar
 </style>
 
 </head><body>
-<header><img class="header-logo" src="header-logo.png" alt="N.P TOYS & HOBBY"><div class="app-title">NP SALES TRACKER V5.6.1</div></header>
+<header><img class="header-logo" src="header-logo.png" alt="N.P TOYS & HOBBY"><div class="app-title">NP SALES TRACKER V5.6.2</div></header>
 <div id="saleSuccessOverlay" class="sale-success-overlay hidden" role="status" aria-live="assertive" aria-label="Sales report successfully recorded"><div class="success-note"><div class="note-lines"></div><div class="note-done">DONE</div><div class="success-pen" aria-hidden="true">✎</div><div class="success-tick">✓</div></div><div class="success-message">Sales Report Successfully Recorded</div></div>
 <nav id="nav">
 <button class="on" data-page="dash"><span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="5" rx="2"/><rect x="13" y="10" width="8" height="11" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/></svg></span><span>Dashboard</span></button><button data-page="invoice"><span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h9l4 4v16H6z"/><path d="M15 2v5h5M9 12h7M9 16h7"/></svg></span><span>Invoice</span></button>
@@ -668,7 +668,87 @@ function renderReceipt(r){$('receiptPreview').innerHTML=receiptMarkup(r)}
 $('previewCollection').onclick=()=>{const c=collectionCalc();if(!$('collectionDate').value){alert('Tarikh wajib diisi.');return}if(!c.total||collectionLineItems.some(x=>!x.name.trim())){alert('Lengkapkan nama dan harga setiap item.');return}if(c.paid>c.total){alert('Amount Received melebihi Total Price. Sila semak jumlah.');return}pendingCollection={id:Date.now(),date:$('collectionDate').value,time:'',source:$('collectionSource').value+( $('collectionSource').value==='POP UP BOOTH'&&$('collectionEventSelect').value?' · '+$('collectionEventSelect').value:''),customer:$('ccustomer').value||'WALK IN',type:$('ctype').value,items:collectionLineItems.map(x=>({...x})),original:c.total,previous:0,amount:c.paid,method:collectionMethod,status:c.status==='FULLY PAID'?'SETTLED':c.status==='UNPAID'?'UNPAID':'PARTIALLY',remark:$('collectionRemark').value||''};const paidFull=pendingCollection.amount>=pendingCollection.original&&pendingCollection.original>0;pendingCollection.receiptNo=(paidFull?'NP-PR-':'NP-INV-')+String(Number(localStorage.getItem('np_collection_doc_seq')||0)+1).padStart(5,'0');pendingCollection.documentType=paidFull?'PAYMENT RECEIPT':'INVOICE';$('collectionInlinePreview').innerHTML=receiptMarkup(pendingCollection);$('collectionPreviewPanel').classList.remove('hidden');$('collectionPreviewPanel').scrollIntoView({behavior:'smooth',block:'start'})};
 $('cancelCollectionPreview').onclick=()=>{$('collectionPreviewPanel').classList.add('hidden');pendingCollection=null};
 $('confirmSaveCollection').onclick=()=>{if(!pendingCollection)return;if(pendingCollection.status==='SETTLED')pendingCollection.fullyPaidAt=Date.now();cols.push(pendingCollection);localStorage.setItem('np_collection_doc_seq',String(Number(localStorage.getItem('np_collection_doc_seq')||0)+1));lastReceipt=pendingCollection;persist();dashboard();renderHistory();collectionSummaryRender();renderReceipt(lastReceipt);pendingCollection=null;alert('Payment collection berjaya disimpan.');go('collectionReceipt')};
-$('receiptBack').onclick=()=>go('collect');$('receiptPdf').onclick=()=>{const w=window.open('','_blank');if(!w){alert('Allow pop-ups to save PDF.');return}w.document.write('<html><head><title>Payment Receipt</title><style>body{padding:20px}@page{size:A4;margin:12mm}</style></head><body>'+receiptMarkup(lastReceipt)+'<style id="v548-invoice-rebuild">.invoice-line-v548{padding:16px!important;margin:12px 0!important;border:1px solid #d6e0ee!important;border-radius:16px!important;background:#fff!important}.invoice-line-v548 label{display:block;font-size:13px;font-weight:800;margin:8px 0 5px}.invoice-line-v548 input:not([type=checkbox]),.invoice-line-v548 select{width:100%;min-width:0;box-sizing:border-box}.invoice-line-v548 .invoice-combo-toggle,.invoice-line-v548 .invoice-line-discount>label{display:flex;align-items:center;gap:8px;background:#f0f4fa;padding:10px;border-radius:10px}.invoice-line-v548 .invoice-combo-toggle input,.invoice-line-v548 .invoice-line-discount input[type=checkbox]{width:20px;height:20px}.invoice-line-subtotal{padding-top:10px;border-top:1px solid #e2e8f0}.invoice-line-subtotal strong{color:#173f78}.invoice-payment-grid .pay-logo img{display:block!important;opacity:1!important;visibility:visible!important}.invoice-payment-grid .pay{overflow:hidden}.invoice-payment-grid .pay-logo{display:flex!important;align-items:center;justify-content:center}.invoice-payment-grid .pay-logo img{object-fit:contain!important;width:100%!important;height:100%!important}.invoice-payment-grid .pay b{font-size:10px!important;text-align:center}.invoice-preview-wrap{background:#eaf1fb!important}.np-print-page{color:#17263d!important;background:#fff!important}.invoice-item-card input{box-sizing:border-box}</style></body></html>');w.document.close();w.focus();setTimeout(()=>w.print(),400)};
+$('receiptBack').onclick=()=>go('collect');$('receiptPdf').onclick=()=>{const w=window.open('','_blank');if(!w){alert('Allow pop-ups to save PDF.');return}w.document.write('<html><head><title>Payment Receipt</title><style>body{padding:20px}@page{size:A4;margin:12mm}</style></head><body>'+receiptMarkup(lastReceipt)+'<style id="v548-invoice-rebuild">.invoice-line-v548{padding:16px!important;margin:12px 0!important;border:1px solid #d6e0ee!important;border-radius:16px!important;background:#fff!important}.invoice-line-v548 label{display:block;font-size:13px;font-weight:800;margin:8px 0 5px}.invoice-line-v548 input:not([type=checkbox]),.invoice-line-v548 select{width:100%;min-width:0;box-sizing:border-box}.invoice-line-v548 .invoice-combo-toggle,.invoice-line-v548 .invoice-line-discount>label{display:flex;align-items:center;gap:8px;background:#f0f4fa;padding:10px;border-radius:10px}.invoice-line-v548 .invoice-combo-toggle input,.invoice-line-v548 .invoice-line-discount input[type=checkbox]{width:20px;height:20px}.invoice-line-subtotal{padding-top:10px;border-top:1px solid #e2e8f0}.invoice-line-subtotal strong{color:#173f78}.invoice-payment-grid .pay-logo img{display:block!important;opacity:1!important;visibility:visible!important}.invoice-payment-grid .pay{overflow:hidden}.invoice-payment-grid .pay-logo{display:flex!important;align-items:center;justify-content:center}.invoice-payment-grid .pay-logo img{object-fit:contain!important;width:100%!important;height:100%!important}.invoice-payment-grid .pay b{font-size:10px!important;text-align:center}.invoice-preview-wrap{background:#eaf1fb!important}.np-print-page{color:#17263d!important;background:#fff!important}.invoice-item-card input{box-sizing:border-box}</style>
+<script id="np-v562-preview-matched-export">
+(()=>{'use strict';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=n=>'RM'+(Math.round((Number(n)||0)*100)/100).toFixed(2);
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+function inlineComputed(source,clone){
+  if(source.nodeType!==1||clone.nodeType!==1)return;
+  const cs=getComputedStyle(source),parts=[];
+  for(let i=0;i<cs.length;i++){const k=cs[i],v=cs.getPropertyValue(k);if(v)parts.push(k+':'+v+' !important');}
+  clone.setAttribute('style',parts.join(';')+';');
+  if(source.tagName==='IMG'){clone.setAttribute('src',source.currentSrc||source.src||'');clone.removeAttribute('srcset');clone.removeAttribute('loading');}
+  const a=source.children,b=clone.children;for(let i=0;i<Math.min(a.length,b.length);i++)inlineComputed(a[i],b[i]);
+}
+async function imageDataUrl(img){
+  const src=img.getAttribute('src');if(!src||src.startsWith('data:'))return;
+  try{const response=await fetch(src,{mode:'cors',credentials:'same-origin'});if(!response.ok)return;const blob=await response.blob();const data=await new Promise((resolve,reject)=>{const fr=new FileReader();fr.onload=()=>resolve(fr.result);fr.onerror=reject;fr.readAsDataURL(blob)});img.setAttribute('src',data)}catch(e){}
+}
+async function previewToJpegBlob(node,quality=.96){
+  if(!node)throw new Error('Preview belum tersedia.');
+  await Promise.all([...node.querySelectorAll('img')].map(im=>im.complete?Promise.resolve():new Promise(r=>{im.onload=r;im.onerror=r;setTimeout(r,2500)})));
+  const rect=node.getBoundingClientRect(),width=Math.max(280,Math.ceil(rect.width||node.offsetWidth||520));
+  const clone=node.cloneNode(true);inlineComputed(node,clone);
+  clone.style.setProperty('box-sizing','border-box','important');clone.style.setProperty('width',width+'px','important');clone.style.setProperty('max-width','none','important');clone.style.setProperty('margin','0','important');clone.style.setProperty('transform','none','important');
+  await Promise.all([...clone.querySelectorAll('img')].map(imageDataUrl));
+  const wrapper=document.createElement('div');wrapper.setAttribute('xmlns','http://www.w3.org/1999/xhtml');wrapper.style.cssText=`width:${width}px;margin:0;padding:0;background:#edf3fb;`;
+  wrapper.appendChild(clone);
+  const measured=Math.max(clone.scrollHeight,clone.offsetHeight,Math.ceil(rect.height||0),500);
+  const height=Math.min(12000,measured+2);
+  const markup=new XMLSerializer().serializeToString(wrapper);
+  const svg=`<svg xmlns="http://www.w3.org/2000/svg" xmlns:xhtml="http://www.w3.org/1999/xhtml" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}"><foreignObject x="0" y="0" width="${width}" height="${height}">${markup}</foreignObject></svg>`;
+  const url=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml;charset=utf-8'}));
+  try{
+    const img=new Image();img.decoding='sync';img.src=url;
+    await new Promise((resolve,reject)=>{img.onload=resolve;img.onerror=()=>reject(new Error('Browser tidak dapat render preview ke imej.'))});
+    const scale=Math.min(3,Math.max(2,Math.floor(3600/width))),canvas=document.createElement('canvas');canvas.width=width*scale;canvas.height=height*scale;
+    const ctx=canvas.getContext('2d');if(!ctx)throw new Error('Canvas tidak disokong.');ctx.fillStyle='#edf3fb';ctx.fillRect(0,0,canvas.width,canvas.height);ctx.drawImage(img,0,0,canvas.width,canvas.height);
+    const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/jpeg',quality));if(!blob)throw new Error('JPEG gagal dijana.');return blob;
+  }finally{URL.revokeObjectURL(url)}
+}
+async function deliverJpeg(blob,filename,title){
+  const file=new File([blob],filename,{type:'image/jpeg'});
+  try{if(navigator.canShare?.({files:[file]})&&navigator.share){await navigator.share({files:[file],title});return}}catch(e){if(e?.name==='AbortError')return}
+  const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=filename;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);
+}
+// Keep the exact same invoice preview DOM for export; no second canvas layout/template.
+window.exportJpegs=async function(record){
+  const pages=[...($('invoicePreviewContent')?.querySelectorAll('.np-print-page')||[])];
+  if(!pages.length)throw new Error('Preview invoice belum tersedia.');
+  for(let i=0;i<pages.length;i++){
+    const blob=await previewToJpegBlob(pages[i]);
+    const base=(record?.invoiceNo||record?.receiptNo||'NP_INVOICE').replace(/[^a-z0-9_-]/gi,'_');
+    await deliverJpeg(blob,`${base}${pages.length>1?'_PAGE_'+(i+1):''}.jpg`,'NP Invoice');
+    if(pages.length>1)await wait(350);
+  }
+};
+// Payment receipt image is also a capture of the actual receipt preview.
+window.exportReceiptJPEG=async function(record,node,filename){
+  try{const target=node||$('receiptPreview')?.querySelector('#buyerReceipt')||$('collectionInlinePreview')?.querySelector('#buyerReceipt');if(!target)throw new Error('Preview payment receipt belum tersedia.');const blob=await previewToJpegBlob(target);await deliverJpeg(blob,filename||'NP_PAYMENT_RECEIPT.jpg','NP Payment Receipt')}
+  catch(e){alert('Gagal export imej: '+(e?.message||e)+' . Cuba SAVE AS PDF jika browser menyekat export imej.')}
+};
+// A single, clear discount breakdown on buyer-facing payment receipts.
+window.receiptMarkup=function(r){
+ const items=Array.isArray(r.items)?r.items:[],paid=Math.round((Number(r.amount??r.paid)||0)*100)/100;
+ const baseOf=it=>Math.round((Number(it.price)||0)*Math.max(1,Number(it.qty)||1)*100)/100;
+ const discountOf=it=>{const base=baseOf(it),v=Math.max(0,Number(it.discountValue)||0);if(!it.discountOn||!v)return 0;return Math.min(base,Math.round((it.discountType==='amount'?v:base*v/100)*100)/100)};
+ const subtotal=Math.round(items.reduce((a,it)=>a+baseOf(it),0)*100)/100,discount=Math.round(items.reduce((a,it)=>a+discountOf(it),0)*100)/100;
+ const total=Math.round((Number(r.original??r.total)||Math.max(0,subtotal-discount))*100)/100,balance=Math.max(0,Math.round((total-paid)*100)/100);
+ const status=paid>=total&&total>0?'FULLY PAID':paid<=0?'UNPAID':'PARTIALLY PAID',cls=status==='UNPAID'?'unpaid':status==='FULLY PAID'?'paid':'partial';
+ const logo=document.querySelector('.header-logo')||document.querySelector('header img, .brand img, #brandLogo'),logoSrc=logo?.currentSrc||logo?.src||'';
+ const method=typeof paymentMethodDocumentLabel==='function'?paymentMethodDocumentLabel(r.method):String(r.method||'');
+ return `<div id="buyerReceipt" style="box-sizing:border-box;background:#fff;color:#172033;width:100%;max-width:520px;margin:0 auto;padding:24px;border:2px solid #d7e2f0;border-radius:20px;font-family:Arial,sans-serif;overflow:hidden"><div style="display:flex;align-items:center;justify-content:space-between;gap:14px;border-bottom:3px solid #1478f8;padding-bottom:14px"><div style="font-size:24px;font-weight:900;line-height:1.1">${esc(r.documentType||'PAYMENT RECEIPT')}</div><div style="width:52%;text-align:right;flex:0 1 52%">${logoSrc?`<img src="${logoSrc}" alt="N.P TOYS & HOBBY" style="display:block;width:100%;height:auto;max-height:78px;object-fit:contain;object-position:right center">`:'<b>N.P TOYS & HOBBY</b>'}</div></div><div style="display:flex;justify-content:space-between;gap:12px;margin:18px 0"><div><small>DOCUMENT NO.</small><br><b>${esc(r.receiptNo||r.invoiceNo||'')}</b></div><div style="text-align:right"><small>DATE</small><br><b>${esc(typeof dateFmt==='function'?dateFmt(r.date):r.date||'')}</b></div></div><div style="background:#f0f4fa;padding:12px;border-radius:10px;margin-bottom:16px"><small>CUSTOMER</small><br><b style="font-size:19px">${esc(r.customer||r.client||'')}</b><br><small>${esc(r.type||'')}</small></div><b>ITEM DETAILS</b>${items.map((it,i)=>{const qty=Math.max(1,Number(it.qty)||1),unit=Number(it.price)||0,base=baseOf(it),disc=discountOf(it),net=Math.max(0,Math.round((base-disc)*100)/100),label=it.discountType==='amount'?'RM'+Number(it.discountValue||0).toFixed(2):Number(it.discountValue||0)+'%';return `<div style="padding:12px 0;border-bottom:1px solid #dce5f0"><div style="display:flex;justify-content:space-between;gap:10px"><b style="flex:1">${i+1}. ${esc(it.name||'')}</b><b style="white-space:nowrap">${money(net)}</b></div><small style="display:block;color:#64748b;margin-top:4px">QTY ${qty} × ${money(unit)} = ${money(base)}</small>${disc>0?`<div style="display:flex;justify-content:space-between;gap:10px;color:#b42336;font-size:13px;margin-top:4px"><span>DISCOUNT (${esc(label)})</span><b>-${money(disc)}</b></div>`:''}</div>`}).join('')}<div style="margin-top:14px"><div style="display:flex;justify-content:space-between;padding:7px 0"><span>SUBTOTAL</span><b>${money(subtotal)}</b></div>${discount>0?`<div style="display:flex;justify-content:space-between;padding:7px 0;color:#b42336"><span>TOTAL DISCOUNT</span><b>-${money(discount)}</b></div>`:''}<div style="display:flex;justify-content:space-between;padding:9px 0;border-top:2px solid #173f78;font-size:18px"><b>TOTAL AFTER DISCOUNT</b><b>${money(total)}</b></div><div style="display:flex;justify-content:space-between;padding:7px 0"><span>AMOUNT RECEIVED</span><b style="color:#16834a">${money(paid)}</b></div>${balance>0?`<div style="background:#fff0c7;color:#895700;border-radius:10px;padding:12px;margin:8px 0"><small><b>BALANCE TO SETTLE</b></small><div style="font-size:23px;font-weight:900">${money(balance)}</div></div>`:''}<div style="display:flex;justify-content:space-between;gap:10px;padding:8px 0"><b>PAYMENT METHOD</b><b style="text-align:right">${esc(method)}</b></div></div><div class="receipt-status ${cls}" style="margin-top:12px;padding:16px;border-radius:12px;text-align:center;background:${cls==='paid'?'#dcfce7':cls==='unpaid'?'#ffe1e4':'#fff0c7'};color:${cls==='paid'?'#17643a':cls==='unpaid'?'#a51f2c':'#895700'}"><div style="font-size:21px;font-weight:900">${status}</div>${balance>0?`<b>${money(balance)} OUTSTANDING</b>`:''}</div>${r.remark?`<p style="color:#64748b">REMARK: ${esc(r.remark)}</p>`:''}<div style="text-align:center;border-top:1px solid #dce5f0;margin-top:18px;padding-top:14px"><b>THANK YOU FOR YOUR SUPPORT!</b><br><small>N.P TOYS & HOBBY</small><br><small style="color:#173f78;font-weight:700">Penting Ada Hasil Bah!</small></div></div>`;
+};
+// Wire the final image button handlers after all older release layers have run.
+if($('receiptImage'))$('receiptImage').onclick=()=>window.exportReceiptJPEG(typeof lastReceipt!=='undefined'?lastReceipt:window.lastReceipt,$('receiptPreview')?.querySelector('#buyerReceipt'),'NP_PAYMENT_RECEIPT.jpg');
+if($('invoiceJpegV547'))$('invoiceJpegV547').onclick=()=>window.exportJpegs(window.__npLastInvoiceRecord||null).catch(e=>alert('JPEG export gagal: '+e.message));
+})();
+</script>
+
+</body></html>');w.document.close();w.focus();setTimeout(()=>w.print(),400)};
 $('receiptImage').onclick=()=>{const node=document.getElementById('buyerReceipt');if(!node){alert('Receipt preview not found.');return}const html=new XMLSerializer().serializeToString(node),svg='<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1600"><foreignObject width="100%" height="100%"><div xmlns="http://www.w3.org/1999/xhtml" style="width:850px;padding:20px;background:white">'+html+'</div></foreignObject></svg>',blob=new Blob([svg],{type:'image/svg+xml;charset=utf-8'}),url=URL.createObjectURL(blob),img=new Image();img.onload=()=>{const c=document.createElement('canvas');c.width=900;c.height=Math.max(1100,Math.ceil(img.height*900/img.width));const ctx=c.getContext('2d');ctx.fillStyle='#fff';ctx.fillRect(0,0,c.width,c.height);ctx.drawImage(img,0,0,c.width,c.height);URL.revokeObjectURL(url);c.toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='NP_PAYMENT_RECEIPT.jpg';a.click();URL.revokeObjectURL(a.href)},'image/jpeg',.94)};img.onerror=()=>{URL.revokeObjectURL(url);alert('JPEG export gagal pada browser ini. Sila gunakan PDF.');};img.src=url};
 function dateFilter(s,m){return (s.date||'').startsWith(m)}function dashboard(){let m=$('dashMonth').value||monthNow(),ms=sales.filter(s=>dateFilter(s,m)),mc=cols.filter(c=>dateFilter(c,m));$('overallSales').textContent=fmt(ms.reduce((a,s)=>a+totalSale(s),0));$('overallCollection').textContent=fmt(mc.filter(c=>c.status==='SETTLED').reduce((a,c)=>a+c.amount,0));let settled=ms.filter(s=>s.status==='SETTLED'),coll=mc.filter(c=>c.status==='SETTLED').reduce((a,c)=>a+c.amount,0);$('cashInflow').textContent=fmt(settled.reduce((a,s)=>a+totalSale(s),0)+coll);$('cashHand').textContent=fmt(settled.filter(s=>s.method==='Cash').reduce((a,s)=>a+totalSale(s),0));$('directReceived').textContent=fmt(settled.filter(s=>!['Cash','Grab PayLater','SPayLater'].includes(s.method)).reduce((a,s)=>a+totalSale(s),0)+coll);$('pending').textContent=fmt([...ms.filter(s=>s.status==='FLOATING').map(totalSale),...mc.filter(c=>c.status==='FLOATING').map(c=>c.amount)].reduce((a,b)=>a+b,0));renderOverview();let pay={};ms.forEach(s=>pay[s.method]=(pay[s.method]||0)+totalSale(s));$('paymentTop').innerHTML=Object.entries(pay).sort((a,b)=>b[1]-a[1]).slice(0,5).map(([k,v])=>`<div class="line"><span>${payLogo(k)} ${esc(k)}<div class="bar"><i style="width:${v/Math.max(1,...Object.values(pay))*100}%"></i></div></span><b>${fmt(v)}</b></div>`).join('')||'Belum ada rekod.';let b={};ms.forEach(s=>(s.items||[]).forEach(i=>b[i.brand]=(b[i.brand]||0)+totalItem(i)));$('brandBreak').innerHTML=brandChartRows(b);let ev={};ms.forEach(s=>{let k=s.event||'Unassigned';ev[k]=(ev[k]||0)+totalSale(s)});$('eventTop').innerHTML=chartRows(Object.fromEntries(Object.entries(ev).sort((a,b)=>b[1]-a[1]).slice(0,5)));let car={ 'Regular Die-Cast':0,'Event Car Limited Die-Cast':0};ms.forEach(s=>(s.items||[]).forEach(i=>{if(i.brand==='HOT WHEELS')car[i.cat]=(car[i.cat]||0)+totalItem(i);else if(i.brand!=='BLOKEES')car[String(i.carType||i.type||'').toUpperCase()==='EVENT CAR'?'Event Car Limited Die-Cast':'Regular Die-Cast']+=totalItem(i)}));$('carBreak').innerHTML=chartRows(car);renderEventDaily()}
 function renderOverview(){let all=sales.slice(),d=today(),arr=[];if(overviewRange==='today')arr=all.filter(s=>s.date===d);if(overviewRange==='yesterday'){let x=new Date(d+'T00:00:00');x.setDate(x.getDate()-1);let y=localDateKey(x);arr=all.filter(s=>s.date===y)}if(overviewRange==='week'){let x=new Date(d+'T00:00:00');x.setDate(x.getDate()-6);arr=all.filter(s=>s.date>=localDateKey(x)&&s.date<=d)}if(overviewRange==='month')arr=all.filter(s=>s.date.startsWith($('dashMonth').value||monthNow()));$('ovSales').textContent=fmt(arr.reduce((a,s)=>a+totalSale(s),0));$('ovTx').textContent=arr.length}
@@ -808,7 +888,87 @@ renderCollection=function(){_renderCollectionV543();if($('ccustomer'))$('ccustom
 // Preview exports: PDF through browser print dialog; image via SVG/canvas snapshot.
 if($('invoicePreviewPanel')){
  const actions=document.createElement('div');actions.className='two';actions.innerHTML='<button type="button" class="secondary" id="invoiceSavePdf">SAVE AS PDF</button><button type="button" class="secondary" id="invoiceSaveImage">SAVE AS IMAGE</button>';$('invoicePreviewContent').after(actions);
- $('invoiceSavePdf').onclick=()=>{const w=window.open('','_blank');if(!w)return alert('Allow pop-ups to save PDF.');w.document.write('<html><head><title>NP Invoice</title><style>body{padding:20px}@page{size:A4;margin:12mm}</style></head><body>'+($('invoicePreviewContent').innerHTML)+'</body></html>');w.document.close();w.focus();setTimeout(()=>w.print(),400)};
+ $('invoiceSavePdf').onclick=()=>{const w=window.open('','_blank');if(!w)return alert('Allow pop-ups to save PDF.');w.document.write('<html><head><title>NP Invoice</title><style>body{padding:20px}@page{size:A4;margin:12mm}</style></head><body>'+($('invoicePreviewContent').innerHTML)+'
+<script id="np-v562-preview-matched-export">
+(()=>{'use strict';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=n=>'RM'+(Math.round((Number(n)||0)*100)/100).toFixed(2);
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+function inlineComputed(source,clone){
+  if(source.nodeType!==1||clone.nodeType!==1)return;
+  const cs=getComputedStyle(source),parts=[];
+  for(let i=0;i<cs.length;i++){const k=cs[i],v=cs.getPropertyValue(k);if(v)parts.push(k+':'+v+' !important');}
+  clone.setAttribute('style',parts.join(';')+';');
+  if(source.tagName==='IMG'){clone.setAttribute('src',source.currentSrc||source.src||'');clone.removeAttribute('srcset');clone.removeAttribute('loading');}
+  const a=source.children,b=clone.children;for(let i=0;i<Math.min(a.length,b.length);i++)inlineComputed(a[i],b[i]);
+}
+async function imageDataUrl(img){
+  const src=img.getAttribute('src');if(!src||src.startsWith('data:'))return;
+  try{const response=await fetch(src,{mode:'cors',credentials:'same-origin'});if(!response.ok)return;const blob=await response.blob();const data=await new Promise((resolve,reject)=>{const fr=new FileReader();fr.onload=()=>resolve(fr.result);fr.onerror=reject;fr.readAsDataURL(blob)});img.setAttribute('src',data)}catch(e){}
+}
+async function previewToJpegBlob(node,quality=.96){
+  if(!node)throw new Error('Preview belum tersedia.');
+  await Promise.all([...node.querySelectorAll('img')].map(im=>im.complete?Promise.resolve():new Promise(r=>{im.onload=r;im.onerror=r;setTimeout(r,2500)})));
+  const rect=node.getBoundingClientRect(),width=Math.max(280,Math.ceil(rect.width||node.offsetWidth||520));
+  const clone=node.cloneNode(true);inlineComputed(node,clone);
+  clone.style.setProperty('box-sizing','border-box','important');clone.style.setProperty('width',width+'px','important');clone.style.setProperty('max-width','none','important');clone.style.setProperty('margin','0','important');clone.style.setProperty('transform','none','important');
+  await Promise.all([...clone.querySelectorAll('img')].map(imageDataUrl));
+  const wrapper=document.createElement('div');wrapper.setAttribute('xmlns','http://www.w3.org/1999/xhtml');wrapper.style.cssText=`width:${width}px;margin:0;padding:0;background:#edf3fb;`;
+  wrapper.appendChild(clone);
+  const measured=Math.max(clone.scrollHeight,clone.offsetHeight,Math.ceil(rect.height||0),500);
+  const height=Math.min(12000,measured+2);
+  const markup=new XMLSerializer().serializeToString(wrapper);
+  const svg=`<svg xmlns="http://www.w3.org/2000/svg" xmlns:xhtml="http://www.w3.org/1999/xhtml" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}"><foreignObject x="0" y="0" width="${width}" height="${height}">${markup}</foreignObject></svg>`;
+  const url=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml;charset=utf-8'}));
+  try{
+    const img=new Image();img.decoding='sync';img.src=url;
+    await new Promise((resolve,reject)=>{img.onload=resolve;img.onerror=()=>reject(new Error('Browser tidak dapat render preview ke imej.'))});
+    const scale=Math.min(3,Math.max(2,Math.floor(3600/width))),canvas=document.createElement('canvas');canvas.width=width*scale;canvas.height=height*scale;
+    const ctx=canvas.getContext('2d');if(!ctx)throw new Error('Canvas tidak disokong.');ctx.fillStyle='#edf3fb';ctx.fillRect(0,0,canvas.width,canvas.height);ctx.drawImage(img,0,0,canvas.width,canvas.height);
+    const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/jpeg',quality));if(!blob)throw new Error('JPEG gagal dijana.');return blob;
+  }finally{URL.revokeObjectURL(url)}
+}
+async function deliverJpeg(blob,filename,title){
+  const file=new File([blob],filename,{type:'image/jpeg'});
+  try{if(navigator.canShare?.({files:[file]})&&navigator.share){await navigator.share({files:[file],title});return}}catch(e){if(e?.name==='AbortError')return}
+  const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=filename;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);
+}
+// Keep the exact same invoice preview DOM for export; no second canvas layout/template.
+window.exportJpegs=async function(record){
+  const pages=[...($('invoicePreviewContent')?.querySelectorAll('.np-print-page')||[])];
+  if(!pages.length)throw new Error('Preview invoice belum tersedia.');
+  for(let i=0;i<pages.length;i++){
+    const blob=await previewToJpegBlob(pages[i]);
+    const base=(record?.invoiceNo||record?.receiptNo||'NP_INVOICE').replace(/[^a-z0-9_-]/gi,'_');
+    await deliverJpeg(blob,`${base}${pages.length>1?'_PAGE_'+(i+1):''}.jpg`,'NP Invoice');
+    if(pages.length>1)await wait(350);
+  }
+};
+// Payment receipt image is also a capture of the actual receipt preview.
+window.exportReceiptJPEG=async function(record,node,filename){
+  try{const target=node||$('receiptPreview')?.querySelector('#buyerReceipt')||$('collectionInlinePreview')?.querySelector('#buyerReceipt');if(!target)throw new Error('Preview payment receipt belum tersedia.');const blob=await previewToJpegBlob(target);await deliverJpeg(blob,filename||'NP_PAYMENT_RECEIPT.jpg','NP Payment Receipt')}
+  catch(e){alert('Gagal export imej: '+(e?.message||e)+' . Cuba SAVE AS PDF jika browser menyekat export imej.')}
+};
+// A single, clear discount breakdown on buyer-facing payment receipts.
+window.receiptMarkup=function(r){
+ const items=Array.isArray(r.items)?r.items:[],paid=Math.round((Number(r.amount??r.paid)||0)*100)/100;
+ const baseOf=it=>Math.round((Number(it.price)||0)*Math.max(1,Number(it.qty)||1)*100)/100;
+ const discountOf=it=>{const base=baseOf(it),v=Math.max(0,Number(it.discountValue)||0);if(!it.discountOn||!v)return 0;return Math.min(base,Math.round((it.discountType==='amount'?v:base*v/100)*100)/100)};
+ const subtotal=Math.round(items.reduce((a,it)=>a+baseOf(it),0)*100)/100,discount=Math.round(items.reduce((a,it)=>a+discountOf(it),0)*100)/100;
+ const total=Math.round((Number(r.original??r.total)||Math.max(0,subtotal-discount))*100)/100,balance=Math.max(0,Math.round((total-paid)*100)/100);
+ const status=paid>=total&&total>0?'FULLY PAID':paid<=0?'UNPAID':'PARTIALLY PAID',cls=status==='UNPAID'?'unpaid':status==='FULLY PAID'?'paid':'partial';
+ const logo=document.querySelector('.header-logo')||document.querySelector('header img, .brand img, #brandLogo'),logoSrc=logo?.currentSrc||logo?.src||'';
+ const method=typeof paymentMethodDocumentLabel==='function'?paymentMethodDocumentLabel(r.method):String(r.method||'');
+ return `<div id="buyerReceipt" style="box-sizing:border-box;background:#fff;color:#172033;width:100%;max-width:520px;margin:0 auto;padding:24px;border:2px solid #d7e2f0;border-radius:20px;font-family:Arial,sans-serif;overflow:hidden"><div style="display:flex;align-items:center;justify-content:space-between;gap:14px;border-bottom:3px solid #1478f8;padding-bottom:14px"><div style="font-size:24px;font-weight:900;line-height:1.1">${esc(r.documentType||'PAYMENT RECEIPT')}</div><div style="width:52%;text-align:right;flex:0 1 52%">${logoSrc?`<img src="${logoSrc}" alt="N.P TOYS & HOBBY" style="display:block;width:100%;height:auto;max-height:78px;object-fit:contain;object-position:right center">`:'<b>N.P TOYS & HOBBY</b>'}</div></div><div style="display:flex;justify-content:space-between;gap:12px;margin:18px 0"><div><small>DOCUMENT NO.</small><br><b>${esc(r.receiptNo||r.invoiceNo||'')}</b></div><div style="text-align:right"><small>DATE</small><br><b>${esc(typeof dateFmt==='function'?dateFmt(r.date):r.date||'')}</b></div></div><div style="background:#f0f4fa;padding:12px;border-radius:10px;margin-bottom:16px"><small>CUSTOMER</small><br><b style="font-size:19px">${esc(r.customer||r.client||'')}</b><br><small>${esc(r.type||'')}</small></div><b>ITEM DETAILS</b>${items.map((it,i)=>{const qty=Math.max(1,Number(it.qty)||1),unit=Number(it.price)||0,base=baseOf(it),disc=discountOf(it),net=Math.max(0,Math.round((base-disc)*100)/100),label=it.discountType==='amount'?'RM'+Number(it.discountValue||0).toFixed(2):Number(it.discountValue||0)+'%';return `<div style="padding:12px 0;border-bottom:1px solid #dce5f0"><div style="display:flex;justify-content:space-between;gap:10px"><b style="flex:1">${i+1}. ${esc(it.name||'')}</b><b style="white-space:nowrap">${money(net)}</b></div><small style="display:block;color:#64748b;margin-top:4px">QTY ${qty} × ${money(unit)} = ${money(base)}</small>${disc>0?`<div style="display:flex;justify-content:space-between;gap:10px;color:#b42336;font-size:13px;margin-top:4px"><span>DISCOUNT (${esc(label)})</span><b>-${money(disc)}</b></div>`:''}</div>`}).join('')}<div style="margin-top:14px"><div style="display:flex;justify-content:space-between;padding:7px 0"><span>SUBTOTAL</span><b>${money(subtotal)}</b></div>${discount>0?`<div style="display:flex;justify-content:space-between;padding:7px 0;color:#b42336"><span>TOTAL DISCOUNT</span><b>-${money(discount)}</b></div>`:''}<div style="display:flex;justify-content:space-between;padding:9px 0;border-top:2px solid #173f78;font-size:18px"><b>TOTAL AFTER DISCOUNT</b><b>${money(total)}</b></div><div style="display:flex;justify-content:space-between;padding:7px 0"><span>AMOUNT RECEIVED</span><b style="color:#16834a">${money(paid)}</b></div>${balance>0?`<div style="background:#fff0c7;color:#895700;border-radius:10px;padding:12px;margin:8px 0"><small><b>BALANCE TO SETTLE</b></small><div style="font-size:23px;font-weight:900">${money(balance)}</div></div>`:''}<div style="display:flex;justify-content:space-between;gap:10px;padding:8px 0"><b>PAYMENT METHOD</b><b style="text-align:right">${esc(method)}</b></div></div><div class="receipt-status ${cls}" style="margin-top:12px;padding:16px;border-radius:12px;text-align:center;background:${cls==='paid'?'#dcfce7':cls==='unpaid'?'#ffe1e4':'#fff0c7'};color:${cls==='paid'?'#17643a':cls==='unpaid'?'#a51f2c':'#895700'}"><div style="font-size:21px;font-weight:900">${status}</div>${balance>0?`<b>${money(balance)} OUTSTANDING</b>`:''}</div>${r.remark?`<p style="color:#64748b">REMARK: ${esc(r.remark)}</p>`:''}<div style="text-align:center;border-top:1px solid #dce5f0;margin-top:18px;padding-top:14px"><b>THANK YOU FOR YOUR SUPPORT!</b><br><small>N.P TOYS & HOBBY</small><br><small style="color:#173f78;font-weight:700">Penting Ada Hasil Bah!</small></div></div>`;
+};
+// Wire the final image button handlers after all older release layers have run.
+if($('receiptImage'))$('receiptImage').onclick=()=>window.exportReceiptJPEG(typeof lastReceipt!=='undefined'?lastReceipt:window.lastReceipt,$('receiptPreview')?.querySelector('#buyerReceipt'),'NP_PAYMENT_RECEIPT.jpg');
+if($('invoiceJpegV547'))$('invoiceJpegV547').onclick=()=>window.exportJpegs(window.__npLastInvoiceRecord||null).catch(e=>alert('JPEG export gagal: '+e.message));
+})();
+</script>
+
+</body></html>');w.document.close();w.focus();setTimeout(()=>w.print(),400)};
  $('invoiceSaveImage').onclick=()=>{const node=$('invoicePreviewContent').querySelector('#buyerReceipt');if(!node)return alert('Preview belum tersedia.');const xml=new XMLSerializer().serializeToString(node),svg='<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1600"><foreignObject width="100%" height="100%"><div xmlns="http://www.w3.org/1999/xhtml" style="width:850px;padding:20px;background:white">'+xml+'</div></foreignObject></svg>',url=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml;charset=utf-8'})),img=new Image();img.onload=()=>{const c=document.createElement('canvas');c.width=900;c.height=Math.max(1100,Math.ceil(img.height*900/img.width));const ctx=c.getContext('2d');ctx.fillStyle='#fff';ctx.fillRect(0,0,c.width,c.height);ctx.drawImage(img,0,0,c.width,c.height);URL.revokeObjectURL(url);c.toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='NP_INVOICE.jpg';a.click();URL.revokeObjectURL(a.href)},'image/jpeg',.94)};img.onerror=()=>{URL.revokeObjectURL(url);alert('Image export tidak disokong browser ini. Sila guna SAVE AS PDF.')};img.src=url};
 }
 
@@ -922,7 +1082,87 @@ const refresh=()=>{let d=$('savedInvoiceItemNames');if(d)d.innerHTML=(invoiceIte
 const saleAuto=()=>{let d=document.getElementById('npSavedItemsKeyin');if(!d){d=document.createElement('datalist');d.id='npSavedItemsKeyin';document.body.appendChild(d)}const next=(invoiceItems||[]).map(x=>'<option value="'+String([x.code,x.brand,x.name].filter(Boolean).join(' · ')).replace(/[&<>"]/g,'')+'"></option>').join('');if(d.innerHTML!==next)d.innerHTML=next;document.querySelectorAll('input[placeholder="Product / bundle description"]').forEach(e=>{if(e.getAttribute('list')!==d.id)e.setAttribute('list',d.id)})};new MutationObserver(saleAuto).observe(document.body,{childList:true,subtree:true});saleAuto();
 const enhance=()=>{let n=$('invoicePreviewContent')?.querySelector('#buyerReceipt');if(!n)return;n.style.cssText+=';background:linear-gradient(180deg,#fff,#f5f9ff);color:#172033;max-width:680px;margin:auto;padding:26px;border:2px solid #d9e4f2;border-radius:22px;font-family:Arial;box-shadow:0 8px 28px #071a3620';if(!n.querySelector('.np-logo-head')){let h=document.createElement('div');h.className='np-logo-head';h.style.cssText='display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:14px;margin-bottom:16px;border-bottom:4px solid #1478f8';h.innerHTML='<b style="font-size:25px;color:#102c55">'+(n.querySelector('h2')?.textContent||'INVOICE')+'</b><img src="'+LOGO+'" alt="N.P TOYS & HOBBY" style="width:48%;max-width:300px;height:auto;object-fit:contain">';n.insertBefore(h,n.firstChild);n.querySelector('h2')?.remove()}n.querySelectorAll('hr').forEach(x=>x.style.borderTop='2px solid #dce5f0');};$('invoicePreviewBtn')?.addEventListener('click',()=>setTimeout(enhance,100));
 const saveImage=async()=>{enhance();let n=$('invoicePreviewContent')?.querySelector('#buyerReceipt');if(!n)return alert('Sila preview invoice dahulu.');let W=1200,p=65,c=document.createElement('canvas'),ctx=c.getContext('2d'),txt=n.innerText.split('\n').map(x=>x.trim()).filter(Boolean);c.width=W;c.height=Math.max(1500,txt.length*58+600);ctx.fillStyle='#edf3fb';ctx.fillRect(0,0,W,c.height);ctx.fillStyle='#fff';ctx.fillRect(p,p,W-2*p,c.height-2*p);let im=new Image();im.src=LOGO;await new Promise(r=>{im.onload=r;im.onerror=r});ctx.drawImage(im,p+25,p+25,W-2*p-50,150);let y=p+220;ctx.strokeStyle='#1478f8';ctx.lineWidth=5;ctx.beginPath();ctx.moveTo(p+20,y);ctx.lineTo(W-p-20,y);ctx.stroke();y+=55;for(let t of txt){ctx.fillStyle=/FULLY PAID/i.test(t)?'#16834a':/UNPAID/i.test(t)?'#b42336':/PARTIALLY/i.test(t)?'#956000':'#172033';ctx.font=/TOTAL|PAID|UNPAID|INVOICE|RECEIPT|THANK YOU/i.test(t)?'bold 34px Arial':'28px Arial';let words=t.split(/\s+/),line='';for(let w of words){let q=line?line+' '+w:w;if(ctx.measureText(q).width>W-2*p-35&&line){ctx.fillText(line,p+20,y);y+=42;line=w}else line=q}if(line){ctx.fillText(line,p+20,y);y+=52}}ctx.textAlign='center';ctx.font='bold 30px Arial';ctx.fillStyle='#102c55';ctx.fillText('Penting Ada Hasil Bah!',W/2,c.height-p-20);c.toBlob(async b=>{if(!b)return alert('JPEG gagal dijana.');let f=new File([b],'NP_INVOICE_'+Date.now()+'.jpg',{type:'image/jpeg'});try{if(navigator.canShare?.({files:[f]})){await navigator.share({files:[f],title:'NP Invoice'});return}}catch(e){if(e.name==='AbortError')return}let u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download=f.name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),30000)},'image/jpeg',.96)};if($('invoiceSaveImage'))$('invoiceSaveImage').onclick=saveImage;
-if($('invoiceSavePdf'))$('invoiceSavePdf').onclick=()=>{enhance();let h=$('invoicePreviewContent')?.innerHTML;if(!h)return alert('Sila preview invoice dahulu.');let w=window.open('','_blank');if(!w)return alert('Benarkan pop-up untuk PDF.');w.document.write('<html><head><title>NP Invoice</title><style>@page{size:A4;margin:10mm}body{font-family:Arial}#buyerReceipt{max-width:none!important;box-shadow:none!important}img{max-width:100%}@media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}</style></head><body>'+h+'</body></html>');w.document.close();w.focus();setTimeout(()=>w.print(),600)};
+if($('invoiceSavePdf'))$('invoiceSavePdf').onclick=()=>{enhance();let h=$('invoicePreviewContent')?.innerHTML;if(!h)return alert('Sila preview invoice dahulu.');let w=window.open('','_blank');if(!w)return alert('Benarkan pop-up untuk PDF.');w.document.write('<html><head><title>NP Invoice</title><style>@page{size:A4;margin:10mm}body{font-family:Arial}#buyerReceipt{max-width:none!important;box-shadow:none!important}img{max-width:100%}@media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}</style></head><body>'+h+'
+<script id="np-v562-preview-matched-export">
+(()=>{'use strict';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=n=>'RM'+(Math.round((Number(n)||0)*100)/100).toFixed(2);
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+function inlineComputed(source,clone){
+  if(source.nodeType!==1||clone.nodeType!==1)return;
+  const cs=getComputedStyle(source),parts=[];
+  for(let i=0;i<cs.length;i++){const k=cs[i],v=cs.getPropertyValue(k);if(v)parts.push(k+':'+v+' !important');}
+  clone.setAttribute('style',parts.join(';')+';');
+  if(source.tagName==='IMG'){clone.setAttribute('src',source.currentSrc||source.src||'');clone.removeAttribute('srcset');clone.removeAttribute('loading');}
+  const a=source.children,b=clone.children;for(let i=0;i<Math.min(a.length,b.length);i++)inlineComputed(a[i],b[i]);
+}
+async function imageDataUrl(img){
+  const src=img.getAttribute('src');if(!src||src.startsWith('data:'))return;
+  try{const response=await fetch(src,{mode:'cors',credentials:'same-origin'});if(!response.ok)return;const blob=await response.blob();const data=await new Promise((resolve,reject)=>{const fr=new FileReader();fr.onload=()=>resolve(fr.result);fr.onerror=reject;fr.readAsDataURL(blob)});img.setAttribute('src',data)}catch(e){}
+}
+async function previewToJpegBlob(node,quality=.96){
+  if(!node)throw new Error('Preview belum tersedia.');
+  await Promise.all([...node.querySelectorAll('img')].map(im=>im.complete?Promise.resolve():new Promise(r=>{im.onload=r;im.onerror=r;setTimeout(r,2500)})));
+  const rect=node.getBoundingClientRect(),width=Math.max(280,Math.ceil(rect.width||node.offsetWidth||520));
+  const clone=node.cloneNode(true);inlineComputed(node,clone);
+  clone.style.setProperty('box-sizing','border-box','important');clone.style.setProperty('width',width+'px','important');clone.style.setProperty('max-width','none','important');clone.style.setProperty('margin','0','important');clone.style.setProperty('transform','none','important');
+  await Promise.all([...clone.querySelectorAll('img')].map(imageDataUrl));
+  const wrapper=document.createElement('div');wrapper.setAttribute('xmlns','http://www.w3.org/1999/xhtml');wrapper.style.cssText=`width:${width}px;margin:0;padding:0;background:#edf3fb;`;
+  wrapper.appendChild(clone);
+  const measured=Math.max(clone.scrollHeight,clone.offsetHeight,Math.ceil(rect.height||0),500);
+  const height=Math.min(12000,measured+2);
+  const markup=new XMLSerializer().serializeToString(wrapper);
+  const svg=`<svg xmlns="http://www.w3.org/2000/svg" xmlns:xhtml="http://www.w3.org/1999/xhtml" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}"><foreignObject x="0" y="0" width="${width}" height="${height}">${markup}</foreignObject></svg>`;
+  const url=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml;charset=utf-8'}));
+  try{
+    const img=new Image();img.decoding='sync';img.src=url;
+    await new Promise((resolve,reject)=>{img.onload=resolve;img.onerror=()=>reject(new Error('Browser tidak dapat render preview ke imej.'))});
+    const scale=Math.min(3,Math.max(2,Math.floor(3600/width))),canvas=document.createElement('canvas');canvas.width=width*scale;canvas.height=height*scale;
+    const ctx=canvas.getContext('2d');if(!ctx)throw new Error('Canvas tidak disokong.');ctx.fillStyle='#edf3fb';ctx.fillRect(0,0,canvas.width,canvas.height);ctx.drawImage(img,0,0,canvas.width,canvas.height);
+    const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/jpeg',quality));if(!blob)throw new Error('JPEG gagal dijana.');return blob;
+  }finally{URL.revokeObjectURL(url)}
+}
+async function deliverJpeg(blob,filename,title){
+  const file=new File([blob],filename,{type:'image/jpeg'});
+  try{if(navigator.canShare?.({files:[file]})&&navigator.share){await navigator.share({files:[file],title});return}}catch(e){if(e?.name==='AbortError')return}
+  const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=filename;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);
+}
+// Keep the exact same invoice preview DOM for export; no second canvas layout/template.
+window.exportJpegs=async function(record){
+  const pages=[...($('invoicePreviewContent')?.querySelectorAll('.np-print-page')||[])];
+  if(!pages.length)throw new Error('Preview invoice belum tersedia.');
+  for(let i=0;i<pages.length;i++){
+    const blob=await previewToJpegBlob(pages[i]);
+    const base=(record?.invoiceNo||record?.receiptNo||'NP_INVOICE').replace(/[^a-z0-9_-]/gi,'_');
+    await deliverJpeg(blob,`${base}${pages.length>1?'_PAGE_'+(i+1):''}.jpg`,'NP Invoice');
+    if(pages.length>1)await wait(350);
+  }
+};
+// Payment receipt image is also a capture of the actual receipt preview.
+window.exportReceiptJPEG=async function(record,node,filename){
+  try{const target=node||$('receiptPreview')?.querySelector('#buyerReceipt')||$('collectionInlinePreview')?.querySelector('#buyerReceipt');if(!target)throw new Error('Preview payment receipt belum tersedia.');const blob=await previewToJpegBlob(target);await deliverJpeg(blob,filename||'NP_PAYMENT_RECEIPT.jpg','NP Payment Receipt')}
+  catch(e){alert('Gagal export imej: '+(e?.message||e)+' . Cuba SAVE AS PDF jika browser menyekat export imej.')}
+};
+// A single, clear discount breakdown on buyer-facing payment receipts.
+window.receiptMarkup=function(r){
+ const items=Array.isArray(r.items)?r.items:[],paid=Math.round((Number(r.amount??r.paid)||0)*100)/100;
+ const baseOf=it=>Math.round((Number(it.price)||0)*Math.max(1,Number(it.qty)||1)*100)/100;
+ const discountOf=it=>{const base=baseOf(it),v=Math.max(0,Number(it.discountValue)||0);if(!it.discountOn||!v)return 0;return Math.min(base,Math.round((it.discountType==='amount'?v:base*v/100)*100)/100)};
+ const subtotal=Math.round(items.reduce((a,it)=>a+baseOf(it),0)*100)/100,discount=Math.round(items.reduce((a,it)=>a+discountOf(it),0)*100)/100;
+ const total=Math.round((Number(r.original??r.total)||Math.max(0,subtotal-discount))*100)/100,balance=Math.max(0,Math.round((total-paid)*100)/100);
+ const status=paid>=total&&total>0?'FULLY PAID':paid<=0?'UNPAID':'PARTIALLY PAID',cls=status==='UNPAID'?'unpaid':status==='FULLY PAID'?'paid':'partial';
+ const logo=document.querySelector('.header-logo')||document.querySelector('header img, .brand img, #brandLogo'),logoSrc=logo?.currentSrc||logo?.src||'';
+ const method=typeof paymentMethodDocumentLabel==='function'?paymentMethodDocumentLabel(r.method):String(r.method||'');
+ return `<div id="buyerReceipt" style="box-sizing:border-box;background:#fff;color:#172033;width:100%;max-width:520px;margin:0 auto;padding:24px;border:2px solid #d7e2f0;border-radius:20px;font-family:Arial,sans-serif;overflow:hidden"><div style="display:flex;align-items:center;justify-content:space-between;gap:14px;border-bottom:3px solid #1478f8;padding-bottom:14px"><div style="font-size:24px;font-weight:900;line-height:1.1">${esc(r.documentType||'PAYMENT RECEIPT')}</div><div style="width:52%;text-align:right;flex:0 1 52%">${logoSrc?`<img src="${logoSrc}" alt="N.P TOYS & HOBBY" style="display:block;width:100%;height:auto;max-height:78px;object-fit:contain;object-position:right center">`:'<b>N.P TOYS & HOBBY</b>'}</div></div><div style="display:flex;justify-content:space-between;gap:12px;margin:18px 0"><div><small>DOCUMENT NO.</small><br><b>${esc(r.receiptNo||r.invoiceNo||'')}</b></div><div style="text-align:right"><small>DATE</small><br><b>${esc(typeof dateFmt==='function'?dateFmt(r.date):r.date||'')}</b></div></div><div style="background:#f0f4fa;padding:12px;border-radius:10px;margin-bottom:16px"><small>CUSTOMER</small><br><b style="font-size:19px">${esc(r.customer||r.client||'')}</b><br><small>${esc(r.type||'')}</small></div><b>ITEM DETAILS</b>${items.map((it,i)=>{const qty=Math.max(1,Number(it.qty)||1),unit=Number(it.price)||0,base=baseOf(it),disc=discountOf(it),net=Math.max(0,Math.round((base-disc)*100)/100),label=it.discountType==='amount'?'RM'+Number(it.discountValue||0).toFixed(2):Number(it.discountValue||0)+'%';return `<div style="padding:12px 0;border-bottom:1px solid #dce5f0"><div style="display:flex;justify-content:space-between;gap:10px"><b style="flex:1">${i+1}. ${esc(it.name||'')}</b><b style="white-space:nowrap">${money(net)}</b></div><small style="display:block;color:#64748b;margin-top:4px">QTY ${qty} × ${money(unit)} = ${money(base)}</small>${disc>0?`<div style="display:flex;justify-content:space-between;gap:10px;color:#b42336;font-size:13px;margin-top:4px"><span>DISCOUNT (${esc(label)})</span><b>-${money(disc)}</b></div>`:''}</div>`}).join('')}<div style="margin-top:14px"><div style="display:flex;justify-content:space-between;padding:7px 0"><span>SUBTOTAL</span><b>${money(subtotal)}</b></div>${discount>0?`<div style="display:flex;justify-content:space-between;padding:7px 0;color:#b42336"><span>TOTAL DISCOUNT</span><b>-${money(discount)}</b></div>`:''}<div style="display:flex;justify-content:space-between;padding:9px 0;border-top:2px solid #173f78;font-size:18px"><b>TOTAL AFTER DISCOUNT</b><b>${money(total)}</b></div><div style="display:flex;justify-content:space-between;padding:7px 0"><span>AMOUNT RECEIVED</span><b style="color:#16834a">${money(paid)}</b></div>${balance>0?`<div style="background:#fff0c7;color:#895700;border-radius:10px;padding:12px;margin:8px 0"><small><b>BALANCE TO SETTLE</b></small><div style="font-size:23px;font-weight:900">${money(balance)}</div></div>`:''}<div style="display:flex;justify-content:space-between;gap:10px;padding:8px 0"><b>PAYMENT METHOD</b><b style="text-align:right">${esc(method)}</b></div></div><div class="receipt-status ${cls}" style="margin-top:12px;padding:16px;border-radius:12px;text-align:center;background:${cls==='paid'?'#dcfce7':cls==='unpaid'?'#ffe1e4':'#fff0c7'};color:${cls==='paid'?'#17643a':cls==='unpaid'?'#a51f2c':'#895700'}"><div style="font-size:21px;font-weight:900">${status}</div>${balance>0?`<b>${money(balance)} OUTSTANDING</b>`:''}</div>${r.remark?`<p style="color:#64748b">REMARK: ${esc(r.remark)}</p>`:''}<div style="text-align:center;border-top:1px solid #dce5f0;margin-top:18px;padding-top:14px"><b>THANK YOU FOR YOUR SUPPORT!</b><br><small>N.P TOYS & HOBBY</small><br><small style="color:#173f78;font-weight:700">Penting Ada Hasil Bah!</small></div></div>`;
+};
+// Wire the final image button handlers after all older release layers have run.
+if($('receiptImage'))$('receiptImage').onclick=()=>window.exportReceiptJPEG(typeof lastReceipt!=='undefined'?lastReceipt:window.lastReceipt,$('receiptPreview')?.querySelector('#buyerReceipt'),'NP_PAYMENT_RECEIPT.jpg');
+if($('invoiceJpegV547'))$('invoiceJpegV547').onclick=()=>window.exportJpegs(window.__npLastInvoiceRecord||null).catch(e=>alert('JPEG export gagal: '+e.message));
+})();
+</script>
+
+</body></html>');w.document.close();w.focus();setTimeout(()=>w.print(),600)};
 /* Expose the existing invoice state to the final release layer without replacing storage. */
 window.__npV558State={
  getInvoices:()=>invoices,setInvoices:v=>{invoices=v},
@@ -982,7 +1222,87 @@ window.__npV558State={
 .pay-logo-image img{display:block!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:contain!important;opacity:1!important;visibility:visible!important;position:relative;z-index:1}
 .pay-logo-fallback{display:flex;align-items:center;justify-content:center;width:100%;height:100%;font-size:9px;font-weight:900;text-align:center;line-height:1.05;overflow-wrap:anywhere}
 </style>
-</head><body>${pages.map((p,i)=>docHtml(record,p,i+1,pages.length)).join('')}<script>window.onload=()=>setTimeout(()=>window.print(),300)<\/script></body></html>`);w.document.close();}
+</head><body>${pages.map((p,i)=>docHtml(record,p,i+1,pages.length)).join('')}<script>window.onload=()=>setTimeout(()=>window.print(),300)<\/script>
+<script id="np-v562-preview-matched-export">
+(()=>{'use strict';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=n=>'RM'+(Math.round((Number(n)||0)*100)/100).toFixed(2);
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+function inlineComputed(source,clone){
+  if(source.nodeType!==1||clone.nodeType!==1)return;
+  const cs=getComputedStyle(source),parts=[];
+  for(let i=0;i<cs.length;i++){const k=cs[i],v=cs.getPropertyValue(k);if(v)parts.push(k+':'+v+' !important');}
+  clone.setAttribute('style',parts.join(';')+';');
+  if(source.tagName==='IMG'){clone.setAttribute('src',source.currentSrc||source.src||'');clone.removeAttribute('srcset');clone.removeAttribute('loading');}
+  const a=source.children,b=clone.children;for(let i=0;i<Math.min(a.length,b.length);i++)inlineComputed(a[i],b[i]);
+}
+async function imageDataUrl(img){
+  const src=img.getAttribute('src');if(!src||src.startsWith('data:'))return;
+  try{const response=await fetch(src,{mode:'cors',credentials:'same-origin'});if(!response.ok)return;const blob=await response.blob();const data=await new Promise((resolve,reject)=>{const fr=new FileReader();fr.onload=()=>resolve(fr.result);fr.onerror=reject;fr.readAsDataURL(blob)});img.setAttribute('src',data)}catch(e){}
+}
+async function previewToJpegBlob(node,quality=.96){
+  if(!node)throw new Error('Preview belum tersedia.');
+  await Promise.all([...node.querySelectorAll('img')].map(im=>im.complete?Promise.resolve():new Promise(r=>{im.onload=r;im.onerror=r;setTimeout(r,2500)})));
+  const rect=node.getBoundingClientRect(),width=Math.max(280,Math.ceil(rect.width||node.offsetWidth||520));
+  const clone=node.cloneNode(true);inlineComputed(node,clone);
+  clone.style.setProperty('box-sizing','border-box','important');clone.style.setProperty('width',width+'px','important');clone.style.setProperty('max-width','none','important');clone.style.setProperty('margin','0','important');clone.style.setProperty('transform','none','important');
+  await Promise.all([...clone.querySelectorAll('img')].map(imageDataUrl));
+  const wrapper=document.createElement('div');wrapper.setAttribute('xmlns','http://www.w3.org/1999/xhtml');wrapper.style.cssText=`width:${width}px;margin:0;padding:0;background:#edf3fb;`;
+  wrapper.appendChild(clone);
+  const measured=Math.max(clone.scrollHeight,clone.offsetHeight,Math.ceil(rect.height||0),500);
+  const height=Math.min(12000,measured+2);
+  const markup=new XMLSerializer().serializeToString(wrapper);
+  const svg=`<svg xmlns="http://www.w3.org/2000/svg" xmlns:xhtml="http://www.w3.org/1999/xhtml" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}"><foreignObject x="0" y="0" width="${width}" height="${height}">${markup}</foreignObject></svg>`;
+  const url=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml;charset=utf-8'}));
+  try{
+    const img=new Image();img.decoding='sync';img.src=url;
+    await new Promise((resolve,reject)=>{img.onload=resolve;img.onerror=()=>reject(new Error('Browser tidak dapat render preview ke imej.'))});
+    const scale=Math.min(3,Math.max(2,Math.floor(3600/width))),canvas=document.createElement('canvas');canvas.width=width*scale;canvas.height=height*scale;
+    const ctx=canvas.getContext('2d');if(!ctx)throw new Error('Canvas tidak disokong.');ctx.fillStyle='#edf3fb';ctx.fillRect(0,0,canvas.width,canvas.height);ctx.drawImage(img,0,0,canvas.width,canvas.height);
+    const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/jpeg',quality));if(!blob)throw new Error('JPEG gagal dijana.');return blob;
+  }finally{URL.revokeObjectURL(url)}
+}
+async function deliverJpeg(blob,filename,title){
+  const file=new File([blob],filename,{type:'image/jpeg'});
+  try{if(navigator.canShare?.({files:[file]})&&navigator.share){await navigator.share({files:[file],title});return}}catch(e){if(e?.name==='AbortError')return}
+  const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=filename;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);
+}
+// Keep the exact same invoice preview DOM for export; no second canvas layout/template.
+window.exportJpegs=async function(record){
+  const pages=[...($('invoicePreviewContent')?.querySelectorAll('.np-print-page')||[])];
+  if(!pages.length)throw new Error('Preview invoice belum tersedia.');
+  for(let i=0;i<pages.length;i++){
+    const blob=await previewToJpegBlob(pages[i]);
+    const base=(record?.invoiceNo||record?.receiptNo||'NP_INVOICE').replace(/[^a-z0-9_-]/gi,'_');
+    await deliverJpeg(blob,`${base}${pages.length>1?'_PAGE_'+(i+1):''}.jpg`,'NP Invoice');
+    if(pages.length>1)await wait(350);
+  }
+};
+// Payment receipt image is also a capture of the actual receipt preview.
+window.exportReceiptJPEG=async function(record,node,filename){
+  try{const target=node||$('receiptPreview')?.querySelector('#buyerReceipt')||$('collectionInlinePreview')?.querySelector('#buyerReceipt');if(!target)throw new Error('Preview payment receipt belum tersedia.');const blob=await previewToJpegBlob(target);await deliverJpeg(blob,filename||'NP_PAYMENT_RECEIPT.jpg','NP Payment Receipt')}
+  catch(e){alert('Gagal export imej: '+(e?.message||e)+' . Cuba SAVE AS PDF jika browser menyekat export imej.')}
+};
+// A single, clear discount breakdown on buyer-facing payment receipts.
+window.receiptMarkup=function(r){
+ const items=Array.isArray(r.items)?r.items:[],paid=Math.round((Number(r.amount??r.paid)||0)*100)/100;
+ const baseOf=it=>Math.round((Number(it.price)||0)*Math.max(1,Number(it.qty)||1)*100)/100;
+ const discountOf=it=>{const base=baseOf(it),v=Math.max(0,Number(it.discountValue)||0);if(!it.discountOn||!v)return 0;return Math.min(base,Math.round((it.discountType==='amount'?v:base*v/100)*100)/100)};
+ const subtotal=Math.round(items.reduce((a,it)=>a+baseOf(it),0)*100)/100,discount=Math.round(items.reduce((a,it)=>a+discountOf(it),0)*100)/100;
+ const total=Math.round((Number(r.original??r.total)||Math.max(0,subtotal-discount))*100)/100,balance=Math.max(0,Math.round((total-paid)*100)/100);
+ const status=paid>=total&&total>0?'FULLY PAID':paid<=0?'UNPAID':'PARTIALLY PAID',cls=status==='UNPAID'?'unpaid':status==='FULLY PAID'?'paid':'partial';
+ const logo=document.querySelector('.header-logo')||document.querySelector('header img, .brand img, #brandLogo'),logoSrc=logo?.currentSrc||logo?.src||'';
+ const method=typeof paymentMethodDocumentLabel==='function'?paymentMethodDocumentLabel(r.method):String(r.method||'');
+ return `<div id="buyerReceipt" style="box-sizing:border-box;background:#fff;color:#172033;width:100%;max-width:520px;margin:0 auto;padding:24px;border:2px solid #d7e2f0;border-radius:20px;font-family:Arial,sans-serif;overflow:hidden"><div style="display:flex;align-items:center;justify-content:space-between;gap:14px;border-bottom:3px solid #1478f8;padding-bottom:14px"><div style="font-size:24px;font-weight:900;line-height:1.1">${esc(r.documentType||'PAYMENT RECEIPT')}</div><div style="width:52%;text-align:right;flex:0 1 52%">${logoSrc?`<img src="${logoSrc}" alt="N.P TOYS & HOBBY" style="display:block;width:100%;height:auto;max-height:78px;object-fit:contain;object-position:right center">`:'<b>N.P TOYS & HOBBY</b>'}</div></div><div style="display:flex;justify-content:space-between;gap:12px;margin:18px 0"><div><small>DOCUMENT NO.</small><br><b>${esc(r.receiptNo||r.invoiceNo||'')}</b></div><div style="text-align:right"><small>DATE</small><br><b>${esc(typeof dateFmt==='function'?dateFmt(r.date):r.date||'')}</b></div></div><div style="background:#f0f4fa;padding:12px;border-radius:10px;margin-bottom:16px"><small>CUSTOMER</small><br><b style="font-size:19px">${esc(r.customer||r.client||'')}</b><br><small>${esc(r.type||'')}</small></div><b>ITEM DETAILS</b>${items.map((it,i)=>{const qty=Math.max(1,Number(it.qty)||1),unit=Number(it.price)||0,base=baseOf(it),disc=discountOf(it),net=Math.max(0,Math.round((base-disc)*100)/100),label=it.discountType==='amount'?'RM'+Number(it.discountValue||0).toFixed(2):Number(it.discountValue||0)+'%';return `<div style="padding:12px 0;border-bottom:1px solid #dce5f0"><div style="display:flex;justify-content:space-between;gap:10px"><b style="flex:1">${i+1}. ${esc(it.name||'')}</b><b style="white-space:nowrap">${money(net)}</b></div><small style="display:block;color:#64748b;margin-top:4px">QTY ${qty} × ${money(unit)} = ${money(base)}</small>${disc>0?`<div style="display:flex;justify-content:space-between;gap:10px;color:#b42336;font-size:13px;margin-top:4px"><span>DISCOUNT (${esc(label)})</span><b>-${money(disc)}</b></div>`:''}</div>`}).join('')}<div style="margin-top:14px"><div style="display:flex;justify-content:space-between;padding:7px 0"><span>SUBTOTAL</span><b>${money(subtotal)}</b></div>${discount>0?`<div style="display:flex;justify-content:space-between;padding:7px 0;color:#b42336"><span>TOTAL DISCOUNT</span><b>-${money(discount)}</b></div>`:''}<div style="display:flex;justify-content:space-between;padding:9px 0;border-top:2px solid #173f78;font-size:18px"><b>TOTAL AFTER DISCOUNT</b><b>${money(total)}</b></div><div style="display:flex;justify-content:space-between;padding:7px 0"><span>AMOUNT RECEIVED</span><b style="color:#16834a">${money(paid)}</b></div>${balance>0?`<div style="background:#fff0c7;color:#895700;border-radius:10px;padding:12px;margin:8px 0"><small><b>BALANCE TO SETTLE</b></small><div style="font-size:23px;font-weight:900">${money(balance)}</div></div>`:''}<div style="display:flex;justify-content:space-between;gap:10px;padding:8px 0"><b>PAYMENT METHOD</b><b style="text-align:right">${esc(method)}</b></div></div><div class="receipt-status ${cls}" style="margin-top:12px;padding:16px;border-radius:12px;text-align:center;background:${cls==='paid'?'#dcfce7':cls==='unpaid'?'#ffe1e4':'#fff0c7'};color:${cls==='paid'?'#17643a':cls==='unpaid'?'#a51f2c':'#895700'}"><div style="font-size:21px;font-weight:900">${status}</div>${balance>0?`<b>${money(balance)} OUTSTANDING</b>`:''}</div>${r.remark?`<p style="color:#64748b">REMARK: ${esc(r.remark)}</p>`:''}<div style="text-align:center;border-top:1px solid #dce5f0;margin-top:18px;padding-top:14px"><b>THANK YOU FOR YOUR SUPPORT!</b><br><small>N.P TOYS & HOBBY</small><br><small style="color:#173f78;font-weight:700">Penting Ada Hasil Bah!</small></div></div>`;
+};
+// Wire the final image button handlers after all older release layers have run.
+if($('receiptImage'))$('receiptImage').onclick=()=>window.exportReceiptJPEG(typeof lastReceipt!=='undefined'?lastReceipt:window.lastReceipt,$('receiptPreview')?.querySelector('#buyerReceipt'),'NP_PAYMENT_RECEIPT.jpg');
+if($('invoiceJpegV547'))$('invoiceJpegV547').onclick=()=>window.exportJpegs(window.__npLastInvoiceRecord||null).catch(e=>alert('JPEG export gagal: '+e.message));
+})();
+</script>
+
+</body></html>`);w.document.close();}
  async function canvasPage(record,items,page,total){const W=1600,H=2200,pad=110,canvas=document.createElement('canvas'),ctx=canvas.getContext('2d');canvas.width=W;canvas.height=H;ctx.fillStyle='#edf3fb';ctx.fillRect(0,0,W,H);ctx.fillStyle='#fff';roundRect(ctx,45,45,W-90,H-90,34,'#fff');let y=150;const logo=document.querySelector('.header-logo');if(logo?.complete&&logo.naturalWidth){const maxW=650,maxH=145,scale=Math.min(maxW/logo.naturalWidth,maxH/logo.naturalHeight);ctx.drawImage(logo,W-pad-logo.naturalWidth*scale,y,logo.naturalWidth*scale,logo.naturalHeight*scale)}ctx.fillStyle='#17345d';ctx.textAlign='left';ctx.font='bold 58px Arial';ctx.fillText(record.documentType||'INVOICE',pad,y+78);y+=205;ctx.strokeStyle='#1676e8';ctx.lineWidth=7;ctx.beginPath();ctx.moveTo(pad,y);ctx.lineTo(W-pad,y);ctx.stroke();y+=75;ctx.fillStyle='#64748b';ctx.font='26px Arial';ctx.fillText('DOCUMENT NO.',pad,y);ctx.textAlign='right';ctx.fillText('DATE',W-pad,y);y+=48;ctx.fillStyle='#17263d';ctx.font='bold 34px Arial';ctx.textAlign='left';ctx.fillText(record.invoiceNo||record.receiptNo||'',pad,y);ctx.textAlign='right';ctx.fillText(record.date||'',W-pad,y);ctx.textAlign='left';y+=90;roundRect(ctx,pad,y,W-2*pad,145,22,'#f0f4fa');ctx.fillStyle='#64748b';ctx.font='24px Arial';ctx.fillText('BILL TO',pad+30,y+48);ctx.fillStyle='#17263d';ctx.font='bold 42px Arial';ctx.fillText(String(record.client||''),pad+30,y+105);if(record.due){ctx.textAlign='right';ctx.font='24px Arial';ctx.fillStyle='#64748b';ctx.fillText('DUE '+record.due,W-pad-30,y+105);ctx.textAlign='left'}y+=220;ctx.fillStyle='#17263d';ctx.font='bold 32px Arial';ctx.fillText('ITEM DETAILS',pad,y);y+=40;const cols={item:pad+18,qty:W-690,price:W-500,discount:W-300,amount:W-pad-18};ctx.fillStyle='#eaf1fb';ctx.fillRect(pad,y,W-2*pad,65);ctx.fillStyle='#17345d';ctx.font='bold 22px Arial';ctx.textAlign='left';ctx.fillText('ITEM',cols.item,y+42);ctx.textAlign='right';ctx.fillText('QTY',cols.qty,y+42);ctx.fillText('UNIT PRICE',cols.price,y+42);ctx.fillText('DISCOUNT',cols.discount,y+42);ctx.fillText('AMOUNT',cols.amount,y+42);y+=88;for(const it of items){const qty=Math.max(1,Number(it.qty)||1),unit=Number(it.originalPrice??it.price)||0,base=Number(it.comboPrice?unit:unit*qty),amt=Number(it.price)||0,disc=Math.max(0,base-amt),label=disc>0?(it.discountType==='amount'?'RM'+disc.toFixed(2):(Number(it.discountValue)||0)+'%'):'—';ctx.textAlign='left';ctx.fillStyle='#17263d';ctx.font='25px Arial';let words=String(it.name||'').split(/\s+/),line='',lines=[];for(const word of words){const t=line?line+' '+word:word;if(ctx.measureText(t).width>500&&line){lines.push(line);line=word}else line=t}if(line)lines.push(line);lines.forEach((t,j)=>ctx.fillText(t,cols.item,y+j*34));ctx.textAlign='right';ctx.font='24px Arial';ctx.fillText(String(qty),cols.qty,y);ctx.fillText(money(unit),cols.price,y);ctx.fillStyle=disc>0?'#b42336':'#64748b';ctx.fillText(disc>0?'-'+money(disc):'—',cols.discount,y);ctx.fillStyle='#17263d';ctx.font='bold 25px Arial';ctx.fillText(money(amt),cols.amount,y);if(disc>0){ctx.textAlign='right';ctx.font='18px Arial';ctx.fillStyle='#64748b';ctx.fillText(label,cols.discount,y+27)}y+=Math.max(76,lines.length*36+22);ctx.strokeStyle='#e2e8f0';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(pad,y-12);ctx.lineTo(W-pad,y-12);ctx.stroke()}if(page===total){y+=36;const rows=[['SUBTOTAL (BEFORE DISCOUNT)',record.subtotal??record.total],['ITEM DISCOUNT',-Number(record.discount||0)],['TOTAL AFTER DISCOUNT',record.total],['AMOUNT RECEIVED',record.paid]];for(const [k,v] of rows){if(k==='ITEM DISCOUNT'&&!v)continue;ctx.textAlign='left';ctx.fillStyle=k==='ITEM DISCOUNT'?'#b42336':'#17263d';ctx.font=k==='TOTAL AFTER DISCOUNT'?'bold 34px Arial':'27px Arial';ctx.fillText(k,pad+430,y);ctx.textAlign='right';ctx.font='bold 29px Arial';ctx.fillText((v<0?'-':'')+money(Math.abs(v)),W-pad-18,y);y+=62}const bal=Math.max(0,Number(record.total||0)-Number(record.paid||0)),status=Number(record.paid||0)>=Number(record.total||0)&&Number(record.total||0)>0?'FULLY PAID':Number(record.paid||0)<=0?'UNPAID':'PARTIALLY PAID';roundRect(ctx,pad,y+15,W-2*pad,115,20,status==='FULLY PAID'?'#dcfce7':status==='UNPAID'?'#ffe1e4':'#fff0c7');ctx.fillStyle=status==='FULLY PAID'?'#17643a':status==='UNPAID'?'#a51f2c':'#895700';ctx.textAlign='center';ctx.font='bold 36px Arial';ctx.fillText(status+(status==='FULLY PAID'?'':' · BALANCE '+money(bal)),W/2,y+88);y+=185;ctx.textAlign='left';ctx.fillStyle='#17263d';ctx.font='26px Arial';ctx.fillText('PAYMENT METHOD: '+paymentMethodDocumentLabel(record.method),pad,y);if(record.remark){y+=48;ctx.fillText('REMARK: '+record.remark,pad,y)}}ctx.textAlign='center';ctx.fillStyle='#17345d';ctx.font='bold 30px Arial';ctx.fillText('THANK YOU FOR YOUR SUPPORT!',W/2,H-145);ctx.font='24px Arial';ctx.fillText('N.P TOYS & HOBBY · Penting Ada Hasil Bah!',W/2,H-100);return canvas;}
  function roundRect(ctx,x,y,w,h,r,color){ctx.fillStyle=color;ctx.beginPath();ctx.roundRect(x,y,w,h,r);ctx.fill();}
  async function exportJpegs(record){const chunks=makeDocPages(record);for(let i=0;i<chunks.length;i++){const c=await canvasPage(record,chunks[i],i+1,chunks.length);const blob=await new Promise(resolve=>c.toBlob(resolve,'image/jpeg',.95));if(!blob)throw new Error('JPEG generation failed');const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=`${record.invoiceNo||'NP_INVOICE'}${chunks.length>1?'_PAGE_'+(i+1):''}.jpg`;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);}}
@@ -1603,7 +1923,7 @@ window.fillCustomers=function(){
 </script>
 
 <script id="np-sales-tracker-v560-final">
-/* NP SALES TRACKER V5.6.1 — invoice item UI and math */
+/* NP SALES TRACKER V5.6.2 — invoice item UI and math */
 (()=>{'use strict';
 const $=id=>document.getElementById(id),r2=n=>Math.round((Number(n)||0)*100)/100,money=n=>'RM'+r2(n).toFixed(2),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const draft=()=>window.__npV558State?.getInvoiceLineDraft?.()||window.invoiceLineDraft;
@@ -1623,4 +1943,84 @@ const css=document.createElement('style');css.id='v560-invoice-item-ui';css.text
 })();
 
 </script>
+
+<script id="np-v562-preview-matched-export">
+(()=>{'use strict';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=n=>'RM'+(Math.round((Number(n)||0)*100)/100).toFixed(2);
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+function inlineComputed(source,clone){
+  if(source.nodeType!==1||clone.nodeType!==1)return;
+  const cs=getComputedStyle(source),parts=[];
+  for(let i=0;i<cs.length;i++){const k=cs[i],v=cs.getPropertyValue(k);if(v)parts.push(k+':'+v+' !important');}
+  clone.setAttribute('style',parts.join(';')+';');
+  if(source.tagName==='IMG'){clone.setAttribute('src',source.currentSrc||source.src||'');clone.removeAttribute('srcset');clone.removeAttribute('loading');}
+  const a=source.children,b=clone.children;for(let i=0;i<Math.min(a.length,b.length);i++)inlineComputed(a[i],b[i]);
+}
+async function imageDataUrl(img){
+  const src=img.getAttribute('src');if(!src||src.startsWith('data:'))return;
+  try{const response=await fetch(src,{mode:'cors',credentials:'same-origin'});if(!response.ok)return;const blob=await response.blob();const data=await new Promise((resolve,reject)=>{const fr=new FileReader();fr.onload=()=>resolve(fr.result);fr.onerror=reject;fr.readAsDataURL(blob)});img.setAttribute('src',data)}catch(e){}
+}
+async function previewToJpegBlob(node,quality=.96){
+  if(!node)throw new Error('Preview belum tersedia.');
+  await Promise.all([...node.querySelectorAll('img')].map(im=>im.complete?Promise.resolve():new Promise(r=>{im.onload=r;im.onerror=r;setTimeout(r,2500)})));
+  const rect=node.getBoundingClientRect(),width=Math.max(280,Math.ceil(rect.width||node.offsetWidth||520));
+  const clone=node.cloneNode(true);inlineComputed(node,clone);
+  clone.style.setProperty('box-sizing','border-box','important');clone.style.setProperty('width',width+'px','important');clone.style.setProperty('max-width','none','important');clone.style.setProperty('margin','0','important');clone.style.setProperty('transform','none','important');
+  await Promise.all([...clone.querySelectorAll('img')].map(imageDataUrl));
+  const wrapper=document.createElement('div');wrapper.setAttribute('xmlns','http://www.w3.org/1999/xhtml');wrapper.style.cssText=`width:${width}px;margin:0;padding:0;background:#edf3fb;`;
+  wrapper.appendChild(clone);
+  const measured=Math.max(clone.scrollHeight,clone.offsetHeight,Math.ceil(rect.height||0),500);
+  const height=Math.min(12000,measured+2);
+  const markup=new XMLSerializer().serializeToString(wrapper);
+  const svg=`<svg xmlns="http://www.w3.org/2000/svg" xmlns:xhtml="http://www.w3.org/1999/xhtml" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}"><foreignObject x="0" y="0" width="${width}" height="${height}">${markup}</foreignObject></svg>`;
+  const url=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml;charset=utf-8'}));
+  try{
+    const img=new Image();img.decoding='sync';img.src=url;
+    await new Promise((resolve,reject)=>{img.onload=resolve;img.onerror=()=>reject(new Error('Browser tidak dapat render preview ke imej.'))});
+    const scale=Math.min(3,Math.max(2,Math.floor(3600/width))),canvas=document.createElement('canvas');canvas.width=width*scale;canvas.height=height*scale;
+    const ctx=canvas.getContext('2d');if(!ctx)throw new Error('Canvas tidak disokong.');ctx.fillStyle='#edf3fb';ctx.fillRect(0,0,canvas.width,canvas.height);ctx.drawImage(img,0,0,canvas.width,canvas.height);
+    const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/jpeg',quality));if(!blob)throw new Error('JPEG gagal dijana.');return blob;
+  }finally{URL.revokeObjectURL(url)}
+}
+async function deliverJpeg(blob,filename,title){
+  const file=new File([blob],filename,{type:'image/jpeg'});
+  try{if(navigator.canShare?.({files:[file]})&&navigator.share){await navigator.share({files:[file],title});return}}catch(e){if(e?.name==='AbortError')return}
+  const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=filename;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);
+}
+// Keep the exact same invoice preview DOM for export; no second canvas layout/template.
+window.exportJpegs=async function(record){
+  const pages=[...($('invoicePreviewContent')?.querySelectorAll('.np-print-page')||[])];
+  if(!pages.length)throw new Error('Preview invoice belum tersedia.');
+  for(let i=0;i<pages.length;i++){
+    const blob=await previewToJpegBlob(pages[i]);
+    const base=(record?.invoiceNo||record?.receiptNo||'NP_INVOICE').replace(/[^a-z0-9_-]/gi,'_');
+    await deliverJpeg(blob,`${base}${pages.length>1?'_PAGE_'+(i+1):''}.jpg`,'NP Invoice');
+    if(pages.length>1)await wait(350);
+  }
+};
+// Payment receipt image is also a capture of the actual receipt preview.
+window.exportReceiptJPEG=async function(record,node,filename){
+  try{const target=node||$('receiptPreview')?.querySelector('#buyerReceipt')||$('collectionInlinePreview')?.querySelector('#buyerReceipt');if(!target)throw new Error('Preview payment receipt belum tersedia.');const blob=await previewToJpegBlob(target);await deliverJpeg(blob,filename||'NP_PAYMENT_RECEIPT.jpg','NP Payment Receipt')}
+  catch(e){alert('Gagal export imej: '+(e?.message||e)+' . Cuba SAVE AS PDF jika browser menyekat export imej.')}
+};
+// A single, clear discount breakdown on buyer-facing payment receipts.
+window.receiptMarkup=function(r){
+ const items=Array.isArray(r.items)?r.items:[],paid=Math.round((Number(r.amount??r.paid)||0)*100)/100;
+ const baseOf=it=>Math.round((Number(it.price)||0)*Math.max(1,Number(it.qty)||1)*100)/100;
+ const discountOf=it=>{const base=baseOf(it),v=Math.max(0,Number(it.discountValue)||0);if(!it.discountOn||!v)return 0;return Math.min(base,Math.round((it.discountType==='amount'?v:base*v/100)*100)/100)};
+ const subtotal=Math.round(items.reduce((a,it)=>a+baseOf(it),0)*100)/100,discount=Math.round(items.reduce((a,it)=>a+discountOf(it),0)*100)/100;
+ const total=Math.round((Number(r.original??r.total)||Math.max(0,subtotal-discount))*100)/100,balance=Math.max(0,Math.round((total-paid)*100)/100);
+ const status=paid>=total&&total>0?'FULLY PAID':paid<=0?'UNPAID':'PARTIALLY PAID',cls=status==='UNPAID'?'unpaid':status==='FULLY PAID'?'paid':'partial';
+ const logo=document.querySelector('.header-logo')||document.querySelector('header img, .brand img, #brandLogo'),logoSrc=logo?.currentSrc||logo?.src||'';
+ const method=typeof paymentMethodDocumentLabel==='function'?paymentMethodDocumentLabel(r.method):String(r.method||'');
+ return `<div id="buyerReceipt" style="box-sizing:border-box;background:#fff;color:#172033;width:100%;max-width:520px;margin:0 auto;padding:24px;border:2px solid #d7e2f0;border-radius:20px;font-family:Arial,sans-serif;overflow:hidden"><div style="display:flex;align-items:center;justify-content:space-between;gap:14px;border-bottom:3px solid #1478f8;padding-bottom:14px"><div style="font-size:24px;font-weight:900;line-height:1.1">${esc(r.documentType||'PAYMENT RECEIPT')}</div><div style="width:52%;text-align:right;flex:0 1 52%">${logoSrc?`<img src="${logoSrc}" alt="N.P TOYS & HOBBY" style="display:block;width:100%;height:auto;max-height:78px;object-fit:contain;object-position:right center">`:'<b>N.P TOYS & HOBBY</b>'}</div></div><div style="display:flex;justify-content:space-between;gap:12px;margin:18px 0"><div><small>DOCUMENT NO.</small><br><b>${esc(r.receiptNo||r.invoiceNo||'')}</b></div><div style="text-align:right"><small>DATE</small><br><b>${esc(typeof dateFmt==='function'?dateFmt(r.date):r.date||'')}</b></div></div><div style="background:#f0f4fa;padding:12px;border-radius:10px;margin-bottom:16px"><small>CUSTOMER</small><br><b style="font-size:19px">${esc(r.customer||r.client||'')}</b><br><small>${esc(r.type||'')}</small></div><b>ITEM DETAILS</b>${items.map((it,i)=>{const qty=Math.max(1,Number(it.qty)||1),unit=Number(it.price)||0,base=baseOf(it),disc=discountOf(it),net=Math.max(0,Math.round((base-disc)*100)/100),label=it.discountType==='amount'?'RM'+Number(it.discountValue||0).toFixed(2):Number(it.discountValue||0)+'%';return `<div style="padding:12px 0;border-bottom:1px solid #dce5f0"><div style="display:flex;justify-content:space-between;gap:10px"><b style="flex:1">${i+1}. ${esc(it.name||'')}</b><b style="white-space:nowrap">${money(net)}</b></div><small style="display:block;color:#64748b;margin-top:4px">QTY ${qty} × ${money(unit)} = ${money(base)}</small>${disc>0?`<div style="display:flex;justify-content:space-between;gap:10px;color:#b42336;font-size:13px;margin-top:4px"><span>DISCOUNT (${esc(label)})</span><b>-${money(disc)}</b></div>`:''}</div>`}).join('')}<div style="margin-top:14px"><div style="display:flex;justify-content:space-between;padding:7px 0"><span>SUBTOTAL</span><b>${money(subtotal)}</b></div>${discount>0?`<div style="display:flex;justify-content:space-between;padding:7px 0;color:#b42336"><span>TOTAL DISCOUNT</span><b>-${money(discount)}</b></div>`:''}<div style="display:flex;justify-content:space-between;padding:9px 0;border-top:2px solid #173f78;font-size:18px"><b>TOTAL AFTER DISCOUNT</b><b>${money(total)}</b></div><div style="display:flex;justify-content:space-between;padding:7px 0"><span>AMOUNT RECEIVED</span><b style="color:#16834a">${money(paid)}</b></div>${balance>0?`<div style="background:#fff0c7;color:#895700;border-radius:10px;padding:12px;margin:8px 0"><small><b>BALANCE TO SETTLE</b></small><div style="font-size:23px;font-weight:900">${money(balance)}</div></div>`:''}<div style="display:flex;justify-content:space-between;gap:10px;padding:8px 0"><b>PAYMENT METHOD</b><b style="text-align:right">${esc(method)}</b></div></div><div class="receipt-status ${cls}" style="margin-top:12px;padding:16px;border-radius:12px;text-align:center;background:${cls==='paid'?'#dcfce7':cls==='unpaid'?'#ffe1e4':'#fff0c7'};color:${cls==='paid'?'#17643a':cls==='unpaid'?'#a51f2c':'#895700'}"><div style="font-size:21px;font-weight:900">${status}</div>${balance>0?`<b>${money(balance)} OUTSTANDING</b>`:''}</div>${r.remark?`<p style="color:#64748b">REMARK: ${esc(r.remark)}</p>`:''}<div style="text-align:center;border-top:1px solid #dce5f0;margin-top:18px;padding-top:14px"><b>THANK YOU FOR YOUR SUPPORT!</b><br><small>N.P TOYS & HOBBY</small><br><small style="color:#173f78;font-weight:700">Penting Ada Hasil Bah!</small></div></div>`;
+};
+// Wire the final image button handlers after all older release layers have run.
+if($('receiptImage'))$('receiptImage').onclick=()=>window.exportReceiptJPEG(typeof lastReceipt!=='undefined'?lastReceipt:window.lastReceipt,$('receiptPreview')?.querySelector('#buyerReceipt'),'NP_PAYMENT_RECEIPT.jpg');
+if($('invoiceJpegV547'))$('invoiceJpegV547').onclick=()=>window.exportJpegs(window.__npLastInvoiceRecord||null).catch(e=>alert('JPEG export gagal: '+e.message));
+})();
+</script>
+
 </body></html>

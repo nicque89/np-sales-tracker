@@ -1736,7 +1736,19 @@ window.fillCustomers=function(){
      if(!type){alert('Sila pilih DEAL TYPE.');return}
      if(!name||rawPrice===''||!Number.isFinite(Number(rawPrice))||Number(rawPrice)<0){alert('Masukkan nama item dan harga yang sah.');return}
      const mode=$('invoiceNewItemEtaMode')?.value||'MONTH YEAR';
-     const eta=api.invoiceEta();
+     // Read ETA directly from the visible form. Do not call the out-of-scope
+     // invoiceEta bridge (which caused: Can't find variable: invoiceEta).
+     const monthLabel=value=>{if(!value)return '';const d=new Date(value+'-01T12:00:00');return Number.isNaN(d.getTime())?'':d.toLocaleDateString('en-GB',{month:'short',year:'numeric'}).toUpperCase()};
+     let eta='—';
+     if(mode==='MONTH RANGE'){
+       const from=$('invoiceEtaFrom')?.value||'',to=$('invoiceEtaTo')?.value||'';
+       if(from&&to){const a=monthLabel(from),b=monthLabel(to),aa=a.split(' '),bb=b.split(' ');eta=aa[1]===bb[1]?aa[0]+'-'+bb[0]+' '+aa[1]:a+'-'+b;}
+     }else if(mode==='MONTH YEAR'){
+       eta=monthLabel($('invoiceEtaSingle')?.value||'')||'—';
+     }else if(mode==='date'){
+       const date=$('invoiceNewItemEtaDate')?.value||'';eta=date||'—';
+     }
+     if($('invoiceEtaDelay')?.checked)eta+=' / DELAY';
      const saved=api.getInvoiceItems()||[];
      const editRaw=button.dataset.editIndex;
      const editing=editRaw!==undefined&&editRaw!=='';

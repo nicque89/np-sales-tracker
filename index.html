@@ -631,7 +631,7 @@ body.dark-mode .collection-suggestions{background:#1b2736!important;color:#edf3f
 <main>
 <section id="home" class="page on">
   <div id="homeQuickOverview" class="home-quick-overview">
-  <div class="home-today-sales"><i class="sales-firework" aria-hidden="true"></i><span>TODAY SALES<small id="homeTodayDate"></small></span><strong id="homeTodaySales">RM0.00</strong></div>
+  <div class="home-today-sales"><i class="sales-firework" aria-hidden="true"></i><span>TODAY SALES<small id="homeTodayDate"></small></span><strong id="homeTodaySales">RM0.00</strong><small id="homeTodayPaymentBreakdown" class="home-today-payment-breakdown" aria-live="polite"></small></div>
   <div class="home-active-event"><div class="home-event-copy"><span>ACTIVE EVENT OF THE DAY</span><strong id="homeActiveEventName">NO ACTIVE EVENT</strong><small id="homeActiveEventVenue"></small></div><div id="homeEventBadge" class="home-event-badge"><strong>—</strong><span></span><small></small></div></div>
 </div>
 <div class="home-welcome"><p>MENU NAVIGATION</p><button type="button" id="themeToggle" class="theme-toggle" aria-label="Toggle light and dark mode">☾ DARK MODE</button></div>
@@ -685,32 +685,33 @@ function load(){try{let d=JSON.parse(localStorage.getItem(DBKEY)||'null');if(d){
 function persist(){localStorage.setItem(DBKEY,JSON.stringify({version:5.35,schemaVersion:5.35,brands,events,methods,customers,sales,collections:cols,active,dates,venues,archivedVenues,remarkOptions,ttfl}));localStorage.setItem('np_invoice_records_v1',JSON.stringify(invoices));localStorage.setItem('np_invoice_items_v1',JSON.stringify(invoiceItems));if(typeof renderHomeQuickOverview==='function')renderHomeQuickOverview()}
 
 function renderHomeQuickOverview(){
- const amount=sales.filter(s=>s.date===today()).reduce((sum,s)=>sum+totalSale(s),0);
+ const d=today();
+ const todaySales=sales.filter(s=>String(s.date||'').slice(0,10)===d&&String(s.status||'SETTLED').toUpperCase()!=='FAILED');
+ const todayCollections=cols.filter(c=>String(c.date||'').slice(0,10)===d&&!['UNPAID','FAILED'].includes(String(c.status||'').toUpperCase()));
+ const amount=todaySales.reduce((sum,s)=>sum+totalSale(s),0)+todayCollections.reduce((sum,c)=>sum+Math.max(0,Number(c.original)||((c.items||[]).reduce((a,it)=>a+collectionItemAmount(it),0))),0);
+ const paymentTotals={cash:0,duitnow:0,other:0};
+ const addPayment=(method,value)=>{const n=Math.max(0,Number(value)||0);if(!n)return;const m=String(method||'').trim().toLowerCase();if(m==='cash')paymentTotals.cash+=n;else if(m==='duitnow qr'||m==='duitnow')paymentTotals.duitnow+=n;else paymentTotals.other+=n;};
+ todaySales.forEach(s=>{if(String(s.status||'SETTLED').toUpperCase()==='SETTLED')addPayment(s.method,totalSale(s));});
+ cols.forEach(c=>{
+   const history=Array.isArray(c.paymentHistory)?c.paymentHistory:[];
+   const historySum=history.reduce((a,p)=>a+Math.max(0,Number(p.amount)||0),0);
+   if(String(c.date||'').slice(0,10)===d&&!['UNPAID','FAILED'].includes(String(c.status||'').toUpperCase()))addPayment(c.method,Math.max(0,(Number(c.amount)||0)-historySum));
+   history.forEach(p=>{const pd=String(p.date||p.createdAt||'').slice(0,10);if(pd===d)addPayment(p.method,p.amount);});
+ });
+ const breakdown=[];
+ if(paymentTotals.cash>0)breakdown.push('CASH: '+fmt(paymentTotals.cash));
+ if(paymentTotals.duitnow>0)breakdown.push('DUITNOW QR: '+fmt(paymentTotals.duitnow));
+ if(paymentTotals.other>0)breakdown.push('OTHER PAYMENT: '+fmt(paymentTotals.other));
+ const paymentLine=$('homeTodayPaymentBreakdown');if(paymentLine){paymentLine.textContent=breakdown.join(' • ');paymentLine.style.display=breakdown.length?'block':'none';}
  const salesBox=$('homeTodaySales'),salesWrap=document.querySelector('.home-today-sales');
  const dateLabel=$('homeTodayDate');if(dateLabel)dateLabel.textContent=new Date().toLocaleDateString('en-GB',{day:'2-digit',month:'long',year:'numeric'}).toUpperCase();
  if(salesBox&&salesWrap){salesBox.textContent=fmt(amount);salesWrap.classList.remove('low','mid','high');salesWrap.classList.add(amount<=500?'low':amount<1000?'mid':'high');}
- const name=$('homeActiveEventName'),venue=$('homeActiveEventVenue'),badge=$('homeEventBadge');
- if(!name||!venue||!badge)return;
- const d=today(),now=nowTime();let activeEvent=null,activeDay=0,oneDay=false;
- for(const ev of events){
-   const data=dates[ev]||{},periods=Array.isArray(data.periods)&&data.periods.length?data.periods:[{start:data.start,end:data.end}];
-   for(const p of periods){
-     if(!p.start||!p.end||d<p.start||d>p.end)continue;
-     let day=1,cur=new Date(p.start+'T12:00:00'),end=new Date(d+'T12:00:00');
-     while(cur<end){day++;cur.setDate(cur.getDate()+1);}
-     activeEvent={name:ev,venue:data.venue||'',date:d};activeDay=day;oneDay=p.start===p.end;break;
-   }
-   if(activeEvent)break;
- }
- if(activeEvent){
-   name.textContent=activeEvent.name;venue.textContent=activeEvent.venue;
-   badge.innerHTML=`<strong>${oneDay?'ONE DAY EVENT':'DAY '+activeDay}</strong><span>${dateFmt(d)}</span><small>${d.slice(0,4)}</small>`;
-   return;
- }
- const weekday=new Date(d+'T00:00:00').getDay(),override=ttfl.overrides?.[d];
- const ttflOpen=(weekday===5?ttfl.friday:weekday===6?ttfl.saturday:false)&&override!=='CLOSED'&&now>='19:30'&&now<='23:30';
- if(ttflOpen){name.textContent=ttfl.name||'TTFL';venue.textContent='TTFL Weekly Gathering';badge.innerHTML=`<strong>TTFL</strong><span>${dateFmt(d)}</span><small>${d.slice(0,4)}</small>`;}
- else{name.textContent='NO ACTIVE EVENT';venue.textContent='';badge.innerHTML='<strong>—</strong><span></span><small></small>';}
+ const name=$('homeActiveEventName'),venue=$('homeActiveEventVenue'),badge=$('homeEventBadge');if(!name||!venue||!badge)return;
+ const now=nowTime();let activeEvent=null,activeDay=0,oneDay=false;
+ for(const ev of events){const data=dates[ev]||{},periods=Array.isArray(data.periods)&&data.periods.length?data.periods:[{start:data.start,end:data.end}];for(const p of periods){if(!p.start||!p.end||d<p.start||d>p.end)continue;let day=1,cur=new Date(p.start+'T12:00:00'),end=new Date(d+'T12:00:00');while(cur<end){day++;cur.setDate(cur.getDate()+1);}activeEvent={name:ev,venue:data.venue||'',date:d};activeDay=day;oneDay=p.start===p.end;break;}if(activeEvent)break;}
+ if(activeEvent){name.textContent=activeEvent.name;venue.textContent=activeEvent.venue;badge.innerHTML=`<strong>${oneDay?'ONE DAY EVENT':'DAY '+activeDay}</strong><span>${dateFmt(d)}</span><small>${d.slice(0,4)}</small>`;return;}
+ const weekday=new Date(d+'T00:00:00').getDay(),override=ttfl.overrides?.[d],ttflOpen=(weekday===5?ttfl.friday:weekday===6?ttfl.saturday:false)&&override!=='CLOSED'&&now>='19:30'&&now<='23:30';
+ if(ttflOpen){name.textContent=ttfl.name||'TTFL';venue.textContent='TTFL Weekly Gathering';badge.innerHTML=`<strong>TTFL</strong><span>${dateFmt(d)}</span><small>${d.slice(0,4)}</small>`;}else{name.textContent='NO ACTIVE EVENT';venue.textContent='';badge.innerHTML='<strong>—</strong><span></span><small></small>';}
 }
 
 function go(id){if(id==='home')renderHomeQuickOverview();document.querySelectorAll('.page').forEach(p=>p.classList.toggle('on',p.id===id));document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.page===id));if(id==='dash')dashboard();if(id==='history')renderHistory();if(id==='settings')renderSettings();if(id==='analytics')renderAnalytics();if(id==='ttfl')renderTTFL();if(id==='invoice')renderInvoices();window.scrollTo(0,0)};window.go=go;document.querySelectorAll('#nav button').forEach(b=>b.onclick=()=>go(b.dataset.page));
@@ -1169,6 +1170,8 @@ try {
 <style id="v543-complete">
 /* V5.4.3 completion layer */
 #homeTodaySales{font-size:clamp(4rem,13vw,7rem)!important;text-align:center;flex:1}
+.home-today-payment-breakdown{display:block;width:100%;max-width:100%;font-size:clamp(.52rem,1.8vw,.72rem);font-weight:750;line-height:1.35;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:.005em;opacity:.88;min-height:0}
+.home-today-payment-breakdown:empty{display:none}
 .home-today-sales{justify-content:center!important;text-align:center!important;gap:8px;flex-direction:column}
 .home-today-sales>span{font-size:.95rem!important;text-align:center}
 .home-active-event{background:#102b50!important;color:#e6c76b!important}

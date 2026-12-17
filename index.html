@@ -1,4 +1,4 @@
-<!doctype html><html lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="app-version" content="5.7.8"><meta name="theme-color" content="#071a36"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="NP SALES V5.9.2"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" href="favicon-32.png"><title>NP SALES TRACKER V5.9.2</title>
+<!doctype html><html lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="app-version" content="5.7.8"><meta name="theme-color" content="#071a36"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="NP SALES V5.9.2"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" href="favicon-32.png"><title>NP SALES TRACKER V5.9.3</title>
 <style>
 :root{--navy:#071a36;--blue:#1478f8;--red:#e5394b;--bg:#f2f5fa;--line:#dce4ef;--ink:#17263d;--muted:#68778d;--green:#13834a}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px -apple-system,BlinkMacSystemFont,Arial,sans-serif}header{background:#fff;border-bottom:1px solid var(--line);padding:8px 12px;text-align:center;position:sticky;top:0;z-index:5}.header-logo{width:min(62vw,170px);height:55px;object-fit:contain;display:block;margin:auto}.app-title{font-weight:900;font-size:12px;letter-spacing:.8px;color:var(--navy)}nav{display:flex;gap:6px;overflow:auto;background:white;padding:8px;position:sticky;top:78px;z-index:4;border-bottom:1px solid var(--line)}nav button,.btn,.chip{border:0;border-radius:9px;padding:10px 12px;background:#edf2f9;color:#30445f;font-weight:800;white-space:nowrap;cursor:pointer}nav button{font-size:12px}nav .on,.primary{background:var(--blue);color:#fff}.page{display:none;max-width:980px;margin:auto;padding:12px}.page.on{display:block}.card,.item{background:white;border:1px solid var(--line);border-radius:13px;padding:14px;margin-bottom:12px}.item{margin:8px 0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.metric{background:#f5f8fc;padding:12px;border-radius:10px;min-width:0}.metric b{display:block;font-size:19px;margin-top:5px;overflow-wrap:anywhere}h2{font-size:19px;margin:5px 0 13px}h3{font-size:15px;margin:0 0 10px}label{display:block;font-size:12px;font-weight:800;margin:10px 0 5px}input,select,textarea{width:100%;padding:10px;border:1px solid #cbd6e4;border-radius:9px;background:white;color:var(--ink);font:inherit;min-width:0}input[type=checkbox],input[type=radio]{width:auto}button:disabled{opacity:.45;cursor:not-allowed}.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}.line{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid #edf1f6;align-items:center}.line strong{white-space:nowrap;font-variant-numeric:tabular-nums}.muted,small{font-size:12px;color:var(--muted)}.chips,.paygrid,.radios{display:flex;gap:6px;flex-wrap:wrap}.chip{font-size:11px;padding:7px 9px}.chip.sel,.pay.sel{outline:2px solid var(--blue);background:#eaf4ff}.pay{border:1px solid var(--line);background:#fff;border-radius:9px;padding:9px 8px;font-size:11px;font-weight:800;display:flex;align-items:center;gap:7px;cursor:pointer}.pay-logo{display:inline-flex;min-width:38px;height:30px;padding:0 5px;align-items:center;justify-content:center;border-radius:7px;background:#edf2f9;color:#17365f;font-size:9px;font-weight:900;flex:0 0 38px}.pay-logo img{max-width:100%;max-height:100%;object-fit:contain}.primary,.secondary,.danger{border:0;border-radius:9px;padding:11px 13px;font-weight:900;cursor:pointer}.secondary{background:#eaf1fb;color:#164c91}.danger{background:#fff0f1;color:#b42336}.primary{background:var(--blue);color:white}.full{width:100%}.total{text-align:right;font-size:21px;font-weight:900;padding:12px 0}.mutedbox{background:#f5f8fc;border-radius:10px;padding:11px}.hidden{display:none!important}.tabs{display:flex;gap:6px;overflow:auto;margin-bottom:10px}.tabs button{border:0;border-radius:8px;padding:9px 11px;background:#e8eef7;font-weight:800;white-space:nowrap}.tabs button.on{background:var(--navy);color:white}.pill{display:inline-block;border-radius:20px;background:#eaf1fb;padding:4px 8px;font-size:10px;font-weight:800}.success{color:var(--green)}.warn{color:#a35c00}.setting-row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--line)}.setting-row span{overflow-wrap:anywhere}.setting-actions{display:flex;gap:4px}.setting-actions button{padding:7px;font-size:10px}.setting-row{min-width:0}.setting-row>span{min-width:0;flex:1}.setting-actions{flex-shrink:0}.summary-item{border:1px solid var(--line);border-radius:10px;padding:10px;margin:8px 0}.bar{height:8px;background:#e8eef7;border-radius:8px;overflow:hidden}.bar i{display:block;height:100%;background:var(--blue)}table{width:100%;border-collapse:collapse;font-size:12px}td,th{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top}.scroll{overflow:auto}.brandmark{width:100%;max-height:84px;object-fit:contain}.pricebox{background:#f5f8fc;padding:9px;border-radius:9px}.pricebox .smalllabel{font-size:10px;font-weight:900;letter-spacing:.4px}.pricechoice{display:flex;gap:5px;margin-top:5px}.pricechoice button{flex:1;padding:7px 5px;border:1px solid #cbd6e4;background:white;border-radius:7px;font-size:10px;font-weight:900}.pricechoice button.on{background:#eaf4ff;border-color:var(--blue);color:#1459a8}@media(max-width:560px){html,body{width:100%;max-width:100%;overflow-x:hidden}nav{top:75px;max-width:100vw}.page{width:100%;max-width:100%;min-width:0;padding:9px;overflow-x:hidden}.card{padding:11px;min-width:0}.grid,.grid3,.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:7px}.two>*{min-width:0}.setting-row{flex-wrap:wrap;min-width:0}.setting-row>span{flex:1 1 100%;min-width:0}.setting-actions{margin-left:auto}.header-logo{height:48px;width:min(92vw,390px)}input,select,textarea{min-width:0;max-width:100%}.paygrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.pay{min-width:0;white-space:normal}.brandmark{max-width:100%}}@media(max-width:380px){.two{grid-template-columns:1fr}.setting-actions{width:100%}.setting-actions button{flex:1}}
 input#ttflVenue{text-transform:uppercase} .setting-row{overflow-wrap:anywhere} @media(max-width:560px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}#eventSettings .setting-row{align-items:flex-start}#eventSettings .setting-row>span{flex-basis:100%}#eventSettings .setting-actions{margin-left:auto}} @media(max-width:360px){.two{grid-template-columns:1fr}} 
@@ -519,8 +519,68 @@ body.dark-mode .invoice-record-card.status-paid .invoice-record-status,
 .invoice-record-card.status-paid .invoice-record-status{background:#0F4426!important;color:#FFD700!important}
 </style>
 
-</head><body>
-<header><img class="header-logo" src="header-logo.png" alt="N.P TOYS & HOBBY"><div class="app-title">NP SALES TRACKER V5.9.2</div></header>
+
+<style id="np-v593-collection-invoice-ui">
+/* V5.9.3 invoice records: compact cards, no thumbnail, status fills the entire card. */
+.invoice-record-card{font-weight:800!important}
+.invoice-record-card *{font-weight:700}
+.invoice-record-card.status-partial{background:#FFF176!important;border:2px solid #E6C94C!important;color:#654321!important}
+.invoice-record-card.status-partial .muted,
+.invoice-record-card.status-partial small,
+.invoice-record-card.status-partial .inv-record-item-meta{color:#654321!important}
+.invoice-record-card.status-partial .invoice-record-status{background:#FFE45C!important;color:#8B0000!important;border-color:#E6C94C!important}
+.invoice-record-card.status-unpaid{background:#FCE4E7!important;border:2px solid #D98B95!important;color:#654321!important}
+.invoice-record-card.status-unpaid .invoice-record-status{background:#F8D2D8!important;color:#8B0000!important;border-color:#D98B95!important}
+.invoice-record-card.status-paid{font-weight:800!important}
+.invoice-record-card .inv-record-items{gap:3px!important;margin:7px 0!important}
+.invoice-record-card .inv-record-item{padding:5px 0!important;gap:5px!important}
+.invoice-record-card .inv-record-item-info{flex:1 1 auto;min-width:0}
+.invoice-record-card .inv-record-item-title{font-size:14px!important;line-height:1.25!important;font-weight:850!important}
+.invoice-record-card .inv-record-item-price{font-size:14px!important;font-weight:900!important}
+.invoice-record-card .inv-record-summary-row{padding:3px 0!important;font-size:12px!important}
+.invoice-record-card .invoice-actions{margin-top:8px!important;gap:6px!important}
+.invoice-record-card .invoice-actions button{flex:1 1 0;min-width:0;padding:8px 5px!important}
+.inv-record-thumb{display:none!important}
+/* Payment Collection navigation and separated sub-columns. */
+.collection-subnav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:12px 0}
+.collection-subnav button{min-width:0;padding:11px 5px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);font-size:11px;font-weight:900;line-height:1.2}
+.collection-subnav button.active{background:#173f78;color:#fff;border-color:#173f78}
+.collection-subpage[hidden]{display:none!important}
+.collection-summary-row{padding:13px!important;margin:9px 0!important;border:1px solid var(--line);border-radius:13px;background:var(--surface)}
+.collection-summary-row .summary-actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}
+.collection-summary-row .summary-actions button{flex:1 1 30%;min-width:0;padding:9px 6px;font-size:11px}
+.collection-archive-empty{padding:12px;color:var(--muted)}
+.collection-edit-banner{padding:10px 12px;margin:8px 0 12px;border-radius:10px;background:#fff0c7;color:#704d00;font-weight:900}
+@media(max-width:560px){
+ .invoice-record-card{padding:11px!important;border-radius:17px!important;margin:8px 0!important}
+ .invoice-record-card .inv-record-item-title{font-size:13px!important}
+ .invoice-record-card .inv-record-summary-row{font-size:11px!important}
+ .invoice-record-card .invoice-actions button{font-size:10px!important}
+ .collection-subnav button{font-size:10px;padding:10px 3px}
+}
+/* Responsive invoice preview table: fixed proportional columns, wrapping instead of overlap. */
+#buyerReceipt{max-width:100%!important;overflow:hidden!important}
+#buyerReceipt table{width:100%!important;max-width:100%!important;table-layout:fixed!important;border-collapse:collapse!important}
+#buyerReceipt table th,#buyerReceipt table td{box-sizing:border-box!important;white-space:normal!important;overflow-wrap:anywhere!important;word-break:normal!important;vertical-align:top!important;padding:7px 3px!important;font-size:clamp(9px,2.6vw,13px)!important;line-height:1.25!important}
+#buyerReceipt table th:nth-child(1),#buyerReceipt table td:nth-child(1){width:34%!important;text-align:left!important}
+#buyerReceipt table th:nth-child(2),#buyerReceipt table td:nth-child(2){width:8%!important;text-align:center!important}
+#buyerReceipt table th:nth-child(3),#buyerReceipt table td:nth-child(3){width:17%!important;text-align:right!important}
+#buyerReceipt table th:nth-child(4),#buyerReceipt table td:nth-child(4){width:18%!important;text-align:right!important}
+#buyerReceipt table th:nth-child(5),#buyerReceipt table td:nth-child(5){width:23%!important;text-align:right!important}
+#buyerReceipt table th{font-size:clamp(8px,2.25vw,11px)!important;letter-spacing:-.02em!important}
+@media(max-width:420px){
+ #buyerReceipt{padding:13px!important;border-radius:14px!important}
+ #buyerReceipt table th,#buyerReceipt table td{padding:6px 2px!important;font-size:9px!important}
+ #buyerReceipt table th:nth-child(1){width:32%!important}
+ #buyerReceipt table th:nth-child(2){width:8%!important}
+ #buyerReceipt table th:nth-child(3){width:18%!important}
+ #buyerReceipt table th:nth-child(4){width:19%!important}
+ #buyerReceipt table th:nth-child(5){width:23%!important}
+}
+</style>
+
+<style id="np-v593-collection-form-layout">.collection-subpage[data-collection-page="form"]>.card{position:relative;padding-top:58px}</style></head><body>
+<header><img class="header-logo" src="header-logo.png" alt="N.P TOYS & HOBBY"><div class="app-title">NP SALES TRACKER V5.9.3</div></header>
 <div id="saleSuccessOverlay" class="sale-success-overlay hidden" role="status" aria-live="assertive" aria-label="Sales report successfully recorded"><div class="success-note"><div class="note-lines"></div><div class="note-done">DONE</div><div class="success-pen" aria-hidden="true">✎</div><div class="success-tick">✓</div></div><div class="success-message">Sales Report Successfully Recorded</div></div>
 <nav id="nav">
 <button class="on" data-page="dash"><span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="5" rx="2"/><rect x="13" y="10" width="8" height="11" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/></svg></span><span>Dashboard</span></button><button data-page="invoice"><span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h9l4 4v16H6z"/><path d="M15 2v5h5M9 12h7M9 16h7"/></svg></span><span>Invoice</span></button>
@@ -855,9 +915,7 @@ function renderInvoiceRows(){
  const itemThumb=it=>{
   const src=it.imageUrl||it.image||it.thumbnail||it.photo||brandLogo(it.brand);
   const fallback=String(it.brand||it.name||'I').trim().slice(0,2).toUpperCase()||'I';
-  return src
-   ? `<div class="inv-record-thumb"><img src="${escAttr(src)}" alt="" onerror="this.parentElement.innerHTML='<span>${escAttr(fallback)}</span>'"></div>`
-   : `<div class="inv-record-thumb"><span>${escAttr(fallback)}</span></div>`;
+  return ''; // V5.9.3: thumbnails removed to keep invoice records compact.
  };
  const itemDetails=it=>{
   const qty=it.comboPrice?1:Math.max(1,Number(it.qty)||1);
@@ -2244,7 +2302,7 @@ const css=document.createElement('style');css.id='v560-invoice-item-ui';css.text
 })();
 </script>
 <script id="np-v592-original-item-lock">
-/* NP SALES TRACKER V5.9.2 — immutable original invoice items during EDIT */
+/* NP SALES TRACKER V5.9.3 — immutable original invoice items during EDIT */
 (()=>{
  'use strict';
  const bridge=()=>window.__npV558State;
@@ -2337,6 +2395,194 @@ const css=document.createElement('style');css.id='v560-invoice-item-ui';css.text
   .np-v592-original-locked [data-inv-del]{display:none!important}
  `;
  document.head.appendChild(style);
+})();
+</script>
+<script id="np-v593-collection-workflow">
+/* NP SALES TRACKER V5.9.3 — Payment Collection sub-columns and safe edit/update */
+(()=>{
+ 'use strict';
+ const $=id=>document.getElementById(id);
+ const escHtml=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ let activeCollectionTab='summary';
+ const formCard=$('collect')?.querySelector(':scope > .card');
+ const summaryCard=$('collectionSummary')?.closest('.card');
+ if(!$('collect')||!formCard||!summaryCard)return;
+ const nav=document.createElement('div');nav.className='collection-subnav';nav.innerHTML=
+  '<button type="button" data-collection-tab="form">ADD / EDIT FORM</button>'+
+  '<button type="button" data-collection-tab="summary">COLLECTION SUMMARY</button>'+
+  '<button type="button" data-collection-tab="archive">ARCHIVED COLLECTION</button>';
+ const pages=document.createElement('div');pages.id='collectionSubpages';
+ const formPage=document.createElement('div');formPage.className='collection-subpage';formPage.dataset.collectionPage='form';
+ const summaryPage=document.createElement('div');summaryPage.className='collection-subpage';summaryPage.dataset.collectionPage='summary';
+ const archivePage=document.createElement('div');archivePage.className='collection-subpage';archivePage.dataset.collectionPage='archive';
+ archivePage.innerHTML='<div class="card"><h3>ARCHIVED COLLECTION</h3><div id="collectionArchiveOnlyRows"></div></div>';
+ formCard.parentNode.insertBefore(nav,formCard);
+ formPage.appendChild(formCard);summaryPage.appendChild(summaryCard);
+ pages.append(formPage,summaryPage,archivePage);nav.after(pages);
+ const title=summaryCard.querySelector('h3');if(title)title.textContent='COLLECTION SUMMARY';
+ function showTab(tab){
+  activeCollectionTab=tab;
+  pages.querySelectorAll('[data-collection-page]').forEach(p=>p.hidden=p.dataset.collectionPage!==tab);
+  nav.querySelectorAll('button').forEach(b=>b.classList.toggle('active',b.dataset.collectionTab===tab));
+  if(tab==='summary')collectionSummaryRender();
+  if(tab==='archive')renderArchiveRows();
+  if(tab==='form')formCard.scrollIntoView({block:'start',behavior:'smooth'});
+ }
+ nav.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>showTab(b.dataset.collectionTab)));
+ window.NP_COLLECTION_SHOW_TAB=showTab;
+ function statusOf(r){
+  const total=Math.max(0,Number(r.original)||0),paid=Math.max(0,Number(r.amount)||0);
+  return total>0&&paid>=total?'FULLY PAID':paid<=0?'UNPAID':'PARTIALLY PAID';
+ }
+ function recordCard(r,archived){
+  const total=Math.max(0,Number(r.original)||0),paid=Math.max(0,Number(r.amount)||0),bal=Math.max(0,total-paid),st=statusOf(r);
+  const no=r.receiptNo||((st==='FULLY PAID'?'NP-PR-':'NP-INV-')+String(r.id).slice(-6));
+  const items=Array.isArray(r.items)?r.items:[];
+  return `<div class="collection-summary-row ${st==='UNPAID'?'unpaid':st==='FULLY PAID'?'paid':'partial'}">
+   <div class="line"><b>${escHtml(no)}</b><b>${escHtml(r.customer||'')}</b></div>
+   <small>${typeof dateFmt==='function'?dateFmt(r.date):escHtml(r.date||'')} · ${escHtml(r.type||'')}</small>
+   <div class="collection-record-items">${items.map(it=>`<div class="line"><span>${escHtml(it.name||'Item')}${Number(it.qty)>1?' × '+Number(it.qty):''}</span><b>${fmt((Number(it.price)||0)*(Number(it.qty)||1))}</b></div>`).join('')}</div>
+   <div class="line"><span>Total</span><b>${fmt(total)}</b></div>
+   <div class="line"><span>Received</span><b>${fmt(paid)}</b></div>
+   ${bal>0?`<div class="line"><span>Balance</span><b>${fmt(bal)}</b></div>`:''}
+   <div class="line"><b>${st}</b></div>
+   <div class="summary-actions">
+    <button type="button" class="secondary" data-v593-view="${escHtml(r.id)}">VIEW RECEIPT</button>
+    ${archived?`<button type="button" class="secondary" data-v593-restore="${escHtml(r.id)}">RESTORE</button>`:`<button type="button" class="secondary" data-v593-edit="${escHtml(r.id)}">EDIT</button>`}
+    <button type="button" class="danger" data-v593-remove="${escHtml(r.id)}" data-archived="${archived?'1':'0'}">REMOVE</button>
+   </div></div>`;
+ }
+ function attachRowActions(root){
+  root.querySelectorAll('[data-v593-view]').forEach(b=>b.onclick=()=>viewSavedCollection(b.dataset.v593View));
+  root.querySelectorAll('[data-v593-edit]').forEach(b=>b.onclick=()=>editRecord(b.dataset.v593Edit));
+  root.querySelectorAll('[data-v593-restore]').forEach(b=>b.onclick=()=>{
+   const i=collectionArchive.findIndex(x=>String(x.id)===b.dataset.v593Restore);
+   if(i>=0){cols.push(collectionArchive.splice(i,1)[0]);saveCollectionArchive();persist();collectionSummaryRender();renderArchiveRows()}
+  });
+  root.querySelectorAll('[data-v593-remove]').forEach(b=>b.onclick=()=>{
+   if(!confirm('Remove collection record?'))return;
+   if(b.dataset.archived==='1')collectionArchive=collectionArchive.filter(x=>String(x.id)!==b.dataset.v593Remove);
+   else cols=cols.filter(x=>String(x.id)!==b.dataset.v593Remove);
+   saveCollectionArchive();persist();collectionSummaryRender();renderArchiveRows();
+  });
+ }
+ function editRecord(id){
+  const r=cols.find(x=>String(x.id)===String(id));if(!r)return;
+  editCollectionIndex=cols.indexOf(r);
+  fillCustomers();
+  $('ccustomer').value=r.customer||'';
+  $('ctype').value=r.type||'';
+  const sourceRaw=String(r.source||'FACE TO FACE/ COD');
+  const sourceParts=sourceRaw.split(' · ');
+  const source=sourceParts.shift();
+  if($('collectionSource'))$('collectionSource').value=[...$('collectionSource').options].some(o=>o.value===source)?source:'FACE TO FACE/ COD';
+  if($('collectionEventSelect')){
+   $('collectionEventSelect').classList.toggle('hidden',source!=='POP UP BOOTH');
+   if(source==='POP UP BOOTH'){
+    const ev=sourceParts.join(' · ');
+    $('collectionEventSelect').innerHTML='<option value="">Select Event</option>'+events.map(e=>`<option>${escHtml(e)}</option>`).join('');
+    $('collectionEventSelect').value=ev;
+   }
+  }
+  $('collectionDate').value=r.date||today();
+  $('collectionBackdate').checked=!!(r.date&&r.date!==today());
+  $('collectionBackdateDate').value=$('collectionBackdate').checked?(r.date||''):'';
+  $('collectionBackdateDate').classList.toggle('hidden',!$('collectionBackdate').checked);
+  if($('collectionTime'))$('collectionTime').value=r.time||'';
+  collectionLineItems=(Array.isArray(r.items)&&r.items.length?r.items:[{name:r.ref||'',price:Number(r.original)||0,qty:1}]).map(x=>({
+   ...x,name:x.name||'',price:Number(x.price)||0,qty:Math.max(1,Number(x.qty)||1),
+   itemId:x.itemId??null,discountOn:!!x.discountOn,discountType:x.discountType||'amount',discountValue:Number(x.discountValue)||0
+  }));
+  $('amount').value=Number(r.amount||0).toFixed(2);
+  $('collectionRemark').value=r.remark||'';
+  collectionMethod=r.method||methods[0];
+  const choose=v=>{collectionMethod=v;renderPay('collectionPayments',collectionMethod,choose)};
+  renderPay('collectionPayments',collectionMethod,choose);
+  collectionItemsRender();collectionCalc();
+  $('collectionPreviewPanel').classList.add('hidden');
+  if($('collectionInlinePreview'))$('collectionInlinePreview').innerHTML='';
+  pendingCollection=null;
+  let banner=$('collectionEditBanner');
+  if(!banner){banner=document.createElement('div');banner.id='collectionEditBanner';banner.className='collection-edit-banner';$('collectionReset').before(banner)}
+  banner.textContent='EDITING EXISTING COLLECTION · '+(r.receiptNo||'RECORD');
+  $('previewCollection').textContent='PREVIEW UPDATE COLLECTION';
+  showTab('form');window.scrollTo(0,0);
+ }
+ window.NP_COLLECTION_EDIT=editRecord;
+ function clearEditMode(){
+  editCollectionIndex=null;
+  $('collectionEditBanner')?.remove();
+  if($('previewCollection'))$('previewCollection').textContent='PREVIEW PAYMENT RECEIPT (JPEG)';
+ }
+ const originalReset=$('collectionReset')?.onclick;
+ if($('collectionReset'))$('collectionReset').onclick=function(){
+  const before=editCollectionIndex;
+  if(typeof originalReset==='function')originalReset.call(this);
+  if(editCollectionIndex===null){clearEditMode();showTab('form')}
+ };
+ function collectionSummaryRender(){
+  archiveMaturedCollections?.();
+  const host=$('collectionSummary');if(!host)return;
+  host.innerHTML='<div class="collection-summary-tools"><input id="collectionSummarySearch" placeholder="Search receipt no. / customer"><select id="collectionSummaryFilter"><option value="all">ALL</option><option value="UNPAID">UNPAID</option><option value="PARTIALLY PAID">PARTIALLY PAID</option><option value="FULLY PAID">FULLY PAID</option></select></div><div id="collectionActiveRows"></div>';
+  const draw=()=>{
+   const q=$('collectionSummarySearch').value.toLowerCase(),filter=$('collectionSummaryFilter').value;
+   const list=cols.filter(r=>(filter==='all'||statusOf(r)===filter)&&(!q||[r.receiptNo,r.customer,r.type,...(r.items||[]).map(x=>x.name)].some(v=>String(v||'').toLowerCase().includes(q)))).sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));
+   $('collectionActiveRows').innerHTML=list.map(r=>recordCard(r,false)).join('')||'<p class="muted">Tiada collection aktif.</p>';
+   attachRowActions(host);
+  };
+  $('collectionSummarySearch').oninput=draw;$('collectionSummaryFilter').onchange=draw;draw();
+ }
+ function renderArchiveRows(){
+  const host=$('collectionArchiveOnlyRows');if(!host)return;
+  host.innerHTML=collectionArchive.slice().sort((a,b)=>String(b.date||'').localeCompare(String(a.date||''))).map(r=>recordCard(r,true)).join('')||'<div class="collection-archive-empty">Tiada archived collection.</div>';
+  attachRowActions(host);
+ }
+ // Keep the existing lexical renderer updated for all callers in the app.
+ window.collectionSummaryRender=collectionSummaryRender;
+ collectionSummaryRender();
+ renderArchiveRows();
+ // Edit preview retains original record identity and receipt number.
+ const preview=$('previewCollection');
+ if(preview){
+  const oldPreview=preview.onclick;
+  preview.onclick=function(){
+   const editing=editCollectionIndex!==null&&editCollectionIndex!==undefined;
+   const old=editing?cols[editCollectionIndex]:null;
+   if(typeof oldPreview==='function')oldPreview.call(this);
+   if(editing&&old&&pendingCollection){
+    pendingCollection.id=old.id;
+    pendingCollection.receiptNo=old.receiptNo||pendingCollection.receiptNo;
+    pendingCollection.documentType=old.documentType||pendingCollection.documentType;
+    pendingCollection.createdAt=old.createdAt||pendingCollection.createdAt;
+    pendingCollection.previous=old.previous||0;
+    $('collectionInlinePreview').innerHTML=receiptMarkup(pendingCollection);
+    $('confirmSaveCollection').textContent='CONFIRM & UPDATE COLLECTION';
+   }else if($('confirmSaveCollection'))$('confirmSaveCollection').textContent='CONFIRM & SAVE COLLECTION';
+  };
+ }
+ const confirm=$('confirmSaveCollection');
+ if(confirm)confirm.onclick=function(){
+  if(!pendingCollection)return;
+  const editing=editCollectionIndex!==null&&editCollectionIndex!==undefined;
+  if(pendingCollection.status==='SETTLED')pendingCollection.fullyPaidAt=editing?(cols[editCollectionIndex]?.fullyPaidAt||Date.now()):Date.now();
+  if(editing&&cols[editCollectionIndex]){
+   const old=cols[editCollectionIndex];
+   pendingCollection.id=old.id;
+   pendingCollection.receiptNo=old.receiptNo||pendingCollection.receiptNo;
+   cols[editCollectionIndex]=pendingCollection;
+  }else{
+   cols.push(pendingCollection);
+   localStorage.setItem('np_collection_doc_seq',String(Number(localStorage.getItem('np_collection_doc_seq')||0)+1));
+  }
+  lastReceipt=pendingCollection;persist();dashboard();renderHistory();collectionSummaryRender();renderArchiveRows();renderReceipt(lastReceipt);
+  pendingCollection=null;clearEditMode();
+  alert(editing?'Collection berjaya dikemaskini.':'Payment collection berjaya disimpan.');
+  go('collectionReceipt');
+ };
+ const back=$('receiptBack');
+ if(back)back.onclick=()=>{go('collect');showTab('summary')};
+ // Keep collection page initial landing on summary; explicit ADD/EDIT FORM tab opens form.
+ showTab('summary');
 })();
 </script>
 </body></html>

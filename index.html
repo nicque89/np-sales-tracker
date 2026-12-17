@@ -605,7 +605,7 @@ body.dark-mode .collection-auto-archive{color:#86efac}
 body.dark-mode .collection-suggestions{background:#1b2736!important;color:#edf3fc!important;border-color:#40516a!important}body.dark-mode .collection-suggestions button b{color:#edf3fc!important}body.dark-mode .collection-suggestions button small{color:#a5b2c5!important}
 </style>
 </head><body>
-<header><img class="header-logo" src="header-logo.png" alt="N.P TOYS & HOBBY"><div class="app-title">NP SALES TRACKER V6.0</div></header>
+<header><img class="header-logo" src="header-logo.png" alt="N.P TOYS & HOBBY"><div class="app-title">NP SALES TRACKER V6.0.1</div></header>
 <div id="saleSuccessOverlay" class="sale-success-overlay hidden" role="status" aria-live="assertive" aria-label="Sales report successfully recorded"><div class="success-note"><div class="note-lines"></div><div class="note-done">DONE</div><div class="success-pen" aria-hidden="true">✎</div><div class="success-tick">✓</div></div><div class="success-message">Sales Report Successfully Recorded</div></div>
 <nav id="nav">
 <button class="on" data-page="dash"><span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="5" rx="2"/><rect x="13" y="10" width="8" height="11" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/></svg></span><span>Dashboard</span></button><button data-page="invoice"><span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h9l4 4v16H6z"/><path d="M15 2v5h5M9 12h7M9 16h7"/></svg></span><span>Invoice</span></button>
@@ -1720,22 +1720,56 @@ window.fillCustomers=function(){
    const addTab=e.target.closest('[data-item-panel="add"]'); if(addTab){setTimeout(()=>{setupSavedItemsForm();resetSavedItemForm()},0)}
    const edit=e.target.closest('[data-item-edit]'); if(edit){setTimeout(()=>setupSavedItemsForm(),0)}
  },true);
- // Intercept the existing save button so blank type cannot be silently defaulted and edit remains safe.
- $('invoiceAddItem')?.addEventListener('click',e=>{
-   e.preventDefault();e.stopImmediatePropagation();
-   const name=$('invoiceNewItem')?.value.trim()||'',type=$('invoiceNewItemType')?.value||'',price=Math.round((Number($('invoiceNewItemPrice')?.value)||0)*100)/100;
-   if(!type){alert('Sila pilih DEAL TYPE.');return}
-   if(!name||!Number.isFinite(price)||price<0){alert('Masukkan nama item dan harga yang sah.');return}
-   const mode=$('invoiceNewItemEtaMode')?.value||'MONTH YEAR';
-   const eta=st.invoiceEta();
-   const item={id:Date.now(),type,code:$('invoiceNewItemCode')?.value.trim()||'',brand:$('invoiceNewItemBrand')?.value||'',name,price,eta,etaMode:mode,etaDate:$('invoiceNewItemEtaDate')?.value||'',etaFrom:$('invoiceEtaFrom')?.value||'',etaTo:$('invoiceEtaTo')?.value||'',etaSingle:$('invoiceEtaSingle')?.value||'',etaDelay:!!$('invoiceEtaDelay')?.checked,remarks:[...document.querySelectorAll('#invoiceItems .remark-checks input:checked')].map(x=>x.value)};
-   const edit=$('invoiceAddItem').dataset.editIndex;
-   const preview=`[${type}] ${item.code?item.code+': ':''}${item.brand?item.brand+' ':''}${name}\nPRICE: ${money(price)}\nETA: ${eta}`;
-   if(!confirm('CONFIRM ITEM DETAILS\n\n'+preview+'\n\nOK = SAVE, Cancel = EDIT'))return;
-   const saved=st.getInvoiceItems();if(edit!==undefined){saved[Number(edit)]=item;delete $('invoiceAddItem').dataset.editIndex}else saved.push(item);st.setInvoiceItems(saved);
-   st.invoicePersist();
-   resetSavedItemForm(); st.renderInvoiceItems();
-   alert('Item berjaya disimpan.');
+ // V6.0.1 FIX: one authoritative ADD / UPDATE handler for Saved Items.
+ // Capture the click before legacy onclick handlers; preserve IDs on update.
+ document.addEventListener('click',e=>{
+   const button=e.target.closest('#invoiceAddItem');
+   if(!button)return;
+   e.preventDefault();e.stopPropagation();e.stopImmediatePropagation();
+   try{
+     const api=window.__npV558State;
+     if(!api)throw new Error('Invoice item storage bridge is unavailable.');
+     const name=$('invoiceNewItem')?.value.trim()||'';
+     const type=$('invoiceNewItemType')?.value||'';
+     const rawPrice=$('invoiceNewItemPrice')?.value;
+     const price=Math.round((Number(rawPrice)||0)*100)/100;
+     if(!type){alert('Sila pilih DEAL TYPE.');return}
+     if(!name||rawPrice===''||!Number.isFinite(Number(rawPrice))||Number(rawPrice)<0){alert('Masukkan nama item dan harga yang sah.');return}
+     const mode=$('invoiceNewItemEtaMode')?.value||'MONTH YEAR';
+     const eta=api.invoiceEta();
+     const saved=api.getInvoiceItems()||[];
+     const editRaw=button.dataset.editIndex;
+     const editing=editRaw!==undefined&&editRaw!=='';
+     const editIndex=editing?Number(editRaw):-1;
+     if(editing&&(!Number.isInteger(editIndex)||editIndex<0||editIndex>=saved.length)){
+       throw new Error('Rekod item untuk dikemas kini tidak dijumpai. Sila buka EDIT semula.');
+     }
+     const old=editing?saved[editIndex]:null;
+     const item={
+       id:old?.id??Date.now(),type,
+       code:$('invoiceNewItemCode')?.value.trim()||'',
+       brand:$('invoiceNewItemBrand')?.value||'',name,price,eta,etaMode:mode,
+       etaDate:$('invoiceNewItemEtaDate')?.value||'',
+       etaFrom:$('invoiceEtaFrom')?.value||'',etaTo:$('invoiceEtaTo')?.value||'',
+       etaSingle:$('invoiceEtaSingle')?.value||'',etaDelay:!!$('invoiceEtaDelay')?.checked,
+       remarks:[...document.querySelectorAll('#invoiceItems .remark-checks input:checked')].map(x=>x.value)
+     };
+     const preview=`[${type}] ${item.code?item.code+': ':''}${item.brand?item.brand+' ':''}${name}\nPRICE: ${money(price)}\nETA: ${eta}`;
+     if(!confirm('CONFIRM ITEM DETAILS\n\n'+preview+'\n\nOK = SAVE, Cancel = EDIT'))return;
+     if(editing)saved[editIndex]=item;else saved.push(item);
+     api.setInvoiceItems(saved);
+     api.invoicePersist();
+     resetSavedItemForm();
+     api.renderInvoiceItems();
+     // Return to the saved list after either operation.
+     $('invoiceListPanel')?.classList.remove('hidden');
+     $('invoiceAddPanel')?.classList.add('hidden');
+     document.querySelectorAll('.invoice-item-subtabs [data-item-panel]').forEach(tab=>tab.classList.toggle('on',tab.dataset.itemPanel==='list'));
+     alert(editing?'Item berjaya dikemaskini.':'Item berjaya ditambah.');
+   }catch(err){
+     console.error('V6.0.1 Saved Item ADD/UPDATE failed:',err);
+     alert('Gagal menyimpan item: '+(err?.message||'Ralat tidak diketahui'));
+   }
  },true);
 
  // D. Payment math: status always displays the outstanding balance, including UNPAID.
@@ -1755,7 +1789,7 @@ window.fillCustomers=function(){
  $('invLineItems')?.addEventListener('input',()=>setTimeout(syncInvoiceBalanceStatus,0));
 
  // E. Invoice archive: fully paid invoices enter Archived after 7 full days from paidAt.
- const st=window.__npV558State;
+ const st=new Proxy({}, {get:(_,key)=>(...args)=>{const api=window.__npV558State;if(!api||typeof api[key]!=='function')throw new Error('Invoice state belum siap: '+String(key));return api[key](...args)}});
  let invoiceArchiveView=false;
  const getInv=()=>st.getInvoices()||[];
  const paidAmount=r=>r.paid===true?totalAmount(r):Math.max(0,Number(r.paid)||0);
@@ -2423,7 +2457,7 @@ const css=document.createElement('style');css.id='v560-invoice-item-ui';css.text
 })();
 </script>
 <script id="np-v593-collection-workflow">
-/* NP SALES TRACKER V6.0 — Payment Collection sub-columns and safe edit/update */
+/* NP SALES TRACKER V6.0.1 — Payment Collection sub-columns and safe edit/update */
 (()=>{
  'use strict';
  const $=id=>document.getElementById(id);
@@ -2614,7 +2648,7 @@ const css=document.createElement('style');css.id='v560-invoice-item-ui';css.text
 })();
 </script>
 <script id="np-v6-swipe-back">
-/* NP SALES TRACKER V6.0 — iPhone edge-swipe back navigation */
+/* NP SALES TRACKER V6.0.1 — iPhone edge-swipe back navigation */
 (()=>{
  'use strict';
  const stack=[];

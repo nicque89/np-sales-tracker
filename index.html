@@ -1,4 +1,4 @@
-<!doctype html><html lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="app-version" content="6.0.3"><meta name="theme-color" content="#071a36"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="NP SALES V6.0.4"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" href="favicon-32.png"><title>NP SALES TRACKER V6.0.4</title>
+<!doctype html><html lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="app-version" content="6.0.3"><meta name="theme-color" content="#071a36"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="NP SALES V6.0.5"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" href="favicon-32.png"><title>NP SALES TRACKER V6.0.5</title>
 <style>
 :root{--navy:#071a36;--blue:#1478f8;--red:#e5394b;--bg:#f2f5fa;--line:#dce4ef;--ink:#17263d;--muted:#68778d;--green:#13834a}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px -apple-system,BlinkMacSystemFont,Arial,sans-serif}header{background:#fff;border-bottom:1px solid var(--line);padding:8px 12px;text-align:center;position:sticky;top:0;z-index:5}.header-logo{width:min(62vw,170px);height:55px;object-fit:contain;display:block;margin:auto}.app-title{font-weight:900;font-size:12px;letter-spacing:.8px;color:var(--navy)}nav{display:flex;gap:6px;overflow:auto;background:white;padding:8px;position:sticky;top:78px;z-index:4;border-bottom:1px solid var(--line)}nav button,.btn,.chip{border:0;border-radius:9px;padding:10px 12px;background:#edf2f9;color:#30445f;font-weight:800;white-space:nowrap;cursor:pointer}nav button{font-size:12px}nav .on,.primary{background:var(--blue);color:#fff}.page{display:none;max-width:980px;margin:auto;padding:12px}.page.on{display:block}.card,.item{background:white;border:1px solid var(--line);border-radius:13px;padding:14px;margin-bottom:12px}.item{margin:8px 0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.metric{background:#f5f8fc;padding:12px;border-radius:10px;min-width:0}.metric b{display:block;font-size:19px;margin-top:5px;overflow-wrap:anywhere}h2{font-size:19px;margin:5px 0 13px}h3{font-size:15px;margin:0 0 10px}label{display:block;font-size:12px;font-weight:800;margin:10px 0 5px}input,select,textarea{width:100%;padding:10px;border:1px solid #cbd6e4;border-radius:9px;background:white;color:var(--ink);font:inherit;min-width:0}input[type=checkbox],input[type=radio]{width:auto}button:disabled{opacity:.45;cursor:not-allowed}.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}.line{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid #edf1f6;align-items:center}.line strong{white-space:nowrap;font-variant-numeric:tabular-nums}.muted,small{font-size:12px;color:var(--muted)}.chips,.paygrid,.radios{display:flex;gap:6px;flex-wrap:wrap}.chip{font-size:11px;padding:7px 9px}.chip.sel,.pay.sel{outline:2px solid var(--blue);background:#eaf4ff}.pay{border:1px solid var(--line);background:#fff;border-radius:9px;padding:9px 8px;font-size:11px;font-weight:800;display:flex;align-items:center;gap:7px;cursor:pointer}.pay-logo{display:inline-flex;min-width:38px;height:30px;padding:0 5px;align-items:center;justify-content:center;border-radius:7px;background:#edf2f9;color:#17365f;font-size:9px;font-weight:900;flex:0 0 38px}.pay-logo img{max-width:100%;max-height:100%;object-fit:contain}.primary,.secondary,.danger{border:0;border-radius:9px;padding:11px 13px;font-weight:900;cursor:pointer}.secondary{background:#eaf1fb;color:#164c91}.danger{background:#fff0f1;color:#b42336}.primary{background:var(--blue);color:white}.full{width:100%}.total{text-align:right;font-size:21px;font-weight:900;padding:12px 0}.mutedbox{background:#f5f8fc;border-radius:10px;padding:11px}.hidden{display:none!important}.tabs{display:flex;gap:6px;overflow:auto;margin-bottom:10px}.tabs button{border:0;border-radius:8px;padding:9px 11px;background:#e8eef7;font-weight:800;white-space:nowrap}.tabs button.on{background:var(--navy);color:white}.pill{display:inline-block;border-radius:20px;background:#eaf1fb;padding:4px 8px;font-size:10px;font-weight:800}.success{color:var(--green)}.warn{color:#a35c00}.setting-row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--line)}.setting-row span{overflow-wrap:anywhere}.setting-actions{display:flex;gap:4px}.setting-actions button{padding:7px;font-size:10px}.setting-row{min-width:0}.setting-row>span{min-width:0;flex:1}.setting-actions{flex-shrink:0}.summary-item{border:1px solid var(--line);border-radius:10px;padding:10px;margin:8px 0}.bar{height:8px;background:#e8eef7;border-radius:8px;overflow:hidden}.bar i{display:block;height:100%;background:var(--blue)}table{width:100%;border-collapse:collapse;font-size:12px}td,th{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top}.scroll{overflow:auto}.brandmark{width:100%;max-height:84px;object-fit:contain}.pricebox{background:#f5f8fc;padding:9px;border-radius:9px}.pricebox .smalllabel{font-size:10px;font-weight:900;letter-spacing:.4px}.pricechoice{display:flex;gap:5px;margin-top:5px}.pricechoice button{flex:1;padding:7px 5px;border:1px solid #cbd6e4;background:white;border-radius:7px;font-size:10px;font-weight:900}.pricechoice button.on{background:#eaf4ff;border-color:var(--blue);color:#1459a8}@media(max-width:560px){html,body{width:100%;max-width:100%;overflow-x:hidden}nav{top:75px;max-width:100vw}.page{width:100%;max-width:100%;min-width:0;padding:9px;overflow-x:hidden}.card{padding:11px;min-width:0}.grid,.grid3,.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:7px}.two>*{min-width:0}.setting-row{flex-wrap:wrap;min-width:0}.setting-row>span{flex:1 1 100%;min-width:0}.setting-actions{margin-left:auto}.header-logo{height:48px;width:min(92vw,390px)}input,select,textarea{min-width:0;max-width:100%}.paygrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.pay{min-width:0;white-space:normal}.brandmark{max-width:100%}}@media(max-width:380px){.two{grid-template-columns:1fr}.setting-actions{width:100%}.setting-actions button{flex:1}}
 input#ttflVenue{text-transform:uppercase} .setting-row{overflow-wrap:anywhere} @media(max-width:560px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}#eventSettings .setting-row{align-items:flex-start}#eventSettings .setting-row>span{flex-basis:100%}#eventSettings .setting-actions{margin-left:auto}} @media(max-width:360px){.two{grid-template-columns:1fr}} 
@@ -581,7 +581,7 @@ body.dark-mode .invoice-record-card.status-paid .invoice-record-status,
 
 <style id="np-v593-collection-form-layout">.collection-subpage[data-collection-page="form"]>.card{position:relative;padding-top:58px}</style>
 <style id="np-v601-ui-fixes">
-/* V6.0.4 compact Payment Collection records */
+/* V6.0.5 compact Payment Collection records */
 .collection-summary-row{padding:10px 12px!important;margin:8px 0!important;border-radius:14px!important}
 .collection-summary-row>.line{margin:4px 0!important;gap:8px!important}
 .collection-summary-row>small{display:block;margin:2px 0 5px!important}
@@ -605,7 +605,7 @@ body.dark-mode .collection-auto-archive{color:#86efac}
 body.dark-mode .collection-suggestions{background:#1b2736!important;color:#edf3fc!important;border-color:#40516a!important}body.dark-mode .collection-suggestions button b{color:#edf3fc!important}body.dark-mode .collection-suggestions button small{color:#a5b2c5!important}
 </style>
 </head><body>
-<header><img class="header-logo" src="header-logo.png" alt="N.P TOYS & HOBBY"><div class="app-title">NP SALES TRACKER V6.0.4</div></header>
+<header><img class="header-logo" src="header-logo.png" alt="N.P TOYS & HOBBY"><div class="app-title">NP SALES TRACKER V6.0.5</div></header>
 <div id="saleSuccessOverlay" class="sale-success-overlay hidden" role="status" aria-live="assertive" aria-label="Sales report successfully recorded"><div class="success-note"><div class="note-lines"></div><div class="note-done">DONE</div><div class="success-pen" aria-hidden="true">✎</div><div class="success-tick">✓</div></div><div class="success-message">Sales Report Successfully Recorded</div></div>
 <nav id="nav">
 <button class="on" data-page="dash"><span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="5" rx="2"/><rect x="13" y="10" width="8" height="11" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/></svg></span><span>Dashboard</span></button><button data-page="invoice"><span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h9l4 4v16H6z"/><path d="M15 2v5h5M9 12h7M9 16h7"/></svg></span><span>Invoice</span></button>
@@ -858,7 +858,110 @@ function renderReceipt(r){$('receiptPreview').innerHTML=receiptMarkup(r)}
 $('previewCollection').onclick=()=>{const c=collectionCalc();if(!$('collectionDate').value){alert('Tarikh wajib diisi.');return}if(!c.total||collectionLineItems.some(x=>!x.name.trim())){alert('Lengkapkan nama dan harga setiap item.');return}if(c.paid>c.total){alert('Amount Received melebihi Total Price. Sila semak jumlah.');return}pendingCollection={id:Date.now(),date:$('collectionDate').value,time:'',source:$('collectionSource').value+( $('collectionSource').value==='POP UP BOOTH'&&$('collectionEventSelect').value?' · '+$('collectionEventSelect').value:''),customer:$('ccustomer').value||'WALK IN',type:$('ctype').value,items:collectionLineItems.map(x=>({...x})),original:c.total,previous:0,amount:c.paid,method:collectionMethod,status:c.status==='FULLY PAID'?'SETTLED':c.status==='UNPAID'?'UNPAID':'PARTIALLY',remark:$('collectionRemark').value||''};const paidFull=pendingCollection.amount>=pendingCollection.original&&pendingCollection.original>0;pendingCollection.receiptNo=(paidFull?'NP-PR-':'NP-INV-')+String(Number(localStorage.getItem('np_collection_doc_seq')||0)+1).padStart(5,'0');pendingCollection.documentType=paidFull?'PAYMENT RECEIPT':'INVOICE';$('collectionInlinePreview').innerHTML=receiptMarkup(pendingCollection);$('collectionPreviewPanel').classList.remove('hidden');$('collectionPreviewPanel').scrollIntoView({behavior:'smooth',block:'start'})};
 $('cancelCollectionPreview').onclick=()=>{$('collectionPreviewPanel').classList.add('hidden');pendingCollection=null};
 $('confirmSaveCollection').onclick=()=>{if(!pendingCollection)return;if(pendingCollection.status==='SETTLED')pendingCollection.fullyPaidAt=Date.now();cols.push(pendingCollection);localStorage.setItem('np_collection_doc_seq',String(Number(localStorage.getItem('np_collection_doc_seq')||0)+1));lastReceipt=pendingCollection;persist();dashboard();renderHistory();collectionSummaryRender();renderReceipt(lastReceipt);pendingCollection=null;alert('Payment collection berjaya disimpan.');go('collectionReceipt')};
-$('receiptBack').onclick=()=>go('collect');$('receiptPdf').onclick=()=>{const w=window.open('','_blank');if(!w){alert('Allow pop-ups to save PDF.');return}w.document.write('<html><head><title>Payment Receipt</title><style>body{padding:20px}@page{size:A4;margin:12mm}</style></head><body>'+receiptMarkup(lastReceipt)+'<style id="v548-invoice-rebuild">.invoice-line-v548{padding:16px!important;margin:12px 0!important;border:1px solid #d6e0ee!important;border-radius:16px!important;background:#fff!important}.invoice-line-v548 label{display:block;font-size:13px;font-weight:800;margin:8px 0 5px}.invoice-line-v548 input:not([type=checkbox]),.invoice-line-v548 select{width:100%;min-width:0;box-sizing:border-box}.invoice-line-v548 .invoice-combo-toggle,.invoice-line-v548 .invoice-line-discount>label{display:flex;align-items:center;gap:8px;background:#f0f4fa;padding:10px;border-radius:10px}.invoice-line-v548 .invoice-combo-toggle input,.invoice-line-v548 .invoice-line-discount input[type=checkbox]{width:20px;height:20px}.invoice-line-subtotal{padding-top:10px;border-top:1px solid #e2e8f0}.invoice-line-subtotal strong{color:#173f78}.invoice-payment-grid .pay-logo img{display:block!important;opacity:1!important;visibility:visible!important}.invoice-payment-grid .pay{overflow:hidden}.invoice-payment-grid .pay-logo{display:flex!important;align-items:center;justify-content:center}.invoice-payment-grid .pay-logo img{object-fit:contain!important;width:100%!important;height:100%!important}.invoice-payment-grid .pay b{font-size:10px!important;text-align:center}.invoice-preview-wrap{background:#eaf1fb!important}.np-print-page{color:#17263d!important;background:#fff!important}.invoice-item-card input{box-sizing:border-box}</style></body></html>');w.document.close();w.focus();setTimeout(()=>w.print(),400)};
+$('receiptBack').onclick=()=>go('collect');$('receiptPdf').onclick=()=>{const w=window.open('','_blank');if(!w){alert('Allow pop-ups to save PDF.');return}w.document.write('<html><head><title>Payment Receipt</title><style>body{padding:20px}@page{size:A4;margin:12mm}</style></head><body>'+receiptMarkup(lastReceipt)+'<style id="v548-invoice-rebuild">.invoice-line-v548{padding:16px!important;margin:12px 0!important;border:1px solid #d6e0ee!important;border-radius:16px!important;background:#fff!important}.invoice-line-v548 label{display:block;font-size:13px;font-weight:800;margin:8px 0 5px}.invoice-line-v548 input:not([type=checkbox]),.invoice-line-v548 select{width:100%;min-width:0;box-sizing:border-box}.invoice-line-v548 .invoice-combo-toggle,.invoice-line-v548 .invoice-line-discount>label{display:flex;align-items:center;gap:8px;background:#f0f4fa;padding:10px;border-radius:10px}.invoice-line-v548 .invoice-combo-toggle input,.invoice-line-v548 .invoice-line-discount input[type=checkbox]{width:20px;height:20px}.invoice-line-subtotal{padding-top:10px;border-top:1px solid #e2e8f0}.invoice-line-subtotal strong{color:#173f78}.invoice-payment-grid .pay-logo img{display:block!important;opacity:1!important;visibility:visible!important}.invoice-payment-grid .pay{overflow:hidden}.invoice-payment-grid .pay-logo{display:flex!important;align-items:center;justify-content:center}.invoice-payment-grid .pay-logo img{object-fit:contain!important;width:100%!important;height:100%!important}.invoice-payment-grid .pay b{font-size:10px!important;text-align:center}.invoice-preview-wrap{background:#eaf1fb!important}.np-print-page{color:#17263d!important;background:#fff!important}.invoice-item-card input{box-sizing:border-box}</style>
+<script id="np-v605-saved-item-and-collection-edit-restore">
+(()=>{
+ 'use strict';
+ const $=id=>document.getElementById(id);
+ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const state=()=>window.__npV558State;
+ const getSaved=()=>{const a=state();try{return (a&&typeof a.getInvoiceItems==='function'?a.getInvoiceItems():JSON.parse(localStorage.getItem('np_invoice_items_v1')||'[]'))||[]}catch(_){return []}};
+ const setSaved=list=>{const a=state();if(a&&typeof a.setInvoiceItems==='function')a.setInvoiceItems(list);localStorage.setItem('np_invoice_items_v1',JSON.stringify(list));};
+ const persistManual=(items,kind)=>{
+  const list=getSaved();let added=0;
+  (items||[]).forEach(it=>{
+   if(!it||!it.keepAsSavedItem||it.itemId||it.savedItemId||!String(it.name||'').trim())return;
+   const name=String(it.name).trim(),price=Math.max(0,Number(it.price)||0);
+   const duplicate=list.some(x=>String(x.name||'').trim().toLowerCase()===name.toLowerCase()&&Math.abs((Number(x.price)||0)-price)<0.001);
+   if(duplicate)return;
+   list.push({id:Date.now()+added,type:'READY STOCK',code:'',brand:'',name,price,eta:'—',etaMode:'MONTH YEAR',remarks:[],sourceForm:kind});added++;
+  });
+  if(added)setSaved(list);
+  return added;
+ };
+ // Keep checkbox per Invoice line. Selected Saved Items are not eligible for re-saving.
+ function addInvoiceSaveControls(){
+  const host=$('invLineItems');if(!host||!Array.isArray(window.invoiceLineDraft||[]))return;
+  const draft=(typeof invoiceLineDraft!=='undefined'?invoiceLineDraft:(window.invoiceLineDraft||[]));
+  host.querySelectorAll('.invoice-line-v556').forEach((card,i)=>{
+   const it=draft[i];if(!it)return;
+   let wrap=card.querySelector('[data-v605-save-wrap]');
+   if(!wrap){wrap=document.createElement('label');wrap.className='invoice-line-discount';wrap.dataset.v605SaveWrap='1';wrap.style.cssText='display:flex;align-items:center;gap:12px;margin:14px 0;padding:14px;border-radius:14px;background:rgba(48,105,170,.12);font-weight:800';wrap.innerHTML=`<input type="checkbox" data-v605-inv-save="${i}"> KEEP AS SAVED ITEM`;const total=card.querySelector('.invoice-line-subtotal');if(total)total.before(wrap);else card.appendChild(wrap);}
+   const cb=wrap.querySelector('input');cb.checked=!!it.keepAsSavedItem;cb.disabled=!!(it.savedItemId||it.itemId);
+   cb.onchange=()=>{it.keepAsSavedItem=cb.checked};
+   const name=card.querySelector('[data-inv-name]');if(name&&!name.dataset.v605Manual){name.dataset.v605Manual='1';name.addEventListener('input',()=>{if(it.savedItemId){it.savedItemId=null;it.keepAsSavedItem=false;cb.checked=false;cb.disabled=false;}})}
+  });
+ }
+ const invHost=$('invLineItems');
+ if(invHost){new MutationObserver(()=>addInvoiceSaveControls()).observe(invHost,{childList:true,subtree:true});setTimeout(addInvoiceSaveControls,0);}
+ // Wrap Invoice save: save only manually keyed lines whose checkbox was ticked, after valid invoice save.
+ const invSave=$('saveInvoice');if(invSave&&typeof invSave.onclick==='function'&&!invSave.dataset.v605Wrapped){
+  const old=invSave.onclick;invSave.onclick=function(ev){
+   const draft=(typeof invoiceLineDraft!=='undefined'&&Array.isArray(invoiceLineDraft)?invoiceLineDraft:(Array.isArray(window.invoiceLineDraft)?window.invoiceLineDraft:[])).map(x=>({...x}));
+   const valid=!!$('invClient')?.value.trim()&&!!$('invDate')?.value&&draft.length>0&&draft.every(x=>String(x.name||'').trim()&&Number(x.qty)>0&&Number(x.price)>=0);
+   const result=old.call(this,ev);
+   if(valid){const n=persistManual(draft,'INVOICE');if(n)console.info('V6.0.5 Saved Items added from Invoice:',n);}
+   return result;
+  };invSave.dataset.v605Wrapped='1';
+ }
+ // Keep checkbox per Payment Collection line, and allow only manually typed entries.
+ function addCollectionSaveControls(){
+  const host=$('collectionItems');if(!host)return;
+  const cards=host.querySelectorAll('.collection-item-card');
+  cards.forEach((card,i)=>{
+   const it=(typeof collectionLineItems!=='undefined'?collectionLineItems[i]:null);
+   // The original collectionLineItems is a top-level lexical binding; use the rendered index and state bridge fallback.
+   let wrap=card.querySelector('[data-v605-save-wrap]');
+   if(!wrap){wrap=document.createElement('label');wrap.className='collection-discount-toggle';wrap.dataset.v605SaveWrap='1';wrap.style.cssText='display:flex;align-items:center;gap:12px;margin:14px 0;padding:14px;border-radius:14px;background:rgba(48,105,170,.12);font-weight:800';wrap.innerHTML=`<input type="checkbox" data-v605-ci-save="${i}"> KEEP AS SAVED ITEM`;const total=card.querySelector('.collection-item-line-total');if(total)total.before(wrap);else card.appendChild(wrap);}
+   const cb=wrap.querySelector('input');
+   const selected=!!(it?.itemId);
+   cb.disabled=selected;cb.checked=!!it?.keepAsSavedItem;
+   cb.onchange=()=>{if(typeof collectionLineItems!=='undefined'&&collectionLineItems[i])collectionLineItems[i].keepAsSavedItem=cb.checked;};
+   const name=card.querySelector('[data-ci-name]');if(name&&!name.dataset.v605Manual){name.dataset.v605Manual='1';name.addEventListener('input',()=>{delete name.dataset.savedSelection;cb.disabled=false;});}
+  });
+ }
+ const ciHost=$('collectionItems');if(ciHost){new MutationObserver(()=>addCollectionSaveControls()).observe(ciHost,{childList:true,subtree:true});setTimeout(addCollectionSaveControls,0);}
+ // Record tick state directly into the rendered collection item model before preview is generated.
+ ciHost?.addEventListener('change',e=>{const cb=e.target.closest('[data-v605-ci-save]');if(!cb)return;const i=Number(cb.dataset.v605CiSave);if(typeof collectionLineItems!=='undefined'&&collectionLineItems[i])collectionLineItems[i].keepAsSavedItem=cb.checked;});
+ // Collection item autocomplete: mark a picked master item so it cannot be re-saved as a manual entry.
+ ciHost?.addEventListener('click',e=>{const pick=e.target.closest('[data-pick]');if(!pick)return;setTimeout(()=>{const card=pick.closest('.collection-item-card'),name=card?.querySelector('[data-ci-name]'),cb=card?.querySelector('[data-v605-ci-save]');if(name)name.dataset.savedSelection='1';if(cb){cb.checked=false;cb.disabled=true;}},0)},true);
+ // Before collection commit, persist only manually keyed and explicitly ticked items.
+ const confirm=$('confirmSaveCollection');if(confirm&&typeof confirm.onclick==='function'&&!confirm.dataset.v605Wrapped){
+  const old=confirm.onclick;confirm.onclick=function(ev){
+   const items=(typeof pendingCollection!=='undefined'&&Array.isArray(pendingCollection?.items)?pendingCollection.items:[]).map(x=>({...x}));
+   // The collection model is lexical in the app; checkbox states are also mirrored on each card.
+   $('collectionItems')?.querySelectorAll('[data-v605-ci-save]').forEach(cb=>{const i=Number(cb.dataset.v605CiSave);if(items[i])items[i].keepAsSavedItem=cb.checked;});
+   const result=old.call(this,ev);
+   if(items.length){const n=persistManual(items,'PAYMENT COLLECTION');if(n)console.info('V6.0.5 Saved Items added from Collection:',n);}
+   return result;
+  };confirm.dataset.v605Wrapped='1';
+ }
+ // Restore full customer selection on Collection EDIT even when the customer was removed from master settings.
+ const edit=window.NP_COLLECTION_EDIT;
+ if(typeof edit==='function'&&!window.__NP_V605_EDIT_RESTORE_WRAPPED){
+  window.NP_COLLECTION_EDIT=function(id){
+   const source=(typeof cols!=='undefined'&&Array.isArray(cols))?cols:(Array.isArray(window.cols)?window.cols:[]);const r=source.find(x=>String(x.id)===String(id))||null;
+   const result=edit.apply(this,arguments);
+   if(r){
+    const customer=$('ccustomer');if(customer){const value=String(r.customer||'');if(value&&!Array.from(customer.options).some(o=>o.value===value)){const opt=document.createElement('option');opt.value=value;opt.textContent=value;customer.add(opt);}customer.value=value;}
+    const type=$('ctype');if(type&&r.type&&!Array.from(type.options).some(o=>o.value===r.type)){const opt=document.createElement('option');opt.value=r.type;opt.textContent=r.type;type.add(opt);}if(type)type.value=r.type||'';
+    const source=$('collectionSource');if(source){const raw=String(r.source||'');const val=raw.split(' · ')[0];if(val&&!Array.from(source.options).some(o=>o.value===val)){const opt=document.createElement('option');opt.value=val;opt.textContent=val;source.add(opt);}if(val)source.value=val;}
+    if($('collectionDate'))$('collectionDate').value=r.date||'';
+    if($('collectionTime'))$('collectionTime').value=r.time||'';
+    if($('collectionRemark'))$('collectionRemark').value=r.remark||'';
+    if($('amount'))$('amount').value=Number(r.amount||0).toFixed(2);
+   }
+   return result;
+  };
+  window.editCollectionRecord=window.NP_COLLECTION_EDIT;
+  window.__NP_V605_EDIT_RESTORE_WRAPPED=true;
+  // The summary's delegated row action previously called a private legacy function; route the tap through the restored handler.
+  document.addEventListener('click',e=>{const b=e.target.closest('[data-v593-edit]');if(!b)return;e.preventDefault();e.stopPropagation();e.stopImmediatePropagation();window.NP_COLLECTION_EDIT(b.dataset.v593Edit);},true);
+ }
+})();
+</script>
+
+</body></html>');w.document.close();w.focus();setTimeout(()=>w.print(),400)};
 $('receiptImage').onclick=()=>{if(typeof exportReceiptJPEG==='function')exportReceiptJPEG(window.lastReceipt,$('receiptPreview').querySelector('#buyerReceipt')||$('receiptPreview').firstElementChild,'NP_PAYMENT_RECEIPT.jpg')};
 function dateFilter(s,m){return (s.date||'').startsWith(m)}function dashboard(){let m=$('dashMonth').value||monthNow(),ms=sales.filter(s=>dateFilter(s,m)),mc=cols.filter(c=>dateFilter(c,m));$('overallSales').textContent=fmt(ms.reduce((a,s)=>a+totalSale(s),0));$('overallCollection').textContent=fmt(mc.filter(c=>c.status==='SETTLED').reduce((a,c)=>a+c.amount,0));let settled=ms.filter(s=>s.status==='SETTLED'),coll=mc.filter(c=>c.status==='SETTLED').reduce((a,c)=>a+c.amount,0);$('cashInflow').textContent=fmt(settled.reduce((a,s)=>a+totalSale(s),0)+coll);$('cashHand').textContent=fmt(settled.filter(s=>s.method==='Cash').reduce((a,s)=>a+totalSale(s),0));$('directReceived').textContent=fmt(settled.filter(s=>!['Cash','Grab PayLater','SPayLater'].includes(s.method)).reduce((a,s)=>a+totalSale(s),0)+coll);$('pending').textContent=fmt([...ms.filter(s=>s.status==='FLOATING').map(totalSale),...mc.filter(c=>c.status==='FLOATING').map(c=>c.amount)].reduce((a,b)=>a+b,0));renderOverview();let pay={};ms.forEach(s=>pay[s.method]=(pay[s.method]||0)+totalSale(s));$('paymentTop').innerHTML=Object.entries(pay).sort((a,b)=>b[1]-a[1]).slice(0,5).map(([k,v])=>`<div class="line"><span>${payLogo(k)} ${esc(k)}<div class="bar"><i style="width:${v/Math.max(1,...Object.values(pay))*100}%"></i></div></span><b>${fmt(v)}</b></div>`).join('')||'Belum ada rekod.';let b={};ms.forEach(s=>(s.items||[]).forEach(i=>b[i.brand]=(b[i.brand]||0)+totalItem(i)));$('brandBreak').innerHTML=brandChartRows(b);let ev={};ms.forEach(s=>{let k=s.event||'Unassigned';ev[k]=(ev[k]||0)+totalSale(s)});$('eventTop').innerHTML=chartRows(Object.fromEntries(Object.entries(ev).sort((a,b)=>b[1]-a[1]).slice(0,5)));let car={ 'Regular Die-Cast':0,'Event Car Limited Die-Cast':0};ms.forEach(s=>(s.items||[]).forEach(i=>{if(i.brand==='HOT WHEELS')car[i.cat]=(car[i.cat]||0)+totalItem(i);else if(i.brand!=='BLOKEES')car[String(i.carType||i.type||'').toUpperCase()==='EVENT CAR'?'Event Car Limited Die-Cast':'Regular Die-Cast']+=totalItem(i)}));$('carBreak').innerHTML=chartRows(car);renderEventDaily()}
 function renderOverview(){let all=sales.slice(),d=today(),arr=[];if(overviewRange==='today')arr=all.filter(s=>s.date===d);if(overviewRange==='yesterday'){let x=new Date(d+'T00:00:00');x.setDate(x.getDate()-1);let y=localDateKey(x);arr=all.filter(s=>s.date===y)}if(overviewRange==='week'){let x=new Date(d+'T00:00:00');x.setDate(x.getDate()-6);arr=all.filter(s=>s.date>=localDateKey(x)&&s.date<=d)}if(overviewRange==='month')arr=all.filter(s=>s.date.startsWith($('dashMonth').value||monthNow()));$('ovSales').textContent=fmt(arr.reduce((a,s)=>a+totalSale(s),0));$('ovTx').textContent=arr.length}
@@ -1029,7 +1132,7 @@ $('invoiceAddItem').onclick=()=>{const name=$('invoiceNewItem').value.trim(),pri
 function saveCollectionArchive(){localStorage.setItem('np_collection_archive_v1',JSON.stringify(collectionArchive))}
 function archiveMaturedCollections(){const now=Date.now(),keep=[];cols.forEach(r=>{const paid=Number(r.amount||0)>=Number(r.original||0)&&Number(r.original||0)>0;if(paid){const paidAt=Number(r.fullyPaidAt)||now;r.fullyPaidAt=paidAt;if(now-paidAt>=7*86400000){if(!collectionArchive.some(a=>String(a.id)===String(r.id)))collectionArchive.push({...r,archivedAt:now})}else keep.push(r)}else{r.fullyPaidAt=null;keep.push(r)}});if(keep.length!==cols.length){cols=keep;persist()}saveCollectionArchive()}
 function collectionSummaryRender(){
- // V6.0.4: all navigation and refresh paths dispatch to the single authoritative renderer.
+ // V6.0.5: all navigation and refresh paths dispatch to the single authoritative renderer.
  if(typeof window.NP_COLLECTION_RENDER==='function') return window.NP_COLLECTION_RENDER();
  const host=$('collectionSummary');
  if(host) host.innerHTML='<p class="muted">Collection Summary is initializing…</p>';
@@ -1138,7 +1241,7 @@ try {
  window.renderInvoiceRows=renderInvoiceRows;
  window.fillCustomers=fillCustomers;
  window.persist=persist;
- // V6.0.4: expose collection state/actions to the later sub-column renderer.
+ // V6.0.5: expose collection state/actions to the later sub-column renderer.
  window.collectionItemsRender=collectionItemsRender;
  window.collectionCalc=collectionCalc;
  window.renderPay=renderPay;
@@ -1239,7 +1342,110 @@ const refresh=()=>{let d=$('savedInvoiceItemNames');if(d)d.innerHTML=(invoiceIte
 const saleAuto=()=>{let d=document.getElementById('npSavedItemsKeyin');if(!d){d=document.createElement('datalist');d.id='npSavedItemsKeyin';document.body.appendChild(d)}const next=(invoiceItems||[]).map(x=>'<option value="'+String([x.code,x.brand,x.name].filter(Boolean).join(' · ')).replace(/[&<>"]/g,'')+'"></option>').join('');if(d.innerHTML!==next)d.innerHTML=next;document.querySelectorAll('input[placeholder="Product / bundle description"]').forEach(e=>{if(e.getAttribute('list')!==d.id)e.setAttribute('list',d.id)})};new MutationObserver(saleAuto).observe(document.body,{childList:true,subtree:true});saleAuto();
 const enhance=()=>{let n=$('invoicePreviewContent')?.querySelector('#buyerReceipt');if(!n)return;n.style.cssText+=';background:linear-gradient(180deg,#fff,#f5f9ff);color:#172033;max-width:680px;margin:auto;padding:26px;border:2px solid #d9e4f2;border-radius:22px;font-family:Arial;box-shadow:0 8px 28px #071a3620';if(!n.querySelector('.np-logo-head')){let h=document.createElement('div');h.className='np-logo-head';h.style.cssText='display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:14px;margin-bottom:16px;border-bottom:4px solid #1478f8';h.innerHTML='<b style="font-size:25px;color:#102c55">'+(n.querySelector('h2')?.textContent||'INVOICE')+'</b><img src="'+LOGO+'" alt="N.P TOYS & HOBBY" style="width:48%;max-width:300px;height:auto;object-fit:contain">';n.insertBefore(h,n.firstChild);n.querySelector('h2')?.remove()}n.querySelectorAll('hr').forEach(x=>x.style.borderTop='2px solid #dce5f0');};$('invoicePreviewBtn')?.addEventListener('click',()=>setTimeout(enhance,100));
 const saveImage=async()=>{enhance();let n=$('invoicePreviewContent')?.querySelector('#buyerReceipt');if(!n)return alert('Sila preview invoice dahulu.');let W=1200,p=65,c=document.createElement('canvas'),ctx=c.getContext('2d'),txt=n.innerText.split('\n').map(x=>x.trim()).filter(Boolean);c.width=W;c.height=Math.max(1500,txt.length*58+600);ctx.fillStyle='#edf3fb';ctx.fillRect(0,0,W,c.height);ctx.fillStyle='#fff';ctx.fillRect(p,p,W-2*p,c.height-2*p);let im=new Image();im.src=LOGO;await new Promise(r=>{im.onload=r;im.onerror=r});ctx.drawImage(im,p+25,p+25,W-2*p-50,150);let y=p+220;ctx.strokeStyle='#1478f8';ctx.lineWidth=5;ctx.beginPath();ctx.moveTo(p+20,y);ctx.lineTo(W-p-20,y);ctx.stroke();y+=55;for(let t of txt){ctx.fillStyle=/FULLY PAID/i.test(t)?'#16834a':/UNPAID/i.test(t)?'#b42336':/PARTIALLY/i.test(t)?'#956000':'#172033';ctx.font=/TOTAL|PAID|UNPAID|INVOICE|RECEIPT|THANK YOU/i.test(t)?'bold 34px Arial':'28px Arial';let words=t.split(/\s+/),line='';for(let w of words){let q=line?line+' '+w:w;if(ctx.measureText(q).width>W-2*p-35&&line){ctx.fillText(line,p+20,y);y+=42;line=w}else line=q}if(line){ctx.fillText(line,p+20,y);y+=52}}ctx.textAlign='center';ctx.font='bold 30px Arial';ctx.fillStyle='#102c55';ctx.fillText('Penting Ada Hasil Bah!',W/2,c.height-p-20);c.toBlob(async b=>{if(!b)return alert('JPEG gagal dijana.');let f=new File([b],'NP_INVOICE_'+Date.now()+'.jpg',{type:'image/jpeg'});try{if(navigator.canShare?.({files:[f]})){await navigator.share({files:[f],title:'NP Invoice'});return}}catch(e){if(e.name==='AbortError')return}let u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download=f.name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),30000)},'image/jpeg',.96)};if($('invoiceSaveImage'))$('invoiceSaveImage').onclick=saveImage;
-if($('invoiceSavePdf'))$('invoiceSavePdf').onclick=()=>{enhance();let h=$('invoicePreviewContent')?.innerHTML;if(!h)return alert('Sila preview invoice dahulu.');let w=window.open('','_blank');if(!w)return alert('Benarkan pop-up untuk PDF.');w.document.write('<html><head><title>NP Invoice</title><style>@page{size:A4;margin:10mm}body{font-family:Arial}#buyerReceipt{max-width:none!important;box-shadow:none!important}img{max-width:100%}@media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}</style></head><body>'+h+'</body></html>');w.document.close();w.focus();setTimeout(()=>w.print(),600)};
+if($('invoiceSavePdf'))$('invoiceSavePdf').onclick=()=>{enhance();let h=$('invoicePreviewContent')?.innerHTML;if(!h)return alert('Sila preview invoice dahulu.');let w=window.open('','_blank');if(!w)return alert('Benarkan pop-up untuk PDF.');w.document.write('<html><head><title>NP Invoice</title><style>@page{size:A4;margin:10mm}body{font-family:Arial}#buyerReceipt{max-width:none!important;box-shadow:none!important}img{max-width:100%}@media print{*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}</style></head><body>'+h+'
+<script id="np-v605-saved-item-and-collection-edit-restore">
+(()=>{
+ 'use strict';
+ const $=id=>document.getElementById(id);
+ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const state=()=>window.__npV558State;
+ const getSaved=()=>{const a=state();try{return (a&&typeof a.getInvoiceItems==='function'?a.getInvoiceItems():JSON.parse(localStorage.getItem('np_invoice_items_v1')||'[]'))||[]}catch(_){return []}};
+ const setSaved=list=>{const a=state();if(a&&typeof a.setInvoiceItems==='function')a.setInvoiceItems(list);localStorage.setItem('np_invoice_items_v1',JSON.stringify(list));};
+ const persistManual=(items,kind)=>{
+  const list=getSaved();let added=0;
+  (items||[]).forEach(it=>{
+   if(!it||!it.keepAsSavedItem||it.itemId||it.savedItemId||!String(it.name||'').trim())return;
+   const name=String(it.name).trim(),price=Math.max(0,Number(it.price)||0);
+   const duplicate=list.some(x=>String(x.name||'').trim().toLowerCase()===name.toLowerCase()&&Math.abs((Number(x.price)||0)-price)<0.001);
+   if(duplicate)return;
+   list.push({id:Date.now()+added,type:'READY STOCK',code:'',brand:'',name,price,eta:'—',etaMode:'MONTH YEAR',remarks:[],sourceForm:kind});added++;
+  });
+  if(added)setSaved(list);
+  return added;
+ };
+ // Keep checkbox per Invoice line. Selected Saved Items are not eligible for re-saving.
+ function addInvoiceSaveControls(){
+  const host=$('invLineItems');if(!host||!Array.isArray(window.invoiceLineDraft||[]))return;
+  const draft=(typeof invoiceLineDraft!=='undefined'?invoiceLineDraft:(window.invoiceLineDraft||[]));
+  host.querySelectorAll('.invoice-line-v556').forEach((card,i)=>{
+   const it=draft[i];if(!it)return;
+   let wrap=card.querySelector('[data-v605-save-wrap]');
+   if(!wrap){wrap=document.createElement('label');wrap.className='invoice-line-discount';wrap.dataset.v605SaveWrap='1';wrap.style.cssText='display:flex;align-items:center;gap:12px;margin:14px 0;padding:14px;border-radius:14px;background:rgba(48,105,170,.12);font-weight:800';wrap.innerHTML=`<input type="checkbox" data-v605-inv-save="${i}"> KEEP AS SAVED ITEM`;const total=card.querySelector('.invoice-line-subtotal');if(total)total.before(wrap);else card.appendChild(wrap);}
+   const cb=wrap.querySelector('input');cb.checked=!!it.keepAsSavedItem;cb.disabled=!!(it.savedItemId||it.itemId);
+   cb.onchange=()=>{it.keepAsSavedItem=cb.checked};
+   const name=card.querySelector('[data-inv-name]');if(name&&!name.dataset.v605Manual){name.dataset.v605Manual='1';name.addEventListener('input',()=>{if(it.savedItemId){it.savedItemId=null;it.keepAsSavedItem=false;cb.checked=false;cb.disabled=false;}})}
+  });
+ }
+ const invHost=$('invLineItems');
+ if(invHost){new MutationObserver(()=>addInvoiceSaveControls()).observe(invHost,{childList:true,subtree:true});setTimeout(addInvoiceSaveControls,0);}
+ // Wrap Invoice save: save only manually keyed lines whose checkbox was ticked, after valid invoice save.
+ const invSave=$('saveInvoice');if(invSave&&typeof invSave.onclick==='function'&&!invSave.dataset.v605Wrapped){
+  const old=invSave.onclick;invSave.onclick=function(ev){
+   const draft=(typeof invoiceLineDraft!=='undefined'&&Array.isArray(invoiceLineDraft)?invoiceLineDraft:(Array.isArray(window.invoiceLineDraft)?window.invoiceLineDraft:[])).map(x=>({...x}));
+   const valid=!!$('invClient')?.value.trim()&&!!$('invDate')?.value&&draft.length>0&&draft.every(x=>String(x.name||'').trim()&&Number(x.qty)>0&&Number(x.price)>=0);
+   const result=old.call(this,ev);
+   if(valid){const n=persistManual(draft,'INVOICE');if(n)console.info('V6.0.5 Saved Items added from Invoice:',n);}
+   return result;
+  };invSave.dataset.v605Wrapped='1';
+ }
+ // Keep checkbox per Payment Collection line, and allow only manually typed entries.
+ function addCollectionSaveControls(){
+  const host=$('collectionItems');if(!host)return;
+  const cards=host.querySelectorAll('.collection-item-card');
+  cards.forEach((card,i)=>{
+   const it=(typeof collectionLineItems!=='undefined'?collectionLineItems[i]:null);
+   // The original collectionLineItems is a top-level lexical binding; use the rendered index and state bridge fallback.
+   let wrap=card.querySelector('[data-v605-save-wrap]');
+   if(!wrap){wrap=document.createElement('label');wrap.className='collection-discount-toggle';wrap.dataset.v605SaveWrap='1';wrap.style.cssText='display:flex;align-items:center;gap:12px;margin:14px 0;padding:14px;border-radius:14px;background:rgba(48,105,170,.12);font-weight:800';wrap.innerHTML=`<input type="checkbox" data-v605-ci-save="${i}"> KEEP AS SAVED ITEM`;const total=card.querySelector('.collection-item-line-total');if(total)total.before(wrap);else card.appendChild(wrap);}
+   const cb=wrap.querySelector('input');
+   const selected=!!(it?.itemId);
+   cb.disabled=selected;cb.checked=!!it?.keepAsSavedItem;
+   cb.onchange=()=>{if(typeof collectionLineItems!=='undefined'&&collectionLineItems[i])collectionLineItems[i].keepAsSavedItem=cb.checked;};
+   const name=card.querySelector('[data-ci-name]');if(name&&!name.dataset.v605Manual){name.dataset.v605Manual='1';name.addEventListener('input',()=>{delete name.dataset.savedSelection;cb.disabled=false;});}
+  });
+ }
+ const ciHost=$('collectionItems');if(ciHost){new MutationObserver(()=>addCollectionSaveControls()).observe(ciHost,{childList:true,subtree:true});setTimeout(addCollectionSaveControls,0);}
+ // Record tick state directly into the rendered collection item model before preview is generated.
+ ciHost?.addEventListener('change',e=>{const cb=e.target.closest('[data-v605-ci-save]');if(!cb)return;const i=Number(cb.dataset.v605CiSave);if(typeof collectionLineItems!=='undefined'&&collectionLineItems[i])collectionLineItems[i].keepAsSavedItem=cb.checked;});
+ // Collection item autocomplete: mark a picked master item so it cannot be re-saved as a manual entry.
+ ciHost?.addEventListener('click',e=>{const pick=e.target.closest('[data-pick]');if(!pick)return;setTimeout(()=>{const card=pick.closest('.collection-item-card'),name=card?.querySelector('[data-ci-name]'),cb=card?.querySelector('[data-v605-ci-save]');if(name)name.dataset.savedSelection='1';if(cb){cb.checked=false;cb.disabled=true;}},0)},true);
+ // Before collection commit, persist only manually keyed and explicitly ticked items.
+ const confirm=$('confirmSaveCollection');if(confirm&&typeof confirm.onclick==='function'&&!confirm.dataset.v605Wrapped){
+  const old=confirm.onclick;confirm.onclick=function(ev){
+   const items=(typeof pendingCollection!=='undefined'&&Array.isArray(pendingCollection?.items)?pendingCollection.items:[]).map(x=>({...x}));
+   // The collection model is lexical in the app; checkbox states are also mirrored on each card.
+   $('collectionItems')?.querySelectorAll('[data-v605-ci-save]').forEach(cb=>{const i=Number(cb.dataset.v605CiSave);if(items[i])items[i].keepAsSavedItem=cb.checked;});
+   const result=old.call(this,ev);
+   if(items.length){const n=persistManual(items,'PAYMENT COLLECTION');if(n)console.info('V6.0.5 Saved Items added from Collection:',n);}
+   return result;
+  };confirm.dataset.v605Wrapped='1';
+ }
+ // Restore full customer selection on Collection EDIT even when the customer was removed from master settings.
+ const edit=window.NP_COLLECTION_EDIT;
+ if(typeof edit==='function'&&!window.__NP_V605_EDIT_RESTORE_WRAPPED){
+  window.NP_COLLECTION_EDIT=function(id){
+   const source=(typeof cols!=='undefined'&&Array.isArray(cols))?cols:(Array.isArray(window.cols)?window.cols:[]);const r=source.find(x=>String(x.id)===String(id))||null;
+   const result=edit.apply(this,arguments);
+   if(r){
+    const customer=$('ccustomer');if(customer){const value=String(r.customer||'');if(value&&!Array.from(customer.options).some(o=>o.value===value)){const opt=document.createElement('option');opt.value=value;opt.textContent=value;customer.add(opt);}customer.value=value;}
+    const type=$('ctype');if(type&&r.type&&!Array.from(type.options).some(o=>o.value===r.type)){const opt=document.createElement('option');opt.value=r.type;opt.textContent=r.type;type.add(opt);}if(type)type.value=r.type||'';
+    const source=$('collectionSource');if(source){const raw=String(r.source||'');const val=raw.split(' · ')[0];if(val&&!Array.from(source.options).some(o=>o.value===val)){const opt=document.createElement('option');opt.value=val;opt.textContent=val;source.add(opt);}if(val)source.value=val;}
+    if($('collectionDate'))$('collectionDate').value=r.date||'';
+    if($('collectionTime'))$('collectionTime').value=r.time||'';
+    if($('collectionRemark'))$('collectionRemark').value=r.remark||'';
+    if($('amount'))$('amount').value=Number(r.amount||0).toFixed(2);
+   }
+   return result;
+  };
+  window.editCollectionRecord=window.NP_COLLECTION_EDIT;
+  window.__NP_V605_EDIT_RESTORE_WRAPPED=true;
+  // The summary's delegated row action previously called a private legacy function; route the tap through the restored handler.
+  document.addEventListener('click',e=>{const b=e.target.closest('[data-v593-edit]');if(!b)return;e.preventDefault();e.stopPropagation();e.stopImmediatePropagation();window.NP_COLLECTION_EDIT(b.dataset.v593Edit);},true);
+ }
+})();
+</script>
+
+</body></html>');w.document.close();w.focus();setTimeout(()=>w.print(),600)};
 /* Expose the existing invoice state to the final release layer without replacing storage. */
 window.__npV558State={
  getInvoices:()=>invoices,setInvoices:v=>{invoices=v},
@@ -1746,7 +1952,7 @@ window.fillCustomers=function(){
    const addTab=e.target.closest('[data-item-panel="add"]'); if(addTab){setTimeout(()=>{setupSavedItemsForm();resetSavedItemForm()},0)}
    const edit=e.target.closest('[data-item-edit]'); if(edit){setTimeout(()=>setupSavedItemsForm(),0)}
  },true);
- // V6.0.4 FIX: one authoritative ADD / UPDATE handler for Saved Items.
+ // V6.0.5 FIX: one authoritative ADD / UPDATE handler for Saved Items.
  // Capture the click before legacy onclick handlers; preserve IDs on update.
  document.addEventListener('click',e=>{
    const button=e.target.closest('#invoiceAddItem');
@@ -1795,7 +2001,7 @@ window.fillCustomers=function(){
      const preview=`[${type}] ${item.code?item.code+': ':''}${item.brand?item.brand+' ':''}${name}\nPRICE: ${money(price)}\nETA: ${eta}`;
      if(!confirm('CONFIRM ITEM DETAILS\n\n'+preview+'\n\nOK = SAVE, Cancel = EDIT'))return;
      if(editing)saved[editIndex]=item;else saved.push(item);
-     // V6.0.4: update the in-memory invoiceItems array and persist directly to
+     // V6.0.5: update the in-memory invoiceItems array and persist directly to
      // the established storage key. Do not call the broken invoicePersist bridge.
      api.setInvoiceItems(saved);
      localStorage.setItem('np_invoice_items_v1',JSON.stringify(saved));
@@ -1833,7 +2039,7 @@ window.fillCustomers=function(){
      document.querySelectorAll('.invoice-item-subtabs [data-item-panel]').forEach(tab=>tab.classList.toggle('on',tab.dataset.itemPanel==='list'));
      alert(editing?'Item berjaya dikemaskini.':'Item berjaya ditambah.');
    }catch(err){
-     console.error('V6.0.4 Saved Item ADD/UPDATE failed:',err);
+     console.error('V6.0.5 Saved Item ADD/UPDATE failed:',err);
      alert('Gagal menyimpan item: '+(err?.message||'Ralat tidak diketahui'));
    }
  },true);
@@ -2523,7 +2729,7 @@ const css=document.createElement('style');css.id='v560-invoice-item-ui';css.text
 })();
 </script>
 <script id="np-v593-collection-workflow">
-/* NP SALES TRACKER V6.0.4 — Payment Collection sub-columns and safe edit/update */
+/* NP SALES TRACKER V6.0.5 — Payment Collection sub-columns and safe edit/update */
 (()=>{
  'use strict';
  const $=id=>document.getElementById(id);
@@ -2665,7 +2871,7 @@ const css=document.createElement('style');css.id='v560-invoice-item-ui';css.text
   host.innerHTML=collectionArchive.slice().sort((a,b)=>String(b.date||'').localeCompare(String(a.date||''))).map(r=>recordCard(r,true)).join('')||'<div class="collection-archive-empty">Tiada archived collection.</div>';
   attachRowActions(host);
  }
- // V6.0.4: single authoritative renderer used by the original lexical function,
+ // V6.0.5: single authoritative renderer used by the original lexical function,
  // global callers, tab navigation, and post-save refreshes.
  window.NP_COLLECTION_RENDER=collectionSummaryRender;
  window.collectionSummaryRender=collectionSummaryRender;
@@ -2717,7 +2923,7 @@ const css=document.createElement('style');css.id='v560-invoice-item-ui';css.text
 })();
 </script>
 <script id="np-v6-swipe-back">
-/* NP SALES TRACKER V6.0.4 — iPhone edge-swipe back navigation */
+/* NP SALES TRACKER V6.0.5 — iPhone edge-swipe back navigation */
 (()=>{
  'use strict';
  const stack=[];
@@ -2790,4 +2996,107 @@ const css=document.createElement('style');css.id='v560-invoice-item-ui';css.text
  });
 })();
 </script>
+
+<script id="np-v605-saved-item-and-collection-edit-restore">
+(()=>{
+ 'use strict';
+ const $=id=>document.getElementById(id);
+ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const state=()=>window.__npV558State;
+ const getSaved=()=>{const a=state();try{return (a&&typeof a.getInvoiceItems==='function'?a.getInvoiceItems():JSON.parse(localStorage.getItem('np_invoice_items_v1')||'[]'))||[]}catch(_){return []}};
+ const setSaved=list=>{const a=state();if(a&&typeof a.setInvoiceItems==='function')a.setInvoiceItems(list);localStorage.setItem('np_invoice_items_v1',JSON.stringify(list));};
+ const persistManual=(items,kind)=>{
+  const list=getSaved();let added=0;
+  (items||[]).forEach(it=>{
+   if(!it||!it.keepAsSavedItem||it.itemId||it.savedItemId||!String(it.name||'').trim())return;
+   const name=String(it.name).trim(),price=Math.max(0,Number(it.price)||0);
+   const duplicate=list.some(x=>String(x.name||'').trim().toLowerCase()===name.toLowerCase()&&Math.abs((Number(x.price)||0)-price)<0.001);
+   if(duplicate)return;
+   list.push({id:Date.now()+added,type:'READY STOCK',code:'',brand:'',name,price,eta:'—',etaMode:'MONTH YEAR',remarks:[],sourceForm:kind});added++;
+  });
+  if(added)setSaved(list);
+  return added;
+ };
+ // Keep checkbox per Invoice line. Selected Saved Items are not eligible for re-saving.
+ function addInvoiceSaveControls(){
+  const host=$('invLineItems');if(!host||!Array.isArray(window.invoiceLineDraft||[]))return;
+  const draft=(typeof invoiceLineDraft!=='undefined'?invoiceLineDraft:(window.invoiceLineDraft||[]));
+  host.querySelectorAll('.invoice-line-v556').forEach((card,i)=>{
+   const it=draft[i];if(!it)return;
+   let wrap=card.querySelector('[data-v605-save-wrap]');
+   if(!wrap){wrap=document.createElement('label');wrap.className='invoice-line-discount';wrap.dataset.v605SaveWrap='1';wrap.style.cssText='display:flex;align-items:center;gap:12px;margin:14px 0;padding:14px;border-radius:14px;background:rgba(48,105,170,.12);font-weight:800';wrap.innerHTML=`<input type="checkbox" data-v605-inv-save="${i}"> KEEP AS SAVED ITEM`;const total=card.querySelector('.invoice-line-subtotal');if(total)total.before(wrap);else card.appendChild(wrap);}
+   const cb=wrap.querySelector('input');cb.checked=!!it.keepAsSavedItem;cb.disabled=!!(it.savedItemId||it.itemId);
+   cb.onchange=()=>{it.keepAsSavedItem=cb.checked};
+   const name=card.querySelector('[data-inv-name]');if(name&&!name.dataset.v605Manual){name.dataset.v605Manual='1';name.addEventListener('input',()=>{if(it.savedItemId){it.savedItemId=null;it.keepAsSavedItem=false;cb.checked=false;cb.disabled=false;}})}
+  });
+ }
+ const invHost=$('invLineItems');
+ if(invHost){new MutationObserver(()=>addInvoiceSaveControls()).observe(invHost,{childList:true,subtree:true});setTimeout(addInvoiceSaveControls,0);}
+ // Wrap Invoice save: save only manually keyed lines whose checkbox was ticked, after valid invoice save.
+ const invSave=$('saveInvoice');if(invSave&&typeof invSave.onclick==='function'&&!invSave.dataset.v605Wrapped){
+  const old=invSave.onclick;invSave.onclick=function(ev){
+   const draft=(typeof invoiceLineDraft!=='undefined'&&Array.isArray(invoiceLineDraft)?invoiceLineDraft:(Array.isArray(window.invoiceLineDraft)?window.invoiceLineDraft:[])).map(x=>({...x}));
+   const valid=!!$('invClient')?.value.trim()&&!!$('invDate')?.value&&draft.length>0&&draft.every(x=>String(x.name||'').trim()&&Number(x.qty)>0&&Number(x.price)>=0);
+   const result=old.call(this,ev);
+   if(valid){const n=persistManual(draft,'INVOICE');if(n)console.info('V6.0.5 Saved Items added from Invoice:',n);}
+   return result;
+  };invSave.dataset.v605Wrapped='1';
+ }
+ // Keep checkbox per Payment Collection line, and allow only manually typed entries.
+ function addCollectionSaveControls(){
+  const host=$('collectionItems');if(!host)return;
+  const cards=host.querySelectorAll('.collection-item-card');
+  cards.forEach((card,i)=>{
+   const it=(typeof collectionLineItems!=='undefined'?collectionLineItems[i]:null);
+   // The original collectionLineItems is a top-level lexical binding; use the rendered index and state bridge fallback.
+   let wrap=card.querySelector('[data-v605-save-wrap]');
+   if(!wrap){wrap=document.createElement('label');wrap.className='collection-discount-toggle';wrap.dataset.v605SaveWrap='1';wrap.style.cssText='display:flex;align-items:center;gap:12px;margin:14px 0;padding:14px;border-radius:14px;background:rgba(48,105,170,.12);font-weight:800';wrap.innerHTML=`<input type="checkbox" data-v605-ci-save="${i}"> KEEP AS SAVED ITEM`;const total=card.querySelector('.collection-item-line-total');if(total)total.before(wrap);else card.appendChild(wrap);}
+   const cb=wrap.querySelector('input');
+   const selected=!!(it?.itemId);
+   cb.disabled=selected;cb.checked=!!it?.keepAsSavedItem;
+   cb.onchange=()=>{if(typeof collectionLineItems!=='undefined'&&collectionLineItems[i])collectionLineItems[i].keepAsSavedItem=cb.checked;};
+   const name=card.querySelector('[data-ci-name]');if(name&&!name.dataset.v605Manual){name.dataset.v605Manual='1';name.addEventListener('input',()=>{delete name.dataset.savedSelection;cb.disabled=false;});}
+  });
+ }
+ const ciHost=$('collectionItems');if(ciHost){new MutationObserver(()=>addCollectionSaveControls()).observe(ciHost,{childList:true,subtree:true});setTimeout(addCollectionSaveControls,0);}
+ // Record tick state directly into the rendered collection item model before preview is generated.
+ ciHost?.addEventListener('change',e=>{const cb=e.target.closest('[data-v605-ci-save]');if(!cb)return;const i=Number(cb.dataset.v605CiSave);if(typeof collectionLineItems!=='undefined'&&collectionLineItems[i])collectionLineItems[i].keepAsSavedItem=cb.checked;});
+ // Collection item autocomplete: mark a picked master item so it cannot be re-saved as a manual entry.
+ ciHost?.addEventListener('click',e=>{const pick=e.target.closest('[data-pick]');if(!pick)return;setTimeout(()=>{const card=pick.closest('.collection-item-card'),name=card?.querySelector('[data-ci-name]'),cb=card?.querySelector('[data-v605-ci-save]');if(name)name.dataset.savedSelection='1';if(cb){cb.checked=false;cb.disabled=true;}},0)},true);
+ // Before collection commit, persist only manually keyed and explicitly ticked items.
+ const confirm=$('confirmSaveCollection');if(confirm&&typeof confirm.onclick==='function'&&!confirm.dataset.v605Wrapped){
+  const old=confirm.onclick;confirm.onclick=function(ev){
+   const items=(typeof pendingCollection!=='undefined'&&Array.isArray(pendingCollection?.items)?pendingCollection.items:[]).map(x=>({...x}));
+   // The collection model is lexical in the app; checkbox states are also mirrored on each card.
+   $('collectionItems')?.querySelectorAll('[data-v605-ci-save]').forEach(cb=>{const i=Number(cb.dataset.v605CiSave);if(items[i])items[i].keepAsSavedItem=cb.checked;});
+   const result=old.call(this,ev);
+   if(items.length){const n=persistManual(items,'PAYMENT COLLECTION');if(n)console.info('V6.0.5 Saved Items added from Collection:',n);}
+   return result;
+  };confirm.dataset.v605Wrapped='1';
+ }
+ // Restore full customer selection on Collection EDIT even when the customer was removed from master settings.
+ const edit=window.NP_COLLECTION_EDIT;
+ if(typeof edit==='function'&&!window.__NP_V605_EDIT_RESTORE_WRAPPED){
+  window.NP_COLLECTION_EDIT=function(id){
+   const source=(typeof cols!=='undefined'&&Array.isArray(cols))?cols:(Array.isArray(window.cols)?window.cols:[]);const r=source.find(x=>String(x.id)===String(id))||null;
+   const result=edit.apply(this,arguments);
+   if(r){
+    const customer=$('ccustomer');if(customer){const value=String(r.customer||'');if(value&&!Array.from(customer.options).some(o=>o.value===value)){const opt=document.createElement('option');opt.value=value;opt.textContent=value;customer.add(opt);}customer.value=value;}
+    const type=$('ctype');if(type&&r.type&&!Array.from(type.options).some(o=>o.value===r.type)){const opt=document.createElement('option');opt.value=r.type;opt.textContent=r.type;type.add(opt);}if(type)type.value=r.type||'';
+    const source=$('collectionSource');if(source){const raw=String(r.source||'');const val=raw.split(' · ')[0];if(val&&!Array.from(source.options).some(o=>o.value===val)){const opt=document.createElement('option');opt.value=val;opt.textContent=val;source.add(opt);}if(val)source.value=val;}
+    if($('collectionDate'))$('collectionDate').value=r.date||'';
+    if($('collectionTime'))$('collectionTime').value=r.time||'';
+    if($('collectionRemark'))$('collectionRemark').value=r.remark||'';
+    if($('amount'))$('amount').value=Number(r.amount||0).toFixed(2);
+   }
+   return result;
+  };
+  window.editCollectionRecord=window.NP_COLLECTION_EDIT;
+  window.__NP_V605_EDIT_RESTORE_WRAPPED=true;
+  // The summary's delegated row action previously called a private legacy function; route the tap through the restored handler.
+  document.addEventListener('click',e=>{const b=e.target.closest('[data-v593-edit]');if(!b)return;e.preventDefault();e.stopPropagation();e.stopImmediatePropagation();window.NP_COLLECTION_EDIT(b.dataset.v593Edit);},true);
+ }
+})();
+</script>
+
 </body></html>

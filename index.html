@@ -728,18 +728,18 @@ body.dark-mode .client-v546-stats .client-outstanding,
 .invoice-record-card.np-inv-compact{padding:9px 11px!important;margin:7px 0!important;border-radius:11px!important;display:block!important}
 .np-inv-compact-head{display:flex;align-items:center;justify-content:space-between;gap:10px;min-width:0}
 .np-inv-compact-title{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-width:0;flex:1}
-.np-inv-compact-title>b{font-size:16px!important;line-height:1.2!important;font-weight:900!important;overflow-wrap:anywhere}
+.np-inv-compact-title>b{font-size:clamp(15px,4vw,20px)!important;line-height:1.2!important;font-weight:900!important;overflow-wrap:anywhere}
 .np-inv-compact-title .invoice-record-status{font-size:10px!important;line-height:1.15!important;padding:3px 7px!important;margin:0!important;width:max-content}
 .np-inv-compact-total{display:flex;flex-direction:column;align-items:flex-end;justify-content:center;white-space:nowrap;flex-shrink:0}
-.np-inv-compact-total>strong{font-size:17px!important;line-height:1.15!important;font-weight:900!important}
+.np-inv-compact-total>strong{font-size:clamp(18px,4.5vw,23px)!important;line-height:1.15!important;font-weight:900!important}
 .np-inv-compact-total>small{font-size:10px!important;line-height:1.2!important;margin-top:3px!important;font-weight:700!important}
-.np-inv-compact-items{margin-top:5px!important;font-size:10px!important;line-height:1.3!important;font-weight:500!important;overflow-wrap:anywhere}
-.np-inv-compact-items>div{margin:1px 0!important;padding:0!important}
+.np-inv-compact-items{margin-top:8px!important;font-size:clamp(11px,2.8vw,14px)!important;line-height:1.45!important;font-weight:500!important;overflow-wrap:anywhere;white-space:pre-wrap}
+.np-inv-compact-items>div{margin:4px 0!important;padding:0!important;white-space:pre-wrap;overflow-wrap:anywhere}
 .np-inv-compact .invoice-actions{margin-top:7px!important;gap:5px!important}
 .np-inv-compact .invoice-actions button{padding:6px 9px!important;font-size:10px!important}
 </style>
 </head><body>
-<header><img class="header-logo" src="header-logo.png" alt="N.P TOYS & HOBBY"><div class="app-title">NP SALES TRACKER V6.4.1</div></header>
+<header><img class="header-logo" src="header-logo.png" alt="N.P TOYS & HOBBY"><div class="app-title">NP SALES TRACKER V6.4.2</div></header>
 <div id="saleSuccessOverlay" class="sale-success-overlay hidden" role="status" aria-live="assertive" aria-label="Sales report successfully recorded"><div class="success-note"><div class="note-lines"></div><div class="note-done">DONE</div><div class="success-pen" aria-hidden="true">✎</div><div class="success-tick">✓</div></div><div class="success-message">Sales Report Successfully Recorded</div></div>
 <nav id="nav">
 <button class="on" data-page="dash"><span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="5" rx="2"/><rect x="13" y="10" width="8" height="11" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/></svg></span><span>Dashboard</span></button><button data-page="invoice"><span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h9l4 4v16H6z"/><path d="M15 2v5h5M9 12h7M9 16h7"/></svg></span><span>Invoice</span></button>
@@ -2164,7 +2164,16 @@ window.fillCustomers=function(){
    archiveInvoices();ensureArchiveTab();const host=$('invoiceRows');if(!host)return;
    const q=($('invoiceSearch')?.value||'').trim().toLowerCase(),filter=st.getInvoiceFilter()||'all';
    const list=getInv().filter(r=>{const archived=!!(r.archivedAt||r.manualArchived);if(archived!==invoiceArchiveView)return false;const paid=isFullyPaid(r);if(!invoiceArchiveView&&filter==='paid'&&!paid)return false;if(!invoiceArchiveView&&filter==='unpaid'&&paid)return false;const hay=[r.invoiceNo,r.client,r.remark,...(r.items||[]).map(x=>x.name)].join(' ').toLowerCase();return !q||hay.includes(q)}).sort((a,b)=>Number(b.paidAt||b.archivedAt||0)-Number(a.paidAt||a.archivedAt||0));
-   host.innerHTML=list.map(r=>{const total=totalAmount(r),paid=paidAmount(r),bal=Math.max(0,Math.round((total-paid)*100)/100),status=isFullyPaid(r)?'paid':paid>0?'partial':'unpaid',label=status==='paid'?'FULLY PAID':status==='partial'?'PARTIAL':'UNPAID',items=(r.items||[]).map(it=>String(it.name||'').trim()).filter(Boolean);return `<div class="invoice-record-card status-${invoiceArchiveView?'archived':status} np-inv-compact"><div class="np-inv-compact-head"><div class="np-inv-compact-title"><b>${esc(r.invoiceNo||'INVOICE')}: ${esc(r.client||'')}</b><span class="invoice-record-status">${invoiceArchiveView?'FULLY PAID':label}</span></div><div class="np-inv-compact-total"><strong>${money(total)}</strong>${!invoiceArchiveView&&status!=='paid'&&r.due?`<small>DUE: ${esc(r.due)}</small>`:''}</div></div><div class="np-inv-compact-items">${items.map(name=>`<div>${esc(name)}</div>`).join('')}</div>${invoiceArchiveView?`<div class="invoice-record-archive-note">Fully paid on ${new Date(Number(r.paidAt)||Date.now()).toLocaleDateString('en-MY')} · Archived after 7 days</div>`:''}<div class="invoice-actions"><button type="button" class="secondary" data-v558-inv-view="${esc(r.id)}">VIEW</button><button type="button" class="secondary" data-v558-inv-edit="${esc(r.id)}">EDIT</button><button type="button" class="danger" data-v558-inv-remove="${esc(r.id)}">REMOVE</button></div></div>`}).join('')||`<div class="card muted">${invoiceArchiveView?'Tiada invoice archived.':'Belum ada invoice.'}</div>`;
+   host.innerHTML=list.map(r=>{
+   const total=totalAmount(r),paid=paidAmount(r),status=isFullyPaid(r)?'paid':paid>0?'partial':'unpaid',label=status==='paid'?'FULLY PAID':status==='partial'?'PARTIAL':'UNPAID';
+   const dueText=r.due?new Date(String(r.due).slice(0,10)+'T00:00:00').toLocaleDateString('en-GB',{day:'2-digit',month:'short',year:'numeric'}).toUpperCase():'';
+   const items=(r.items||[]).map(it=>String(window.NP_FULL_ITEM_DESCRIPTION?window.NP_FULL_ITEM_DESCRIPTION(it,'invoice'):(it.name||'')).trim()).filter(Boolean);
+   return `<div class="invoice-record-card status-${invoiceArchiveView?'archived':status} np-inv-compact">
+    <div class="np-inv-compact-head"><div class="np-inv-compact-title"><b>${esc(r.invoiceNo||'INVOICE')}: ${esc(r.client||'')}</b><span class="invoice-record-status">${invoiceArchiveView?'FULLY PAID':label}</span></div><div class="np-inv-compact-total"><strong>${money(total)}</strong>${!invoiceArchiveView&&status!=='paid'&&dueText?`<small>DUE: ${esc(dueText)}</small>`:''}</div></div>
+    <div class="np-inv-compact-items">${items.map(desc=>`<div>${esc(desc)}</div>`).join('')}</div>
+    ${invoiceArchiveView?`<div class="invoice-record-archive-note">Fully paid on ${new Date(Number(r.paidAt)||Date.now()).toLocaleDateString('en-MY')} · Archived after 7 days</div>`:''}
+    <div class="invoice-actions"><button type="button" class="secondary" data-v558-inv-view="${esc(r.id)}">VIEW</button><button type="button" class="secondary" data-v558-inv-edit="${esc(r.id)}">EDIT</button><button type="button" class="danger" data-v558-inv-remove="${esc(r.id)}">REMOVE</button></div></div>`
+  }).join('')||`<div class="card muted">${invoiceArchiveView?'Tiada invoice archived.':'Belum ada invoice.'}</div>`;
    const sum=list.reduce((a,r)=>a+totalAmount(r),0),bal=list.reduce((a,r)=>a+Math.max(0,totalAmount(r)-paidAmount(r)),0);
    $('invoiceYearCount').textContent=(invoiceArchiveView?'ARCHIVED':'ACTIVE')+' ('+list.length+')';$('invoiceBalance').textContent='Balance: '+money(bal);$('invoiceTotal').textContent='Total: '+money(sum);
    host.querySelectorAll('[data-v558-inv-view]').forEach(b=>b.onclick=()=>{const r=getInv().find(x=>String(x.id)===b.dataset.v558InvView);if(!r)return;try{if(typeof window.NP_PREVIEW_INVOICE_RECORD!=='function')throw new Error('Invoice preview engine unavailable');window.NP_PREVIEW_INVOICE_RECORD(r)}catch(err){alert('VIEW invoice gagal: '+(err?.message||'Ralat tidak diketahui'))}});

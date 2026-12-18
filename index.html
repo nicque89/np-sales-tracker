@@ -1,4 +1,4 @@
-<!doctype html><html lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="app-version" content="6.1.8"><meta name="theme-color" content="#071a36"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="NP SALES V6.1.8"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" href="favicon-32.png"><title>NP SALES TRACKER V6.1.8</title>
+<!doctype html><html lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="app-version" content="6.1.9"><meta name="theme-color" content="#071a36"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="NP SALES V6.1.9"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" href="favicon-32.png"><title>NP SALES TRACKER V6.1.9</title>
 <style>
 :root{--navy:#071a36;--blue:#1478f8;--red:#e5394b;--bg:#f2f5fa;--line:#dce4ef;--ink:#17263d;--muted:#68778d;--green:#13834a}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px -apple-system,BlinkMacSystemFont,Arial,sans-serif}header{background:#fff;border-bottom:1px solid var(--line);padding:8px 12px;text-align:center;position:sticky;top:0;z-index:5}.header-logo{width:min(62vw,170px);height:55px;object-fit:contain;display:block;margin:auto}.app-title{font-weight:900;font-size:12px;letter-spacing:.8px;color:var(--navy)}nav{display:flex;gap:6px;overflow:auto;background:white;padding:8px;position:sticky;top:78px;z-index:4;border-bottom:1px solid var(--line)}nav button,.btn,.chip{border:0;border-radius:9px;padding:10px 12px;background:#edf2f9;color:#30445f;font-weight:800;white-space:nowrap;cursor:pointer}nav button{font-size:12px}nav .on,.primary{background:var(--blue);color:#fff}.page{display:none;max-width:980px;margin:auto;padding:12px}.page.on{display:block}.card,.item{background:white;border:1px solid var(--line);border-radius:13px;padding:14px;margin-bottom:12px}.item{margin:8px 0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.metric{background:#f5f8fc;padding:12px;border-radius:10px;min-width:0}.metric b{display:block;font-size:19px;margin-top:5px;overflow-wrap:anywhere}h2{font-size:19px;margin:5px 0 13px}h3{font-size:15px;margin:0 0 10px}label{display:block;font-size:12px;font-weight:800;margin:10px 0 5px}input,select,textarea{width:100%;padding:10px;border:1px solid #cbd6e4;border-radius:9px;background:white;color:var(--ink);font:inherit;min-width:0}input[type=checkbox],input[type=radio]{width:auto}button:disabled{opacity:.45;cursor:not-allowed}.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}.line{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid #edf1f6;align-items:center}.line strong{white-space:nowrap;font-variant-numeric:tabular-nums}.muted,small{font-size:12px;color:var(--muted)}.chips,.paygrid,.radios{display:flex;gap:6px;flex-wrap:wrap}.chip{font-size:11px;padding:7px 9px}.chip.sel,.pay.sel{outline:2px solid var(--blue);background:#eaf4ff}.pay{border:1px solid var(--line);background:#fff;border-radius:9px;padding:9px 8px;font-size:11px;font-weight:800;display:flex;align-items:center;gap:7px;cursor:pointer}.pay-logo{display:inline-flex;min-width:38px;height:30px;padding:0 5px;align-items:center;justify-content:center;border-radius:7px;background:#edf2f9;color:#17365f;font-size:9px;font-weight:900;flex:0 0 38px}.pay-logo img{max-width:100%;max-height:100%;object-fit:contain}.primary,.secondary,.danger{border:0;border-radius:9px;padding:11px 13px;font-weight:900;cursor:pointer}.secondary{background:#eaf1fb;color:#164c91}.danger{background:#fff0f1;color:#b42336}.primary{background:var(--blue);color:white}.full{width:100%}.total{text-align:right;font-size:21px;font-weight:900;padding:12px 0}.mutedbox{background:#f5f8fc;border-radius:10px;padding:11px}.hidden{display:none!important}.tabs{display:flex;gap:6px;overflow:auto;margin-bottom:10px}.tabs button{border:0;border-radius:8px;padding:9px 11px;background:#e8eef7;font-weight:800;white-space:nowrap}.tabs button.on{background:var(--navy);color:white}.pill{display:inline-block;border-radius:20px;background:#eaf1fb;padding:4px 8px;font-size:10px;font-weight:800}.success{color:var(--green)}.warn{color:#a35c00}.setting-row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--line)}.setting-row span{overflow-wrap:anywhere}.setting-actions{display:flex;gap:4px}.setting-actions button{padding:7px;font-size:10px}.setting-row{min-width:0}.setting-row>span{min-width:0;flex:1}.setting-actions{flex-shrink:0}.summary-item{border:1px solid var(--line);border-radius:10px;padding:10px;margin:8px 0}.bar{height:8px;background:#e8eef7;border-radius:8px;overflow:hidden}.bar i{display:block;height:100%;background:var(--blue)}table{width:100%;border-collapse:collapse;font-size:12px}td,th{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top}.scroll{overflow:auto}.brandmark{width:100%;max-height:84px;object-fit:contain}.pricebox{background:#f5f8fc;padding:9px;border-radius:9px}.pricebox .smalllabel{font-size:10px;font-weight:900;letter-spacing:.4px}.pricechoice{display:flex;gap:5px;margin-top:5px}.pricechoice button{flex:1;padding:7px 5px;border:1px solid #cbd6e4;background:white;border-radius:7px;font-size:10px;font-weight:900}.pricechoice button.on{background:#eaf4ff;border-color:var(--blue);color:#1459a8}@media(max-width:560px){html,body{width:100%;max-width:100%;overflow-x:hidden}nav{top:75px;max-width:100vw}.page{width:100%;max-width:100%;min-width:0;padding:9px;overflow-x:hidden}.card{padding:11px;min-width:0}.grid,.grid3,.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:7px}.two>*{min-width:0}.setting-row{flex-wrap:wrap;min-width:0}.setting-row>span{flex:1 1 100%;min-width:0}.setting-actions{margin-left:auto}.header-logo{height:48px;width:min(92vw,390px)}input,select,textarea{min-width:0;max-width:100%}.paygrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.pay{min-width:0;white-space:normal}.brandmark{max-width:100%}}@media(max-width:380px){.two{grid-template-columns:1fr}.setting-actions{width:100%}.setting-actions button{flex:1}}
 input#ttflVenue{text-transform:uppercase} .setting-row{overflow-wrap:anywhere} @media(max-width:560px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}#eventSettings .setting-row{align-items:flex-start}#eventSettings .setting-row>span{flex-basis:100%}#eventSettings .setting-actions{margin-left:auto}} @media(max-width:360px){.two{grid-template-columns:1fr}} 
@@ -615,7 +615,7 @@ body.dark-mode .collection-suggestions{background:#1b2736!important;color:#edf3f
 #collectionAutoStatus{display:none!important}
 </style>
 </head><body>
-<header><img class="header-logo" src="header-logo.png" alt="N.P TOYS & HOBBY"><div class="app-title">NP SALES TRACKER V6.1.8</div></header>
+<header><img class="header-logo" src="header-logo.png" alt="N.P TOYS & HOBBY"><div class="app-title">NP SALES TRACKER V6.1.9</div></header>
 <div id="saleSuccessOverlay" class="sale-success-overlay hidden" role="status" aria-live="assertive" aria-label="Sales report successfully recorded"><div class="success-note"><div class="note-lines"></div><div class="note-done">DONE</div><div class="success-pen" aria-hidden="true">✎</div><div class="success-tick">✓</div></div><div class="success-message">Sales Report Successfully Recorded</div></div>
 <nav id="nav">
 <button class="on" data-page="dash"><span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="5" rx="2"/><rect x="13" y="10" width="8" height="11" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/></svg></span><span>Dashboard</span></button><button data-page="invoice"><span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h9l4 4v16H6z"/><path d="M15 2v5h5M9 12h7M9 16h7"/></svg></span><span>Invoice</span></button>
@@ -3385,4 +3385,119 @@ window.addEventListener('pageshow',setupHome);
 }
 </style>
 
+<script id="v619-fixes-21-25">
+(()=>{
+ 'use strict';
+ const $=id=>document.getElementById(id);
+ const bridge=()=>window.__npV558State;
+ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const money=n=>'RM'+(Number(n)||0).toFixed(2);
+ const REMARK_KEY='np_item_remarks_v1';
+ const DEFAULT_REMARKS=['SEALED','SET ONLY','LOOSE','UNSEAL','SET OF 5','CASE OF 10','BLISTER PACKAGING ONLY (NO BOX FOR THIS RELEASE)','EVENT EXCLUSIVE ITEM','LIMITED EDITION','SPECIAL EDITION','AUTO DISCOUNT FOR ORDER BEFORE DEADLINE','5% OFF ORDERED BEFORE DEADLINE','USED','USED LIKE NEW','UNSEAL - MINT','MINT CONDITION','NEAR MINT (PLEASE DO NOT EXPECT PERFECT)','NOT MINT CONDITION','SUITABLE FOR CUSTOM ONLY','BLISTER DAMAGED'];
+ const sortAZ=a=>[...new Set(a.map(x=>String(x||'').trim()).filter(Boolean))].sort((a,b)=>a.localeCompare(b,undefined,{sensitivity:'base'}));
+ const getRemarks=()=>{try{const v=JSON.parse(localStorage.getItem(REMARK_KEY)||'null');return sortAZ(Array.isArray(v)?v:DEFAULT_REMARKS)}catch(_){return sortAZ(DEFAULT_REMARKS)}};
+ const saveRemarks=a=>{localStorage.setItem(REMARK_KEY,JSON.stringify(sortAZ(a)));renderRemarkSettings();renderRemarkPicker()};
+ let remarks=getRemarks();
+ function renderRemarkPicker(extra=[]){
+   const wrap=document.querySelector('#invoiceItems .remark-checks');if(!wrap)return;
+   const selected=[...wrap.querySelectorAll('input:checked')].map(x=>x.value);
+   const all=sortAZ([...remarks,...extra,...selected]);
+   wrap.innerHTML=`<details class="np-remark-dropdown"><summary>SELECT ITEM REMARKS <span class="np-remark-count">${selected.length} SELECTED</span></summary><div class="np-remark-options">${all.map(v=>`<label><input type="checkbox" value="${esc(v)}" ${selected.includes(v)?'checked':''}> <span>${esc(v)}</span></label>`).join('')}</div></details><div class="np-remark-selected" aria-live="polite">${selected.map(esc).join(' · ')}</div>`;
+   wrap.querySelectorAll('input[type=checkbox]').forEach(x=>x.addEventListener('change',()=>{const chosen=[...wrap.querySelectorAll('input:checked')].map(q=>q.value);wrap.querySelector('.np-remark-count').textContent=chosen.length+' SELECTED';wrap.querySelector('.np-remark-selected').textContent=chosen.join(' · ');bridge()?.invoiceItemPreview?.()}));
+ }
+ function renderRemarkSettings(){
+   const host=$('itemRemarkManagementRows');if(!host)return;
+   remarks=getRemarks();
+   host.innerHTML=remarks.map((v,i)=>`<div class="np-remark-setting-row"><span>${esc(v)}</span><div><button type="button" class="secondary" data-ir-edit="${i}">EDIT</button><button type="button" class="danger" data-ir-remove="${i}">REMOVE</button></div></div>`).join('')||'<p class="muted">No item remarks yet.</p>';
+ }
+ function ensureRemarkManager(){
+   const settings=$('settings');if(!settings||$('itemRemarkManagement'))return;
+   const card=document.createElement('div');card.className='card';card.id='itemRemarkManagement';
+   card.innerHTML='<h3>ITEM REMARKS MANAGEMENT</h3><p class="muted">Manage the selectable remarks used in Invoice → Items. The list is automatically sorted A–Z.</p><div id="itemRemarkManagementRows"></div><div class="two"><input id="newItemRemark" placeholder="New item remark"><button type="button" class="secondary" id="addItemRemark">＋ ADD NEW</button></div>';
+   const old=$('settings').querySelector('.card:has(#remarkSettings)');
+   if(old)old.insertAdjacentElement('afterend',card);else settings.appendChild(card);
+   renderRemarkSettings();
+   $('addItemRemark').onclick=()=>{const v=$('newItemRemark').value.trim();if(!v)return alert('Masukkan wording remark.');if(remarks.some(x=>x.toLowerCase()===v.toLowerCase()))return alert('Remark sudah wujud.');saveRemarks([...remarks,v]);$('newItemRemark').value=''};
+   card.addEventListener('click',e=>{
+     const eb=e.target.closest('[data-ir-edit]');if(eb){const i=+eb.dataset.irEdit,old=remarks[i],v=prompt('Edit item remark:',old);if(v===null)return;if(!v.trim())return alert('Wording tidak boleh kosong.');if(remarks.some((x,j)=>j!==i&&x.toLowerCase()===v.trim().toLowerCase()))return alert('Remark sudah wujud.');const next=[...remarks];next[i]=v.trim();saveRemarks(next);return}
+     const rb=e.target.closest('[data-ir-remove]');if(rb){const i=+rb.dataset.irRemove,old=remarks[i];if(!confirm('Remove pilihan remark ini? Rekod lama tidak akan diubah.'))return;saveRemarks(remarks.filter((_,j)=>j!==i));}
+   });
+ }
+ // FIX 21: checkbox change (not only input) refreshes the live item preview immediately.
+ function bindPreview(){
+   const ids=['invoiceNewItemType','invoiceNewItemCode','invoiceNewItemBrand','invoiceNewItem','invoiceNewItemPrice','invoiceNewItemEtaMode','invoiceEtaFrom','invoiceEtaTo','invoiceEtaSingle','invoiceEtaDelay'];
+   ids.forEach(id=>{const el=$(id);if(el&&!el.dataset.v619Preview){el.dataset.v619Preview='1';el.addEventListener('input',()=>bridge()?.invoiceItemPreview?.());el.addEventListener('change',()=>bridge()?.invoiceItemPreview?.())}});
+   const delay=$('invoiceEtaDelay');if(delay&&!delay.dataset.v619Delay){delay.dataset.v619Delay='1';delay.addEventListener('change',()=>bridge()?.invoiceItemPreview?.())}
+ }
+ // FIX 22–24: Settings-managed multi-select, alphabetically sorted A–Z.
+ function setupRemarkPicker(){renderRemarkPicker();bindPreview()}
+ // Tap-to-open actions; cards retain their existing SAVED ITEMS appearance until tapped.
+ function editSavedItem(i){
+   const api=bridge(),a=api?.getInvoiceItems?.()||[],it=a[i];if(!it)return;
+   $('invoiceNewItemType').value=it.type||'READY STOCK';$('invoiceNewItemCode').value=it.code||'';$('invoiceNewItemBrand').value=it.brand||'';$('invoiceNewItem').value=it.name||'';$('invoiceNewItemPrice').value=Number(it.price||0).toFixed(2);
+   $('invoiceNewItemEtaMode').value=it.etaMode||'MONTH YEAR';$('invoiceEtaFrom').value=it.etaFrom||'';$('invoiceEtaTo').value=it.etaTo||'';$('invoiceEtaSingle').value=it.etaSingle||'';$('invoiceNewItemEtaDate').value=it.etaDate||'';$('invoiceEtaDelay').checked=!!it.etaDelay;
+   $('invoiceNewItemEtaMode').dispatchEvent(new Event('change',{bubbles:true}));
+   renderRemarkPicker(it.remarks||[]);
+   document.querySelectorAll('#invoiceItems .remark-checks input').forEach(x=>x.checked=(it.remarks||[]).includes(x.value));
+   renderRemarkPicker(it.remarks||[]);
+   const add=$('invoiceAddItem');if(add){add.dataset.editIndex=String(i);add.textContent='UPDATE ITEM'}
+   $('invoiceListPanel')?.classList.add('hidden');$('invoiceAddPanel')?.classList.remove('hidden');document.querySelectorAll('.invoice-item-subtabs [data-item-panel]').forEach(t=>t.classList.toggle('on',t.dataset.itemPanel==='add'));
+   bridge()?.invoiceItemPreview?.();window.scrollTo({top:$('invoiceItems').offsetTop,behavior:'smooth'});
+ }
+ function removeSavedItem(i){const api=bridge(),a=api?.getInvoiceItems?.()||[];if(!a[i])return;if(!confirm('Remove saved item ini?'))return;a.splice(i,1);api.setInvoiceItems(a);api.persist?.();localStorage.setItem('np_invoice_items_v1',JSON.stringify(a));renderSavedItems()}
+ let dealModal=null;
+ function closeDealModal(){dealModal?.remove();dealModal=null}
+ function openDealModal(i){
+   const api=bridge(),a=api?.getInvoiceItems?.()||[],it=a[i];if(!it||it.type!=='PRE-ORDER')return;
+   closeDealModal();dealModal=document.createElement('div');dealModal.className='np-deal-modal-backdrop';
+   dealModal.innerHTML=`<div class="np-deal-modal" role="dialog" aria-modal="true" aria-labelledby="npDealTitle"><h3 id="npDealTitle">CHANGE DEAL TYPE</h3><p class="muted">${esc(it.name)}</p><div class="np-deal-current"><small>CURRENT</small><b>PRE-ORDER</b><span>${money(it.price)}</span></div><div class="np-deal-new"><small>CHANGE TO</small><b>READY STOCK</b></div><h4>PRICE SETTINGS</h4><label class="np-price-choice"><input type="radio" name="npPriceMode" value="keep" checked> KEEP CURRENT PRICE — ${money(it.price)}</label><label class="np-price-choice"><input type="radio" name="npPriceMode" value="change"> CHANGE PRICE</label><div id="npNewPriceWrap" class="hidden"><label for="npNewPrice">NEW READY STOCK PRICE (RM)</label><input id="npNewPrice" type="number" min="0" step="0.01" value="${Number(it.price||0).toFixed(2)}"></div><p class="muted np-deal-note">ETA akan disembunyikan. ETA asal disimpan. Item remarks dikekalkan.</p><div class="np-deal-actions"><button type="button" class="secondary" id="npDealCancel">CANCEL</button><button type="button" class="primary" id="npDealSave">CONFIRM &amp; SAVE</button></div></div>`;
+   document.body.appendChild(dealModal);
+   dealModal.querySelectorAll('input[name="npPriceMode"]').forEach(x=>x.addEventListener('change',()=>dealModal.querySelector('#npNewPriceWrap').classList.toggle('hidden',dealModal.querySelector('input[name="npPriceMode"]:checked')?.value!=='change')));
+   dealModal.querySelector('#npDealCancel').onclick=closeDealModal;
+   dealModal.addEventListener('click',e=>{if(e.target===dealModal)closeDealModal()});
+   dealModal.querySelector('#npDealSave').onclick=()=>{
+     const mode=dealModal.querySelector('input[name="npPriceMode"]:checked')?.value||'keep';let price=Number(it.price)||0;
+     if(mode==='change'){const raw=dealModal.querySelector('#npNewPrice').value;if(raw===''||!Number.isFinite(Number(raw))||Number(raw)<0)return alert('Masukkan harga READY STOCK yang sah.');price=Math.round(Number(raw)*100)/100}
+     const choice=mode==='keep'?'KEEP CURRENT PRICE ('+money(price)+')':'CHANGE PRICE TO '+money(price);
+     if(!confirm('CONFIRM CHANGE DEAL TYPE?\n\nPRE-ORDER → READY STOCK\n'+choice+'\n\nETA akan disembunyikan daripada paparan.'))return;
+     const latest=api.getInvoiceItems()||[],target=latest[i];if(!target)return alert('Saved item tidak dijumpai.');
+     if(!target.originalEta)target.originalEta=target.eta||'';
+     target.type='READY STOCK';target.price=price;target.dealTypeChangedAt=Date.now();target.priceMode=mode;
+     api.setInvoiceItems(latest);api.persist?.();localStorage.setItem('np_invoice_items_v1',JSON.stringify(latest));closeDealModal();renderSavedItems();alert('Deal type berjaya ditukar kepada READY STOCK.');
+   };
+ }
+ function renderSavedItems(){
+   const host=$('invoiceItemRows');if(!host)return;const api=bridge(),items=api?.getInvoiceItems?.()||[];
+   host.innerHTML=items.map((it,i)=>`<div class="invoice-item-card np-tap-saved-item" data-saved-index="${i}" tabindex="0" role="button" aria-label="Tap to manage ${esc(it.name)}"><div class="item-title">[${esc(it.type||'READY STOCK')}] ${esc(it.code?it.code+': ':'')}${esc(it.brand?it.brand+' ':'')}${esc(it.name)}</div><div class="item-remarks">${(it.remarks||[]).map(esc).join(' · ')}</div><div class="item-price">PRICE: ${money(it.price)}</div>${(it.type||'READY STOCK')==='READY STOCK'?'':`<div class="item-eta">ETA: ${esc(it.eta||'—')}</div>`}<div class="np-saved-actions hidden"><button type="button" class="secondary" data-np-edit="${i}">EDIT</button><button type="button" class="danger" data-np-remove="${i}">REMOVE</button>${(it.type||'READY STOCK')==='PRE-ORDER'?`<button type="button" class="primary np-change-deal" data-np-change="${i}">CHANGE DEAL TYPE</button>`:''}</div></div>`).join('')||'<p class="muted">Belum ada item disimpan.</p>';
+   host.querySelectorAll('.np-tap-saved-item').forEach(card=>{
+     const toggle=()=>{host.querySelectorAll('.np-tap-saved-item').forEach(c=>{if(c!==card)c.querySelector('.np-saved-actions')?.classList.add('hidden')});card.querySelector('.np-saved-actions')?.classList.toggle('hidden')};
+     card.addEventListener('click',e=>{if(e.target.closest('button'))return;toggle()});card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle()}});
+   });
+   host.querySelectorAll('[data-np-edit]').forEach(b=>b.onclick=e=>{e.stopPropagation();editSavedItem(+b.dataset.npEdit)});
+   host.querySelectorAll('[data-np-remove]').forEach(b=>b.onclick=e=>{e.stopPropagation();removeSavedItem(+b.dataset.npRemove)});
+   host.querySelectorAll('[data-np-change]').forEach(b=>b.onclick=e=>{e.stopPropagation();openDealModal(+b.dataset.npChange)});
+ }
+ function addStyles(){if($('v619Styles'))return;const s=document.createElement('style');s.id='v619Styles';s.textContent=`
+ .np-remark-dropdown{border:1px solid var(--border,#40516b);border-radius:12px;padding:11px 13px;background:var(--panel,#1c293b)}
+ .np-remark-dropdown summary{font-weight:800;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:10px}.np-remark-dropdown summary::-webkit-details-marker{display:none}.np-remark-count{font-size:11px;opacity:.75}
+ .np-remark-options{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:12px 2px 3px;max-height:280px;overflow:auto}.np-remark-options label{display:flex;align-items:flex-start;gap:8px;font-size:12px;line-height:1.3}.np-remark-options input{flex:0 0 auto;margin-top:2px}.np-remark-selected{font-size:11px;color:var(--muted,#9aa8bd);margin-top:7px;line-height:1.4}
+ .np-remark-setting-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--border,#40516b)}.np-remark-setting-row>span{font-weight:650;min-width:0;overflow-wrap:anywhere}.np-remark-setting-row>div{display:flex;gap:6px;flex:0 0 auto}.np-remark-setting-row button{padding:7px 9px;min-height:34px;font-size:11px}
+ .np-tap-saved-item{cursor:pointer;position:relative}.np-tap-saved-item:focus{outline:2px solid #3b82f6;outline-offset:2px}.np-saved-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px;padding-top:10px;border-top:1px solid var(--border,#40516b)}.np-saved-actions button{min-height:38px}.np-saved-actions .np-change-deal{grid-column:1/-1}.np-saved-actions.hidden{display:none!important}
+ .np-deal-modal-backdrop{position:fixed;inset:0;z-index:99999;background:#050b16c9;display:flex;align-items:center;justify-content:center;padding:18px;box-sizing:border-box}.np-deal-modal{width:min(100%,460px);max-height:90dvh;overflow:auto;background:var(--card,#1c293b);color:var(--text,#eef3fb);border:1px solid #53647d;border-radius:18px;padding:20px;box-shadow:0 18px 60px #0008}.np-deal-modal h3{margin:0 0 8px;font-size:20px}.np-deal-modal h4{margin:18px 0 8px}.np-deal-current,.np-deal-new{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px;border-radius:10px;background:#26364d;margin:8px 0}.np-deal-current small,.np-deal-new small{opacity:.7}.np-deal-current b,.np-deal-new b{flex:1}.np-price-choice{display:flex;align-items:center;gap:9px;padding:10px 0;font-size:13px}.np-deal-modal input[type=number]{width:100%;box-sizing:border-box;padding:12px;border-radius:9px}.np-deal-note{font-size:12px;line-height:1.4;margin:14px 0}.np-deal-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:16px}.np-deal-actions button{min-height:44px}
+ @media(max-width:420px){.np-remark-options{grid-template-columns:1fr}.np-remark-setting-row{align-items:flex-start}.np-remark-setting-row>div{flex-direction:column}}
+ `;document.head.appendChild(s)}
+ function init(){
+   addStyles();ensureRemarkManager();setupRemarkPicker();
+   const root=$('invoiceItems');if(root&&!root.dataset.v619PickerObserver){root.dataset.v619PickerObserver='1';new MutationObserver(()=>{if(!root.querySelector('.np-remark-dropdown'))renderRemarkPicker()}).observe(root,{childList:true,subtree:true})}
+   const settings=$('settings');if(settings&&!settings.dataset.v619SettingsObserver){settings.dataset.v619SettingsObserver='1';new MutationObserver(()=>ensureRemarkManager()).observe(settings,{childList:true,subtree:true})}
+   const host=$('invoiceItemRows');if(host&&!host.dataset.v619Host){host.dataset.v619Host='1';new MutationObserver(()=>{if(!host.querySelector('.np-tap-saved-item'))renderSavedItems()}).observe(host,{childList:true})}
+   bindPreview();
+   if(host&&host.children.length)renderSavedItems();
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+ document.addEventListener('click',e=>{const b=e.target.closest('[data-invoice-tab="items"]');if(b)setTimeout(()=>{renderSavedItems();renderRemarkPicker()},60);const tab=e.target.closest('[data-item-panel="add"]');if(tab)setTimeout(()=>{renderRemarkPicker();bindPreview()},40)});
+ window.NP_V619={renderSavedItems,renderRemarkPicker,renderRemarkSettings};
+})();
+
+</script>
 </body></html>

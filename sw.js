@@ -1,3 +1,3 @@
-const CACHE_NAME='np-sales-tracker-v6-6-5';
+const CACHE_NAME='np-sales-tracker-v6-6-6';
 self.addEventListener('install',e=>self.skipWaiting());
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));

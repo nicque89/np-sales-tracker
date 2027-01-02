@@ -1,6 +1,6 @@
-/* NP SALES TRACKER V6.8.1 — analytics filters and dark-mode responsive fix */
+/* NP SALES TRACKER V6.8.2 — TOP 5 event eligibility and iPhone responsive fixes */
 'use strict';
-const CACHE_NAME='np-sales-tracker-v6-8-1-analytics-filters';
+const CACHE_NAME='np-sales-tracker-v6-8-2-event-top5-responsive';
 const APP_SCOPE=new URL('./',self.location.href).pathname;
 self.addEventListener('install',event=>{self.skipWaiting()});
 self.addEventListener('activate',event=>{event.waitUntil((async()=>{const keys=await caches.keys();await Promise.all(keys.filter(k=>k.startsWith('np-sales-tracker-')&&k!==CACHE_NAME).map(k=>caches.delete(k)));await self.clients.claim()})())});
